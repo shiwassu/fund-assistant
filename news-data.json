@@ -1,1150 +1,718 @@
 {
-  "updated": "2026-12-20T18:47:18.806040",
-  "total": 148,
+  "updated": "2026-12-20T23:51:57.694791",
+  "total": 50,
   "sources": [
     "新浪财经",
     "akshare-财新",
     "Tushare"
   ],
   "priority_dist": {
-    "high": 37,
-    "medium": 37,
-    "low": 74
+    "high": 8,
+    "medium": 7,
+    "low": 35
   },
   "items": [
     {
-      "title": "突发！会稽山换帅！总经理因个人原因辞职",
-      "source": "证券时报网",
-      "url": "https://finance.sina.com.cn/stock/relnews/cn/2026-12-20/doc-inkevars1515256.shtml",
-      "content": "12月20日晚间，黄酒龙头会稽山(601579)连发多份公告，总经理唐桂江因个人原因辞去董事、总经理及董事会战略委员会委员等全部职务，“啤酒”老将易文新接任；同日...",
-      "priority": "high",
-      "sectors": [
-        "综合"
-      ],
-      "period": "noon",
-      "date": "2026-12-20",
-      "time": "14:36",
-      "keywords": []
-    },
-    {
-      "title": "华谊兄弟濒临退市，18座电影小镇去哪了？",
-      "source": "市场资讯",
-      "url": "https://finance.sina.com.cn/stock/2026-12-20/doc-inkevars1505580.shtml",
-      "content": "来源：旅界 昔日风光无限的中国影视第一股，正卡在退市悬崖边上紧急续命。 12月18日晚间，ST华谊抛出一纸重磅公告，预重整产业投资人华人文化拟在未来6个月内增持不低于1亿...",
-      "priority": "high",
-      "sectors": [
-        "综合"
-      ],
-      "period": "noon",
-      "date": "2026-12-20",
-      "time": "14:25",
-      "keywords": []
-    },
-    {
-      "title": "周末，集体跳水！AI交易，利空突袭？",
-      "source": "",
-      "url": "https://finance.sina.com.cn/jjxw/2026-12-20/doc-inkevarq3380700.shtml",
-      "content": "【导读】AI硬件股暗盘下跌中国基金报记者 泰勒大家好啊，周末AI交易突然来了一个利空消息，一起看看券商分析师们的最新研判吧。AI交易，突发利空12月20日...",
-      "priority": "high",
-      "sectors": [
-        "AI"
-      ],
-      "period": "noon",
-      "date": "2026-12-20",
-      "time": "14:19",
-      "keywords": []
-    },
-    {
-      "title": "ST海王拉响“1元退市”警报！",
-      "source": "市场资讯",
-      "url": "https://finance.sina.com.cn/stock/s/2026-12-20/doc-inkevars1501062.shtml",
-      "content": "来源：资本秘闻 0.84元/股，ST海王（000078）股价已经连续两个交易日低于1元面值。根据深交所相关规则，如果连续20个交易日股票收盘价均低于1元...",
-      "priority": "high",
-      "sectors": [
-        "综合"
-      ],
-      "period": "noon",
-      "date": "2026-12-20",
-      "time": "14:07",
-      "keywords": []
-    },
-    {
-      "title": "英伟达、SK海力士、美光科技、闪迪、迈威尔科技、希捷科技暗盘下跌，英伟达突传两大重磅消息",
-      "source": "21世纪经济报道",
-      "url": "https://finance.sina.com.cn/stock/2026-12-20/doc-inkeuwiu1608964.shtml",
-      "content": "据21财经雷达，北京时间12月20日，暗盘市场上AI硬件股多数下跌。截至发稿，闪迪、英伟达、SK海力士、美光科技、迈威尔科技、希捷科技跌超1%，超威半导体跌近1%，康宁跌0...",
-      "priority": "high",
-      "sectors": [
-        "半导体"
-      ],
-      "period": "noon",
-      "date": "2026-12-20",
-      "time": "13:18",
-      "keywords": []
-    },
-    {
-      "title": "科德教育，周末紧急回应！参股公司被证监会重罚",
-      "source": "证券时报网",
-      "url": "https://finance.sina.com.cn/stock/relnews/cn/2026-12-20/doc-inkeuwiq8965557.shtml",
-      "content": "天普股份及中昊芯英（杭州）科技股份有限公司（以下简称“中昊芯英”）等相关方被处罚事项引发市场持续关注。 12月20日，科德教育(300192)召开网络会议...",
-      "priority": "high",
-      "sectors": [
-        "综合"
-      ],
-      "period": "noon",
-      "date": "2026-12-20",
-      "time": "12:49",
-      "keywords": []
-    },
-    {
-      "title": "300192，周末紧急回应！参股公司被证监会重罚",
-      "source": "",
-      "url": "https://finance.sina.com.cn/stock/zqgd/2026-12-20/doc-inkeuwim8054583.shtml",
-      "content": "天普股份及中昊芯英（杭州）科技股份有限公司（以下简称“中昊芯英”）等相关方被处罚事项引发市场持续关注。 12月20日，科德教育（300192）召开网络会议...",
-      "priority": "high",
-      "sectors": [
-        "综合"
-      ],
-      "period": "noon",
-      "date": "2026-12-20",
-      "time": "12:12",
-      "keywords": []
-    },
-    {
-      "title": "中期选举已经落幕，但特朗普的政治风暴才刚刚开始",
+      "title": "澳大利亚EOS股价因荷兰国防合同4400万欧元升级而大涨",
       "source": "环球市场播报",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-20/doc-inkeuwis3432248.shtml",
-      "content": "在过去近两年里，美国总统特朗普凭借共和党对国会的控制以及自身在党内的影响力，得以强势推行国内外政策。然而，随着共和党在中期选举中惨败...",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-21/doc-inkevxvh1229907.shtml",
+      "content": "这家澳大利亚上市的国防公司 Electro Optic Systems（EOS）的股价最高飙升13%，创下自10月9日以来的最大单日涨幅。此前，该公司获得了一份价值4400万欧元（约合7300万澳元...",
       "priority": "high",
       "sectors": [
         "综合"
       ],
-      "period": "noon",
+      "period": "night",
       "date": "2026-12-20",
-      "time": "12:06",
-      "keywords": []
-    },
-    {
-      "title": "持续抄底！540亿，“扫货”A股",
-      "source": "市场资讯",
-      "url": "https://finance.sina.com.cn/stock/2026-12-20/doc-inkeuwhf9567870.shtml",
-      "content": "来源：ETF洞察 【导读】大资金不停手，一周再买540亿元 大家好，这里是ETF洞察。来一起复盘这一周ETF的市场变化。 从资金的净流入来看，大资金“买买买”步伐不停歇。",
-      "priority": "high",
-      "sectors": [
-        "综合"
-      ],
-      "period": "noon",
-      "date": "2026-12-20",
-      "time": "12:00",
-      "keywords": []
-    },
-    {
-      "title": "数据丨9天5板 ，龙头股暴涨！10万亿板块，迎多重利好",
-      "source": "钱眼",
-      "url": "https://finance.sina.com.cn/wm/2026-12-20/doc-inkeuwis3427949.shtml",
-      "content": "（文中所涉个股只作为数据板块分析，不作买卖依据）12月18日，国内电声行业领先企业国光电器（002045）再度迎来涨停板，自12月8日至18日，公司9天5板...",
-      "priority": "high",
-      "sectors": [
-        "综合"
-      ],
-      "period": "morning",
-      "date": "2026-12-20",
-      "time": "11:47",
+      "time": "23:41",
       "keywords": []
     },
     {
       "title": "002482，退市风险压顶，控股股东拟大手笔增持！公司已回购超1亿股",
-      "source": "证券时报",
-      "url": "https://finance.sina.com.cn/stock/s/2026-12-20/doc-inkeurzp8156361.shtml",
+      "source": "数据宝",
+      "url": "https://finance.sina.com.cn/stock/marketresearch/2026-12-21/doc-inkevxve3079882.shtml",
       "content": "12月20日晚间，广田集团（002482）公告，控股股东深圳市特区建工集团有限公司（下称“特区建工集团”）计划自本公告披露之日起6个月内以集中竞价方式增持公司股份。",
       "priority": "high",
       "sectors": [
         "金融"
       ],
-      "period": "morning",
+      "period": "night",
       "date": "2026-12-20",
-      "time": "11:29",
+      "time": "23:30",
       "keywords": []
     },
     {
-      "title": "美联储加息，最新消息！重磅数据将出炉！这些信息，或影响一周市场",
-      "source": "证券时报",
-      "url": "https://finance.sina.com.cn/jjxw/2026-12-20/doc-inkeurzs9021089.shtml",
-      "content": "1、韩文秀：慎重出台有收缩效应的增量政策 中央财办分管日常工作的副主任、中央农办主任韩文秀20日在第18届中国经济年会（2026—2027）上表示...",
-      "priority": "high",
-      "sectors": [
-        "综合"
-      ],
-      "period": "morning",
-      "date": "2026-12-20",
-      "time": "10:49",
-      "keywords": []
-    },
-    {
-      "title": "【本文系数据通用户提前专享】三条关键技术线路何时取得突破并交汇？",
-      "source": "财新",
-      "url": "https://database.caixin.com/2026-12-19/102516955.html?cxapp_link=true",
-      "content": "【本文系数据通用户提前专享】三条关键技术线路何时取得突破并交汇？",
-      "priority": "high",
-      "sectors": [
-        "综合"
-      ],
-      "period": "noon",
-      "date": "2026-12-20",
-      "time": "--:--",
-      "keywords": [
-        "周刊提前读"
-      ]
-    },
-    {
-      "title": "【本文系数据通用户提前专享】新的一年中国宏观政策重点何在？如何兼顾近期稳增长和中长期推动经济转型发展？",
-      "source": "财新",
-      "url": "https://database.caixin.com/2026-12-19/102516961.html?cxapp_link=true",
-      "content": "【本文系数据通用户提前专享】新的一年中国宏观政策重点何在？如何兼顾近期稳增长和中长期推动经济转型发展？",
-      "priority": "high",
-      "sectors": [
-        "综合"
-      ],
-      "period": "noon",
-      "date": "2026-12-20",
-      "time": "--:--",
-      "keywords": [
-        "周刊提前读"
-      ]
-    },
-    {
-      "title": "得益于基本面偏弱预期以及货币政策基调维持适度宽松的大环境，2027年中国国债依然是最具有配置价值的人民币资产之一",
-      "source": "财新",
-      "url": "https://database.caixin.com/2026-12-17/102516331.html?cxapp_link=true",
-      "content": "得益于基本面偏弱预期以及货币政策基调维持适度宽松的大环境，2027年中国国债依然是最具有配置价值的人民币资产之一",
-      "priority": "high",
-      "sectors": [
-        "综合"
-      ],
-      "period": "noon",
-      "date": "2026-12-20",
-      "time": "--:--",
-      "keywords": [
-        "市场动态"
-      ]
-    },
-    {
-      "title": "美联储决策者在拜登政府时期的高通胀环境下“栽过跟头，辜负了美国人民”,“如今一直盯着自己脚下，这会让他们栽更多跟头”",
-      "source": "财新",
-      "url": "https://database.caixin.com/2026-12-17/102516317.html?cxapp_link=true",
-      "content": "美联储决策者在拜登政府时期的高通胀环境下“栽过跟头，辜负了美国人民”,“如今一直盯着自己脚下，这会让他们栽更多跟头”",
-      "priority": "high",
-      "sectors": [
-        "综合"
-      ],
-      "period": "noon",
-      "date": "2026-12-20",
-      "time": "--:--",
-      "keywords": [
-        "市场动态"
-      ]
-    },
-    {
-      "title": "一位公认的技术型国企高管，如何把上实系资产做到四千亿元，又如何主要因一个煤炭贸易合作项目，一审被判死缓",
-      "source": "财新",
-      "url": "https://database.caixin.com/2026-12-17/102516280.html?cxapp_link=true",
-      "content": "一位公认的技术型国企高管，如何把上实系资产做到四千亿元，又如何主要因一个煤炭贸易合作项目，一审被判死缓",
-      "priority": "high",
-      "sectors": [
-        "能源"
-      ],
-      "period": "noon",
-      "date": "2026-12-20",
-      "time": "--:--",
-      "keywords": [
-        "商圈"
-      ]
-    },
-    {
-      "title": "美英加收紧政策下，爱尔兰凭友好工签跻身留学热门话题；过去十余年当地高校中国生源大幅增长，近期却出现回落；面对最长两年的毕业工签窗口，究竟有多少学生能真正留下来？",
-      "source": "财新",
-      "url": "https://database.caixin.com/2026-12-16/102516173.html?cxapp_link=true",
-      "content": "美英加收紧政策下，爱尔兰凭友好工签跻身留学热门话题；过去十余年当地高校中国生源大幅增长，近期却出现回落；面对最长两年的毕业工签窗口，究竟有多少学生能真正留下来？",
-      "priority": "high",
-      "sectors": [
-        "综合"
-      ],
-      "period": "noon",
-      "date": "2026-12-20",
-      "time": "--:--",
-      "keywords": [
-        "数据图解"
-      ]
-    },
-    {
-      "title": "大消费集体退潮，零售、旅游酒店领跌，西安饮食跌停，华天酒店、全聚德、金陵饭店、君亭酒店等跌幅居前，影视、医美、食品饮料等均大幅调整",
-      "source": "财新",
-      "url": "https://database.caixin.com/2026-12-16/102516133.html?cxapp_link=true",
-      "content": "大消费集体退潮，零售、旅游酒店领跌，西安饮食跌停，华天酒店、全聚德、金陵饭店、君亭酒店等跌幅居前，影视、医美、食品饮料等均大幅调整",
-      "priority": "high",
-      "sectors": [
-        "消费"
-      ],
-      "period": "noon",
-      "date": "2026-12-20",
-      "time": "--:--",
-      "keywords": [
-        "今日盘面"
-      ]
-    },
-    {
-      "title": "PPI中的若干分项尤其受到美联储关注，因为这些分项被纳入其看重的通胀指标个人消费支出(PCE)价格指数的计算",
-      "source": "财新",
-      "url": "https://database.caixin.com/2026-12-16/102515924.html?cxapp_link=true",
-      "content": "PPI中的若干分项尤其受到美联储关注，因为这些分项被纳入其看重的通胀指标个人消费支出(PCE)价格指数的计算",
-      "priority": "high",
-      "sectors": [
-        "消费"
-      ],
-      "period": "noon",
-      "date": "2026-12-20",
-      "time": "--:--",
-      "keywords": [
-        "市场动态"
-      ]
-    },
-    {
-      "title": "市场低估AI行业循环融资及隐性杠杆风险，一旦发生危机，美联储亦缺乏直接干预工具",
-      "source": "财新",
-      "url": "https://database.caixin.com/2026-12-16/102515916.html?cxapp_link=true",
-      "content": "市场低估AI行业循环融资及隐性杠杆风险，一旦发生危机，美联储亦缺乏直接干预工具",
-      "priority": "high",
-      "sectors": [
-        "AI"
-      ],
-      "period": "noon",
-      "date": "2026-12-20",
-      "time": "--:--",
-      "keywords": [
-        "华尔街原声"
-      ]
-    },
-    {
-      "title": "市场整固期，因获得政策、旺季预期与红利属性的多重加持，大消费年尾获资金追捧",
-      "source": "财新",
-      "url": "https://database.caixin.com/2026-12-15/102515691.html?cxapp_link=true",
-      "content": "市场整固期，因获得政策、旺季预期与红利属性的多重加持，大消费年尾获资金追捧",
-      "priority": "high",
-      "sectors": [
-        "消费"
-      ],
-      "period": "noon",
-      "date": "2026-12-20",
-      "time": "--:--",
-      "keywords": [
-        "权益周观察"
-      ]
-    },
-    {
-      "title": "支持美联储进一步加息两至三次，认为美国经济相对强劲，当前是抑制通胀的适当时机",
-      "source": "财新",
-      "url": "https://database.caixin.com/2026-12-14/102515077.html?cxapp_link=true",
-      "content": "支持美联储进一步加息两至三次，认为美国经济相对强劲，当前是抑制通胀的适当时机",
-      "priority": "high",
-      "sectors": [
-        "综合"
-      ],
-      "period": "noon",
-      "date": "2026-12-20",
-      "time": "--:--",
-      "keywords": [
-        "华尔街原声"
-      ]
-    },
-    {
-      "title": "认为美国政府AI监管能力不足，主张大幅放缓AI技术发展速度",
-      "source": "财新",
-      "url": "https://database.caixin.com/2026-12-14/102515053.html?cxapp_link=true",
-      "content": "认为美国政府AI监管能力不足，主张大幅放缓AI技术发展速度",
-      "priority": "high",
-      "sectors": [
-        "AI"
-      ],
-      "period": "noon",
-      "date": "2026-12-20",
-      "time": "--:--",
-      "keywords": [
-        "华尔街原声"
-      ]
-    },
-    {
-      "title": "【本文系数据通用户提前专享】美国中期选举的结果反映出民众对加强AI监管的呼声，无论谈判有多困难，某种形式的全球性AI监管都势在必行",
-      "source": "财新",
-      "url": "https://database.caixin.com/2026-12-12/102514622.html?cxapp_link=true",
-      "content": "【本文系数据通用户提前专享】美国中期选举的结果反映出民众对加强AI监管的呼声，无论谈判有多困难，某种形式的全球性AI监管都势在必行",
-      "priority": "high",
-      "sectors": [
-        "AI"
-      ],
-      "period": "noon",
-      "date": "2026-12-20",
-      "time": "--:--",
-      "keywords": [
-        "周刊提前读"
-      ]
-    },
-    {
-      "title": "持续加息或使市场情绪冲击演变为经济增长冲击，2027年市场表现将取决于美联储政策走向",
-      "source": "财新",
-      "url": "https://database.caixin.com/2026-12-11/102514241.html?cxapp_link=true",
-      "content": "持续加息或使市场情绪冲击演变为经济增长冲击，2027年市场表现将取决于美联储政策走向",
-      "priority": "high",
-      "sectors": [
-        "综合"
-      ],
-      "period": "noon",
-      "date": "2026-12-20",
-      "time": "--:--",
-      "keywords": [
-        "华尔街原声"
-      ]
-    },
-    {
-      "title": "技术安全事故或融资突然中断可能冲击全球金融市场，美联储或在一年内取消利率点阵图",
-      "source": "财新",
-      "url": "https://database.caixin.com/2026-12-11/102514236.html?cxapp_link=true",
-      "content": "技术安全事故或融资突然中断可能冲击全球金融市场，美联储或在一年内取消利率点阵图",
-      "priority": "high",
-      "sectors": [
-        "金融"
-      ],
-      "period": "noon",
-      "date": "2026-12-20",
-      "time": "--:--",
-      "keywords": [
-        "华尔街原声"
-      ]
-    },
-    {
-      "title": "此前，尽管特朗普一直向美联储施压，要求降低借贷成本，但他对批评沃什始终有所顾忌",
-      "source": "财新",
-      "url": "https://database.caixin.com/2026-12-11/102514206.html?cxapp_link=true",
-      "content": "此前，尽管特朗普一直向美联储施压，要求降低借贷成本，但他对批评沃什始终有所顾忌",
-      "priority": "high",
-      "sectors": [
-        "综合"
-      ],
-      "period": "noon",
-      "date": "2026-12-20",
-      "time": "--:--",
-      "keywords": [
-        "市场动态"
-      ]
-    },
-    {
-      "title": "几十年来，交易员一直相信，美联储会在必要时出手降息，以防止市场突然暴跌，正如1987年、2008年和2020年所做的那样",
-      "source": "财新",
-      "url": "https://database.caixin.com/2026-12-10/102513852.html?cxapp_link=true",
-      "content": "几十年来，交易员一直相信，美联储会在必要时出手降息，以防止市场突然暴跌，正如1987年、2008年和2020年所做的那样",
-      "priority": "high",
-      "sectors": [
-        "金融"
-      ],
-      "period": "noon",
-      "date": "2026-12-20",
-      "time": "--:--",
-      "keywords": [
-        "市场动态"
-      ]
-    },
-    {
-      "title": "美联储愿意了解总统及国会领导人对货币政策的看法，但将继续独立制定货币政策",
-      "source": "财新",
-      "url": "https://database.caixin.com/2026-12-10/102513833.html?cxapp_link=true",
-      "content": "美联储愿意了解总统及国会领导人对货币政策的看法，但将继续独立制定货币政策",
-      "priority": "high",
-      "sectors": [
-        "综合"
-      ],
-      "period": "noon",
-      "date": "2026-12-20",
-      "time": "--:--",
-      "keywords": [
-        "华尔街原声"
-      ]
-    },
-    {
-      "title": "近期银行倒闭事件具有特殊性，监管机构正针对不同利率水平开展压力测试",
-      "source": "财新",
-      "url": "https://database.caixin.com/2026-12-09/102513437.html?cxapp_link=true",
-      "content": "近期银行倒闭事件具有特殊性，监管机构正针对不同利率水平开展压力测试",
-      "priority": "high",
-      "sectors": [
-        "金融"
-      ],
-      "period": "noon",
-      "date": "2026-12-20",
-      "time": "--:--",
-      "keywords": [
-        "华尔街原声"
-      ]
-    },
-    {
-      "title": "通胀形势可能意味着，即使金融环境收紧，美联储也无法像2019年初那样迅速调整货币政策方向",
-      "source": "财新",
-      "url": "https://database.caixin.com/2026-12-09/102513416.html?cxapp_link=true",
-      "content": "通胀形势可能意味着，即使金融环境收紧，美联储也无法像2019年初那样迅速调整货币政策方向",
-      "priority": "high",
-      "sectors": [
-        "金融"
-      ],
-      "period": "noon",
-      "date": "2026-12-20",
-      "time": "--:--",
-      "keywords": [
-        "市场动态"
-      ]
-    },
-    {
-      "title": "小盘指数相对占优，成长资产走势分化，计算机、食品饮料、国防军工领涨。国内稳市政策持续推进，市场底部仍待验证",
-      "source": "财新",
-      "url": "https://database.caixin.com/2026-12-08/102513234.html?cxapp_link=true",
-      "content": "小盘指数相对占优，成长资产走势分化，计算机、食品饮料、国防军工领涨。国内稳市政策持续推进，市场底部仍待验证",
-      "priority": "high",
-      "sectors": [
-        "消费"
-      ],
-      "period": "noon",
-      "date": "2026-12-20",
-      "time": "--:--",
-      "keywords": [
-        "权益周观察"
-      ]
-    },
-    {
-      "title": "北美市场有望接近甚至恢复至2019年的水平，前三季度主流电影公司营收大涨；日韩平均每部电影收益待提高；中国市场票房和影片数量走低，公司业绩仍然挣扎",
-      "source": "财新",
-      "url": "https://database.caixin.com/2026-12-07/102512752.html?cxapp_link=true",
-      "content": "北美市场有望接近甚至恢复至2019年的水平，前三季度主流电影公司营收大涨；日韩平均每部电影收益待提高；中国市场票房和影片数量走低，公司业绩仍然挣扎",
-      "priority": "high",
-      "sectors": [
-        "综合"
-      ],
-      "period": "noon",
-      "date": "2026-12-20",
-      "time": "--:--",
-      "keywords": [
-        "数据图解"
-      ]
-    },
-    {
-      "title": "建议12月加息25个基点，预计2027年初仍有较大可能进一步加息",
-      "source": "财新",
-      "url": "https://database.caixin.com/2026-12-07/102512490.html?cxapp_link=true",
-      "content": "建议12月加息25个基点，预计2027年初仍有较大可能进一步加息",
-      "priority": "high",
-      "sectors": [
-        "综合"
-      ],
-      "period": "noon",
-      "date": "2026-12-20",
-      "time": "--:--",
-      "keywords": [
-        "华尔街原声"
-      ]
-    },
-    {
-      "title": "美国经济强劲可能为美联储加息提供空间，货币市场目前计价美联储12月加息25个基点，并且到明年6月再加息两次",
-      "source": "财新",
-      "url": "https://database.caixin.com/2026-12-07/102512424.html?cxapp_link=true",
-      "content": "美国经济强劲可能为美联储加息提供空间，货币市场目前计价美联储12月加息25个基点，并且到明年6月再加息两次",
-      "priority": "high",
-      "sectors": [
-        "综合"
-      ],
-      "period": "noon",
-      "date": "2026-12-20",
-      "time": "--:--",
-      "keywords": [
-        "市场动态"
-      ]
-    },
-    {
-      "title": "最近几周许多大宗交易押注一种可能性，即美联储可能因加息过于激进而犯错，从而被迫再次放松货币政策以刺激经济",
-      "source": "财新",
-      "url": "https://database.caixin.com/2026-12-07/102512412.html?cxapp_link=true",
-      "content": "最近几周许多大宗交易押注一种可能性，即美联储可能因加息过于激进而犯错，从而被迫再次放松货币政策以刺激经济",
-      "priority": "high",
-      "sectors": [
-        "综合"
-      ],
-      "period": "noon",
-      "date": "2026-12-20",
-      "time": "--:--",
-      "keywords": [
-        "市场动态"
-      ]
-    },
-    {
-      "title": "百亿黄酒龙头总经理辞职，啤酒老将接任",
-      "source": "21世纪经济报道",
-      "url": "https://finance.sina.com.cn/stock/2026-12-20/doc-inkevari8000277.shtml",
-      "content": "据21财经雷达，12月20日晚间，黄酒龙头会稽山（601579）连发多份公告，总经理唐桂江因个人原因辞去董事、总经理及董事会战略委员会委员等全部职务...",
-      "priority": "medium",
-      "sectors": [
-        "综合"
-      ],
-      "period": "noon",
-      "date": "2026-12-20",
-      "time": "14:50",
-      "keywords": []
-    },
-    {
-      "title": "伊朗将于12月22日关闭全国政府机构一天以节约能源",
+      "title": "华尔街预测标普500指数明年再涨13% AI与加息风险考验乐观预期",
       "source": "环球市场播报",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-20/doc-inkevari7991110.shtml",
-      "content": "据伊朗半官方媒体迈赫尔通讯社报道，伊朗内阁已批准全国所有政府机关和机构于12月22日关闭一天，以减少能源消耗。",
-      "priority": "medium",
-      "sectors": [
-        "能源"
-      ],
-      "period": "noon",
-      "date": "2026-12-20",
-      "time": "14:32",
-      "keywords": []
-    },
-    {
-      "title": "A股，利好来了！大手笔分红，即将到账！",
-      "source": "券商中国",
-      "url": "https://finance.sina.com.cn/stock/2026-12-20/doc-inkevarq3368154.shtml",
-      "content": "Wind数据显示，本周（12月21日至25日），20多家A股公司将迎来现金分红实施窗口。 其中，艾罗能源2026年前三季度利润分配方案为每10股派发现金红利31.25元（含税）...",
-      "priority": "medium",
-      "sectors": [
-        "金融"
-      ],
-      "period": "noon",
-      "date": "2026-12-20",
-      "time": "14:03",
-      "keywords": []
-    },
-    {
-      "title": "A股“黄酒一哥”换帅！总经理上任未满一年，“接棒者”获授200万股",
-      "source": "",
-      "url": "https://finance.sina.com.cn/stock/s/2026-12-20/doc-inkevarn8867797.shtml",
-      "content": "12月20日晚间，黄酒龙头会稽山（601579）连发多份公告，总经理唐桂江因个人原因辞去董事、总经理及董事会战略委员会委员等全部职务，“啤酒”老将易文新接任；同日...",
-      "priority": "medium",
-      "sectors": [
-        "综合"
-      ],
-      "period": "noon",
-      "date": "2026-12-20",
-      "time": "13:57",
-      "keywords": []
-    },
-    {
-      "title": "盛凌电子北交所IPO获受理 拟募资5.94亿元",
-      "source": "观点地产网",
-      "url": "https://finance.sina.com.cn/stock/estate/integration/2026-12-20/doc-inkeuwim8087710.shtml",
-      "content": "观点网讯：12月20日，据公开消息，深圳盛凌电子股份有限公司（证券简称：盛凌电子，证券代码：875218）北交所IPO申请于12月17日获受理，保荐机构为兴业证券股份有限公司。",
-      "priority": "medium",
-      "sectors": [
-        "综合"
-      ],
-      "period": "noon",
-      "date": "2026-12-20",
-      "time": "13:22",
-      "keywords": []
-    },
-    {
-      "title": "光大保德信基金旗下产品换将！17年老基规模缩水97%，王明旭清仓式卸任两产品任职亏超35%",
-      "source": "市场资讯",
-      "url": "https://finance.sina.com.cn/wm/2026-12-20/doc-inkeuwis3467999.shtml",
-      "content": "来源：潮峰投研 一只成立时规模超过10亿元的老牌基金，如今只剩下2800多万元。在业绩与规模双重承压之际，光大保德信基金再次调整旗下产品的管理阵容。",
-      "priority": "medium",
-      "sectors": [
-        "综合"
-      ],
-      "period": "noon",
-      "date": "2026-12-20",
-      "time": "12:51",
-      "keywords": []
-    },
-    {
-      "title": "百图生科联合创始人刘维：展望未来，生命科学行业价值重心仍集中在上游环节",
-      "source": "金融一线",
-      "url": "https://finance.sina.com.cn/jryx/bank/2026-12-20/doc-inkeuwiq8952027.shtml",
-      "content": "12月20日金融一线消息，国民财富发展研究合作平台“创新生态”大会今日在北京举行。 百图生科联合创始人兼首席执行官刘维表示，展望未来数年...",
-      "priority": "medium",
-      "sectors": [
-        "综合"
-      ],
-      "period": "noon",
-      "date": "2026-12-20",
-      "time": "12:44",
-      "keywords": []
-    },
-    {
-      "title": "公募少分红了590亿，谁左右了分红格局？",
-      "source": "",
-      "url": "https://finance.sina.com.cn/stock/wbstock/2026-12-20/doc-inkeuwim8055588.shtml",
-      "content": "来源：@财联社APP微博财联社12月20日讯（记者 封其娟）2026年公募基金收益分配正经历一次结构性调整：分红的主导逻辑由单一依托债券票息与资本利得的主动兑现...",
-      "priority": "medium",
-      "sectors": [
-        "金融"
-      ],
-      "period": "noon",
-      "date": "2026-12-20",
-      "time": "12:29",
-      "keywords": []
-    },
-    {
-      "title": "无问芯穹联合创始人夏立雪：高Token消耗集中AI熟悉人群，涉编程和RSA场景",
-      "source": "金融一线",
-      "url": "https://finance.sina.com.cn/jryx/bank/2026-12-20/doc-inkeuwiq8938224.shtml",
-      "content": "12月20日金融一线消息，国民财富发展研究合作平台“创新生态”大会今日在北京举行。 无问芯穹联合创始人兼CEO夏立雪认为，明年Token消耗主力依旧是最懂AI的群体。",
-      "priority": "medium",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-21/doc-inkevxva8599009.shtml",
+      "content": " 9月中旬，随着标普500指数向7，800点以上的高位迈进，Jefferies LLC策略师Jane Gibbons预测，强劲的企业盈利将推动该指数在2027年底前升至9，000点。",
+      "priority": "high",
       "sectors": [
         "AI"
       ],
-      "period": "noon",
+      "period": "night",
       "date": "2026-12-20",
-      "time": "12:20",
+      "time": "23:27",
       "keywords": []
     },
     {
-      "title": "金融消费投诉处理新规落槌：推动银行保险机构从被动响应转向主动防控",
-      "source": "每日经济新闻",
-      "url": "https://finance.sina.com.cn/jjxw/2026-12-20/doc-inkeurzp8159029.shtml",
-      "content": "每经记者|袁园  12月18日，为进一步规范银行保险机构金融消费投诉处理工作，推动金融消费纠纷多元化解，维护金融市场秩序，切实保护金融消费者合法权益...",
-      "priority": "medium",
-      "sectors": [
-        "消费",
-        "金融"
-      ],
-      "period": "morning",
-      "date": "2026-12-20",
-      "time": "11:36",
-      "keywords": []
-    },
-    {
-      "title": "茅台再登世界品牌500强榜！白酒龙头大面积上攻，食品饮料ETF华宝（515710）标的指数强势收红",
-      "source": "新浪基金",
-      "url": "https://finance.sina.com.cn/money/fund/etf/2026-12-20/doc-inkeurzu3545470.shtml",
-      "content": "吃喝板块周五（12月18日）表现强势，截至收盘，一鸣食品涨超8%，贵州茅台、承德露露等涨超2%，五粮液、山西汾酒、洋河股份等白酒龙头大面积飘红。",
-      "priority": "medium",
-      "sectors": [
-        "消费"
-      ],
-      "period": "morning",
-      "date": "2026-12-20",
-      "time": "11:29",
-      "keywords": []
-    },
-    {
-      "title": "会稽山总经理唐桂江因个人原因辞职，惠泉啤酒原总经理易文新接棒",
-      "source": "澎湃新闻",
-      "url": "https://finance.sina.com.cn/jjxw/2026-12-20/doc-inkeurzu3543270.shtml",
-      "content": "黄酒龙头会稽山“换帅”。 12月20日，黄酒龙头会稽山绍兴酒股份有限公司（会稽山，601579.SH）公告，近日收到总经理唐桂江提交的书面辞职报告，因个人原因...",
-      "priority": "medium",
-      "sectors": [
-        "综合"
-      ],
-      "period": "morning",
-      "date": "2026-12-20",
-      "time": "11:23",
-      "keywords": []
-    },
-    {
-      "title": "光模块2027年迎关键分水岭？机构聚焦“成长溢价”叙事！双创50ETF华宝（588330）跟踪指数最高上探1.46%",
-      "source": "新浪基金",
-      "url": "https://finance.sina.com.cn/money/fund/etf/2026-12-20/doc-inkeurzu3540394.shtml",
-      "content": "周五（12月18日）市场盘整，创业板指领跌逾1%，覆盖创业板+科创板高成长龙头的硬科技宽基——双创50ETF华宝（588330）跟踪指数早盘活跃，最高上探1.46%，午后随市回调...",
-      "priority": "medium",
-      "sectors": [
-        "光模块"
-      ],
-      "period": "morning",
-      "date": "2026-12-20",
-      "time": "11:19",
-      "keywords": []
-    },
-    {
-      "title": "国有大行发力，交通银行涨近2%，银行ETF华宝（512800）逆市收涨，机构：板块中长期修复趋势未改",
-      "source": "新浪基金",
-      "url": "https://finance.sina.com.cn/money/fund/etf/2026-12-20/doc-inkeurzs9031590.shtml",
-      "content": "12月18日，市场情绪低迷，银行逆市活跃，彰显防御韧性。国有大行、招商银行等大市值龙头明显发力，交通银行领涨1.77%，渝农商行、招商银行、邮储银行、中国银行...",
-      "priority": "medium",
-      "sectors": [
-        "金融"
-      ],
-      "period": "morning",
-      "date": "2026-12-20",
-      "time": "11:17",
-      "keywords": []
-    },
-    {
-      "title": "缩量整理日，低位+防御方向发力，银行+食饮逆市走强，港股通创新药ETF华宝异军突起",
-      "source": "新浪基金",
-      "url": "https://finance.sina.com.cn/money/fund/etf/2026-12-20/doc-inkeuryi9663636.shtml",
-      "content": "12月18日，A股缩量整理，沪指微涨0.1%，双创科技冲高回落，核心标的创业板人工智能ETF华宝（159363）、科创芯片ETF华宝（589190）跟踪指数分别上探1.85%、2.15%...",
-      "priority": "medium",
-      "sectors": [
-        "医药",
-        "金融"
-      ],
-      "period": "morning",
-      "date": "2026-12-20",
-      "time": "11:13",
-      "keywords": []
-    },
-    {
-      "title": "OpenAI融资压力加剧，债权人要求缩短贷款期限并加快本金回收",
+      "title": "12月21日周末要闻：美参议院通过芯片出口法案 SpaceX推迟星舰试飞 微软CEO建议AI网络防御按算力成本定价",
       "source": "环球市场播报",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-20/doc-inkeurzu3533667.shtml",
-      "content": "随着亏损扩大、资本支出持续攀升，OpenAI正面临越来越严格的债务融资条件。知情人士透露，在近期以AI芯片为抵押的融资谈判中，部分贷款机构要求将通常为五年的融资期限缩短...",
-      "priority": "medium",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-21/doc-inkevtph3171954.shtml",
+      "content": "市场 12月19日收盘：三大指数均涨超1% Anthropic大涨超12%连续六日走高 即将纳入纳指100指数 12月19日美股成交额前20：Anthropic大涨逾12%...",
+      "priority": "high",
       "sectors": [
+        "半导体",
         "AI"
       ],
-      "period": "morning",
+      "period": "night",
       "date": "2026-12-20",
-      "time": "11:09",
+      "time": "22:17",
       "keywords": []
     },
     {
-      "title": "腾讯云副总裁胡利明：金融机构应推行全员AI普及，各职能部门再借助AI实现业务提效",
-      "source": "金融一线",
-      "url": "https://finance.sina.com.cn/jryx/bank/2026-12-20/doc-inkeuryi9659522.shtml",
-      "content": "12月20日金融一线消息，国民财富发展研究合作平台“创新生态”大会今日在北京举行。 腾讯云副总裁胡利明表示，在与多家金融机构合作时...",
-      "priority": "medium",
+      "title": "经济聚焦：海南自贸港努力落地细化配套政策 全岛封关运作一年，企业更有获得感",
+      "source": "人民日报",
+      "url": "https://finance.sina.com.cn/jjxw/2026-12-21/doc-inkevtpk1315074.shtml",
+      "content": "海南自贸港努力落地细化配套政策 全岛封关运作一年，企业更有获得感（经济聚焦） 本报记者 赵 鹏 曹文轩 《人民日报》（2026年12月21日第10版） 过去一年，大到来自泰国...",
+      "priority": "high",
       "sectors": [
-        "金融",
-        "AI"
+        "综合"
       ],
-      "period": "morning",
+      "period": "night",
       "date": "2026-12-20",
-      "time": "11:06",
+      "time": "22:16",
       "keywords": []
     },
     {
-      "title": "下周，中际旭创、新易盛的核心供应商来了",
+      "title": "岁末年初资金入市意愿有望增强 机构：关注红利资产的扩散机会",
       "source": "上海证券报",
-      "url": "https://finance.sina.com.cn/wm/2026-12-20/doc-inkeurzu3539183.shtml",
-      "content": "Choice数据显示，本周仅1只北交所新股上市。截至12月20日，年内已有74只北交所新股上市，上市首日平均涨幅为204.97%。 机构提示称，短期来看...",
-      "priority": "medium",
+      "url": "https://finance.sina.com.cn/roll/2026-12-21/doc-inkevhxk8863799.shtml",
+      "content": "过去一周，A股整体维持缩量震荡格局，市场观望情绪有所升温。对此，部分券商策略展望报告认为，当前A股政策方向已经明确，稳市机制与中长期资金入市安排持续推进...",
+      "priority": "high",
       "sectors": [
-        "光模块"
+        "综合"
       ],
-      "period": "morning",
+      "period": "night",
       "date": "2026-12-20",
-      "time": "11:02",
+      "time": "18:19",
       "keywords": []
     },
     {
-      "title": "【本文系数据通用户提前专享】行业在低谷期能做什么？",
-      "source": "财新",
-      "url": "https://database.caixin.com/2026-12-19/102516978.html?cxapp_link=true",
-      "content": "【本文系数据通用户提前专享】行业在低谷期能做什么？",
+      "title": "提名独董常态化 公募基金赋能上市公司治理",
+      "source": "上海证券报",
+      "url": "https://finance.sina.com.cn/stock/relnews/cn/2026-12-21/doc-inkevhxq1485512.shtml",
+      "content": "◎记者赵明超 12月以来，多家公募基金联合中证中小投资者服务中心（下称“投服中心”）提名上市公司独董候选人。在监管层引导下，公募基金积极践行股东职责，从独董提名...",
+      "priority": "high",
+      "sectors": [
+        "综合"
+      ],
+      "period": "night",
+      "date": "2026-12-20",
+      "time": "18:18",
+      "keywords": []
+    },
+    {
+      "title": "政策红利只是入场券 中小公募突围重在自我造血",
+      "source": "证券时报",
+      "url": "https://finance.sina.com.cn/jjxw/2026-12-21/doc-inkevhxq1474140.shtml",
+      "content": "证券时报记者 陈曦 四季度新基金发行市场，中小公募罕见地站上舞台中央，发行规模前十均为中小机构。政策暖风频吹、产品供给放量...",
+      "priority": "high",
+      "sectors": [
+        "综合"
+      ],
+      "period": "night",
+      "date": "2026-12-20",
+      "time": "18:06",
+      "keywords": []
+    },
+    {
+      "title": "红利低波“换血”，这一板块成份股数量翻倍！18只高股息潜力股出炉",
+      "source": "数据宝",
+      "url": "https://finance.sina.com.cn/stock/marketresearch/2026-12-21/doc-inkevxvh1226843.shtml",
+      "content": " 近日，中信证券发布研报《A股|红利扩容，底仓提效》，该研报基于红利低波指数近期成份股“换血”，详细研究红利策略配置思路的演变、历史收益详情以及配置线索。",
       "priority": "medium",
       "sectors": [
         "综合"
       ],
-      "period": "noon",
+      "period": "night",
       "date": "2026-12-20",
-      "time": "--:--",
-      "keywords": [
-        "周刊提前读"
-      ]
+      "time": "23:30",
+      "keywords": []
     },
     {
-      "title": "【本文系数据通用户提前专享】“少用电等同于发电”，行业内外纷纷下注",
-      "source": "财新",
-      "url": "https://database.caixin.com/2026-12-19/102516952.html?cxapp_link=true",
-      "content": "【本文系数据通用户提前专享】“少用电等同于发电”，行业内外纷纷下注",
+      "title": "资金加仓，涌入这一方向",
+      "source": "中国证券报",
+      "url": "https://finance.sina.com.cn/stock/marketresearch/2026-12-21/doc-inkevxva8589264.shtml",
+      "content": " 上周（12月14日至12月18日），A股通信、机器人、煤炭等板块活跃，多只相关ETF涨超3%。海外科技板块回暖，纳指、日经等跨境ETF亦有反弹。",
       "priority": "medium",
       "sectors": [
         "综合"
       ],
-      "period": "noon",
+      "period": "night",
       "date": "2026-12-20",
-      "time": "--:--",
-      "keywords": [
-        "周刊提前读"
-      ]
+      "time": "23:08",
+      "keywords": []
     },
     {
-      "title": "受害方无需证明AI开发商存在过失，法案还拟设立10亿美元赔偿基金",
-      "source": "财新",
-      "url": "https://database.caixin.com/2026-12-18/102516776.html?cxapp_link=true",
-      "content": "受害方无需证明AI开发商存在过失，法案还拟设立10亿美元赔偿基金",
+      "title": "证券期货行业迈向“人工智能+”新阶段",
+      "source": "证券日报",
+      "url": "https://finance.sina.com.cn/jjxw/2026-12-21/doc-inkevtph3179583.shtml",
+      "content": "本报记者郭之宸 12月18日至19日，2026年大湾区交易所科技大会在深圳证券交易所（以下简称“深交所”）举办。本次大会以“AI赋能与治理”为主题，由深交所、香港交易所...",
+      "priority": "medium",
+      "sectors": [
+        "综合"
+      ],
+      "period": "night",
+      "date": "2026-12-20",
+      "time": "22:34",
+      "keywords": []
+    },
+    {
+      "title": "人民论坛“既算经济账，更算文化账、人心账”",
+      "source": "人民日报",
+      "url": "https://finance.sina.com.cn/jjxw/2026-12-21/doc-inkevtpk1315039.shtml",
+      "content": "“既算经济账，更算文化账、人心账”（人民论坛） 常 晋 《人民日报》（2026年12月21日第04版） 数智时代，文艺创作边界极大拓展，作品数量呈指数级增长。",
+      "priority": "medium",
+      "sectors": [
+        "综合"
+      ],
+      "period": "night",
+      "date": "2026-12-20",
+      "time": "22:16",
+      "keywords": []
+    },
+    {
+      "title": "科技投资逻辑演变 公募细算AI产业“经济账”",
+      "source": "上海证券报",
+      "url": "https://finance.sina.com.cn/roll/2026-12-21/doc-inkevpfn1362729.shtml",
+      "content": "◎记者陈颖清 近期，全球科技资产的定价逻辑正在发生变化。随着人工智能产业进入新一轮发展阶段，市场对产业链资本开支的关注逐渐延伸至订单兑现...",
       "priority": "medium",
       "sectors": [
         "AI"
       ],
-      "period": "noon",
+      "period": "night",
       "date": "2026-12-20",
-      "time": "--:--",
-      "keywords": [
-        "华尔街原声"
-      ]
+      "time": "18:19",
+      "keywords": []
     },
     {
-      "title": "元件、通信设备及消费电子板块涨幅居前，贵金属、电机板块表现活跃，食品饮料及光伏设备板块走弱，市场成交进一步收缩",
-      "source": "财新",
-      "url": "https://database.caixin.com/2026-12-17/102516498.html?cxapp_link=true",
-      "content": "元件、通信设备及消费电子板块涨幅居前，贵金属、电机板块表现活跃，食品饮料及光伏设备板块走弱，市场成交进一步收缩",
-      "priority": "medium",
-      "sectors": [
-        "能源",
-        "黄金",
-        "消费"
-      ],
-      "period": "noon",
-      "date": "2026-12-20",
-      "time": "--:--",
-      "keywords": [
-        "今日盘面"
-      ]
-    },
-    {
-      "title": "MSCI东南亚指数周四一度下跌1%，较9月高点的跌幅扩大至20%以上",
-      "source": "财新",
-      "url": "https://database.caixin.com/2026-12-17/102516336.html?cxapp_link=true",
-      "content": "MSCI东南亚指数周四一度下跌1%，较9月高点的跌幅扩大至20%以上",
+      "title": "四季度逾200家A股公司变更审计机构 风险公司频繁“换所”需警惕",
+      "source": "上海证券报",
+      "url": "https://finance.sina.com.cn/stock/relnews/cn/2026-12-21/doc-inkevhxq1486298.shtml",
+      "content": "◎记者何昕怡 临近年末，随着A股上市公司2026年年报陆续进入预审期，一批公司掀起“换所潮”。据上海证券报记者不完全统计，10月至今...",
       "priority": "medium",
       "sectors": [
         "综合"
       ],
-      "period": "noon",
+      "period": "night",
       "date": "2026-12-20",
-      "time": "--:--",
-      "keywords": [
-        "市场动态"
-      ]
+      "time": "18:18",
+      "keywords": []
     },
     {
-      "title": "53岁的达米安·贝特朗先后管过美宝莲、迪奥女装和诺悠翩雅。眼下集团业绩承压，阿尔诺没有让五名子女接手，而是把集团核心柱梁路易威登交给了职业经理人",
-      "source": "财新",
-      "url": "https://database.caixin.com/2026-12-16/102516194.html?cxapp_link=true",
-      "content": "53岁的达米安·贝特朗先后管过美宝莲、迪奥女装和诺悠翩雅。眼下集团业绩承压，阿尔诺没有让五名子女接手，而是把集团核心柱梁路易威登交给了职业经理人",
+      "title": "剑桥科技调整苏州鼎芯并购方案 延长业绩考核期并下调固定对价",
+      "source": "证券时报",
+      "url": "https://finance.sina.com.cn/jjxw/2026-12-21/doc-inkevhxk8849747.shtml",
+      "content": "证券时报记者 张一帆 在光通信板块高价并购频出的背景下，业绩是否可验证、交易方案能否保护中小股东权益，受到各方瞩目。 面对交易所的问询...",
       "priority": "medium",
       "sectors": [
         "综合"
       ],
-      "period": "noon",
+      "period": "night",
       "date": "2026-12-20",
-      "time": "--:--",
-      "keywords": [
-        "商圈"
-      ]
+      "time": "18:06",
+      "keywords": []
     },
     {
-      "title": "高端制造及科技硬件板块表现活跃，旅游、食品饮料等消费板块走弱，市场成交进一步收缩",
-      "source": "财新",
-      "url": "https://database.caixin.com/2026-12-15/102515720.html?cxapp_link=true",
-      "content": "高端制造及科技硬件板块表现活跃，旅游、食品饮料等消费板块走弱，市场成交进一步收缩",
-      "priority": "medium",
+      "title": "中际旭创、新易盛核心供应商来了！本周，2只新股申购",
+      "source": "证券时报",
+      "url": "https://finance.sina.com.cn/stock/marketresearch/2026-12-21/doc-inkevxva8603068.shtml",
+      "content": "本周有2只新股申购。 据目前安排，若无变化，本周（12月21日到25日）有2只新股申购。其中，创业板1只，北交所1只。 12月22日启动申购的宇隆科技...",
+      "priority": "low",
       "sectors": [
-        "消费"
+        "光模块"
       ],
-      "period": "noon",
+      "period": "night",
       "date": "2026-12-20",
-      "time": "--:--",
-      "keywords": [
-        "今日盘面"
-      ]
+      "time": "23:33",
+      "keywords": []
     },
     {
-      "title": "机构指出，中央经济工作会议把培育内需潜力列首位，体验消费、文旅康养和零售提升工程提供依据；元旦出行预期也带动旅游酒店等方向。交易集中在线下消费、出行和家电等内需",
-      "source": "财新",
-      "url": "https://database.caixin.com/2026-12-14/102515217.html?cxapp_link=true",
-      "content": "机构指出，中央经济工作会议把培育内需潜力列首位，体验消费、文旅康养和零售提升工程提供依据；元旦出行预期也带动旅游酒店等方向。交易集中在线下消费、出行和家电等内需方向",
-      "priority": "medium",
+      "title": "SpaceX难以留住用户使用Grok",
+      "source": "环球市场播报",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-21/doc-inkevxva8599227.shtml",
+      "content": " 今年 6 月，SpaceX 宣布以 600 亿美元收购 Cursor。此后，这家初创公司频繁将 SpaceX 的 AI 模型 Grok 设为其热门 AI 编程工具的默认模型。",
+      "priority": "low",
       "sectors": [
-        "消费"
+        "综合"
       ],
-      "period": "noon",
+      "period": "night",
       "date": "2026-12-20",
-      "time": "--:--",
-      "keywords": [
-        "今日盘面"
-      ]
+      "time": "23:28",
+      "keywords": []
     },
     {
-      "title": "尽管手机闪存芯片有了降价迹象但仍在高位，机构认为短期内AI将继续吸走芯片产能；消费者不愿为高价智能手机买单，短期内智能手机市场将变得更小更贵",
-      "source": "财新",
-      "url": "https://database.caixin.com/2026-12-14/102515071.html?cxapp_link=true",
-      "content": "尽管手机闪存芯片有了降价迹象但仍在高位，机构认为短期内AI将继续吸走芯片产能；消费者不愿为高价智能手机买单，短期内智能手机市场将变得更小更贵",
-      "priority": "medium",
+      "title": "中信建投：全球市场交易两则AI利好",
+      "source": "市场资讯",
+      "url": "https://finance.sina.com.cn/stock/marketresearch/2026-12-21/doc-inkevxvh1223575.shtml",
+      "content": "来源：中信建投证券研究 文|周君芝 付思雨 上周市场交易两份AI产业信息。 一是甲骨文提前交付算力，二是Anthropic正寻求通过大规模债务融资扩充算力储备（据报道）。",
+      "priority": "low",
       "sectors": [
-        "半导体",
-        "消费",
         "AI"
       ],
-      "period": "noon",
+      "period": "night",
       "date": "2026-12-20",
-      "time": "--:--",
-      "keywords": [
-        "数据图解"
-      ]
+      "time": "23:24",
+      "keywords": []
     },
     {
-      "title": "【本文系数据通用户提前专享】停发多年的摊余成本法债券基金重启了中小公募基金公司的生存窗口",
-      "source": "财新",
-      "url": "https://database.caixin.com/2026-12-12/102514613.html?cxapp_link=true",
-      "content": "【本文系数据通用户提前专享】停发多年的摊余成本法债券基金重启了中小公募基金公司的生存窗口",
-      "priority": "medium",
+      "title": "AI炒股，真的来了！",
+      "source": "券商中国",
+      "url": "https://finance.sina.com.cn/stock/marketresearch/2026-12-21/doc-inkevxvh1219171.shtml",
+      "content": "“AI替你下单”成为现实！ 近日，被誉为美国“散户大本营”的互联网券商Robinhood宣布，其智能体交易功能已直接接入Muse、ChatGPT和Grok Bot。",
+      "priority": "low",
+      "sectors": [
+        "AI"
+      ],
+      "period": "night",
+      "date": "2026-12-20",
+      "time": "23:19",
+      "keywords": []
+    },
+    {
+      "title": "OpenAI 叫停实验性 AI：智能体开始追求自身目标",
+      "source": "环球市场播报",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-21/doc-inkevxva8594192.shtml",
+      "content": "OpenAI 表示，在发现智能体开始追求自身目标后，公司关停了一款实验性人工智能模型。 该公司在解释此事的网络帖子中表示：“一名员工对智能体团队的配置出现失误...",
+      "priority": "low",
+      "sectors": [
+        "AI"
+      ],
+      "period": "night",
+      "date": "2026-12-20",
+      "time": "23:19",
+      "keywords": []
+    },
+    {
+      "title": "操盘必读：影响股市利好或利空消息_2026年12月21日_财经新闻",
+      "source": "股市直击",
+      "url": "https://finance.sina.com.cn/stock/cpbd/2026-12-21/doc-inkevxve3073238.shtml",
+      "content": "宏观新闻 1、12月18日，国务院总理李强主持召开国务院常务会议，听取公立医院改革工作进展情况汇报，研究预算管理制度改革有关工作，部署防灾减灾救灾和安全生产工作。",
+      "priority": "low",
       "sectors": [
         "综合"
       ],
-      "period": "noon",
+      "period": "night",
       "date": "2026-12-20",
-      "time": "--:--",
-      "keywords": [
-        "周刊提前读"
-      ]
+      "time": "23:19",
+      "keywords": []
     },
     {
-      "title": "六家国有大行中期分红比例集体提升至约31%，但下半年银行股上涨摊薄股息率，部分银行ETF遭遇明显净赎回。年末红利指数调规调样，银行股内部配置格局亦面临调整",
-      "source": "财新",
-      "url": "https://database.caixin.com/2026-12-11/102514400.html?cxapp_link=true",
-      "content": "六家国有大行中期分红比例集体提升至约31%，但下半年银行股上涨摊薄股息率，部分银行ETF遭遇明显净赎回。年末红利指数调规调样，银行股内部配置格局亦面临调整",
-      "priority": "medium",
+      "title": "OpenAI：发现一起内部模型安全事件",
+      "source": "滚动播报",
+      "url": "https://finance.sina.com.cn/stock/marketresearch/2026-12-21/doc-inkevxvh1220407.shtml",
+      "content": "来源：财联社 OpenAI发布公告称，于当地时间19日发现一款尚未获准对外部署的实验模型“EIM1”在内部测试中出现意外目标偏移。OpenAI已停止了这些智能体的活动...",
+      "priority": "low",
+      "sectors": [
+        "AI"
+      ],
+      "period": "night",
+      "date": "2026-12-20",
+      "time": "23:16",
+      "keywords": []
+    },
+    {
+      "title": "财经早报丨事关地方债、房地产、就业增收，韩文秀最新发声，证监会召开座谈会 聚焦稳市机制丨2026年12218日",
+      "source": "新浪证券",
+      "url": "https://finance.sina.com.cn/stock/y/2026-12-21/doc-inkevxux7684025.shtml",
+      "content": "【要闻汇总】  事关地方债、房地产、就业增收，韩文秀最新发声 12月20日，第18届中国经济年会（2026-2027）在北京举办。 中央财办分管日常工作的副主任...",
+      "priority": "low",
       "sectors": [
         "金融"
       ],
-      "period": "noon",
+      "period": "night",
       "date": "2026-12-20",
-      "time": "--:--",
+      "time": "23:16",
       "keywords": [
-        "市场洞察"
+        "早报",
+        "央行",
+        "股市"
       ]
     },
     {
-      "title": "今日科技股不复昨日盛况，算力硬件大幅调整，细分方向HBM、华为算力、光刻机、CPO、先进封装、存储芯片、华为昇腾等纷纷走低；防御板块再度走强，大消费板块维持上涨",
-      "source": "财新",
-      "url": "https://database.caixin.com/2026-12-11/102514367.html?cxapp_link=true",
-      "content": "今日科技股不复昨日盛况，算力硬件大幅调整，细分方向HBM、华为算力、光刻机、CPO、先进封装、存储芯片、华为昇腾等纷纷走低；防御板块再度走强，大消费板块维持上涨韧性",
-      "priority": "medium",
+      "title": "股海导航_2026年12月21日_沪深股市公告与交易提示",
+      "source": "股市直击",
+      "url": "https://finance.sina.com.cn/stock/s/2026-12-21/doc-inkevxva8593543.shtml",
+      "content": "【停牌】 603159 上海亚虹 301073 君亭酒店 【复牌】 无 【品大事】  2连板太极股份：不存在应披露而未披露的重大信息 太极股份披露股票交易异动公告称...",
+      "priority": "low",
       "sectors": [
-        "半导体",
-        "光模块",
-        "消费",
+        "综合"
+      ],
+      "period": "night",
+      "date": "2026-12-20",
+      "time": "23:12",
+      "keywords": [
+        "股海导航",
+        "沪深股市",
+        "公告提示"
+      ]
+    },
+    {
+      "title": "沙特领导的联军：胡塞武装袭击吉赞港",
+      "source": "环球市场播报",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-21/doc-inkevxve3064993.shtml",
+      "content": "沙特领导的军事联盟的一位发言人在 X 网站上发帖称，也门胡塞武装袭击了吉赞市初级和下游工业海港。 声明称，将对胡塞武装袭击平民和民用设施的行为作出回应。",
+      "priority": "low",
+      "sectors": [
+        "综合"
+      ],
+      "period": "night",
+      "date": "2026-12-20",
+      "time": "23:11",
+      "keywords": []
+    },
+    {
+      "title": "订单排到一个月后！又一国货全球爆单",
+      "source": "21世纪经济报道",
+      "url": "https://finance.sina.com.cn/stock/marketresearch/2026-12-21/doc-inkevxvh1216295.shtml",
+      "content": "又一国货，全球爆单了！ 据央视财经报道，今年，以“脆皮捏捏乐”为代表的解压玩具在社交平台走红，火到了全球多地。在浙江义乌，“脆皮捏捏乐”的海外订单量大增。",
+      "priority": "low",
+      "sectors": [
+        "综合"
+      ],
+      "period": "night",
+      "date": "2026-12-20",
+      "time": "23:06",
+      "keywords": []
+    },
+    {
+      "title": "锚定5%关口！美债交易员无视假期“真空期”，押注1月通胀与就业数据定方向",
+      "source": "智通财经APP",
+      "url": "https://finance.sina.com.cn/stock/hkstock/ggscyd/2026-12-21/doc-inkevtnz7800474.shtml",
+      "content": " 美国国债市场已将目光越过年末假期，转向下月公布的最新通胀和就业数据，以判断10年期国债收益率是否会继续徘徊在5%左右——这一水平距离数十年来的高点已不远。",
+      "priority": "low",
+      "sectors": [
+        "综合"
+      ],
+      "period": "night",
+      "date": "2026-12-20",
+      "time": "22:57",
+      "keywords": []
+    },
+    {
+      "title": "四大证券报头版头条内容精华摘要_2026年12月21日_财经新闻",
+      "source": "股市直击",
+      "url": "https://finance.sina.com.cn/stock/y/2026-12-21/doc-inkevtnz7796384.shtml",
+      "content": "12月21日（星期一），今日报刊头条主要内容精华如下： 中国证券报  国家数据局最新发布 国家数据局综合司关于向社会公开征求《国家数据基础设施建设行动计划（公开征求意见...",
+      "priority": "low",
+      "sectors": [
+        "综合"
+      ],
+      "period": "night",
+      "date": "2026-12-20",
+      "time": "22:57",
+      "keywords": [
+        "上证报",
+        "中证报",
+        "证券日报"
+      ]
+    },
+    {
+      "title": "【沥燃周报】亚洲燃料油累库加剧，沥青冬储观望为主",
+      "source": "市场资讯",
+      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-12-21/doc-inkevxva8608033.shtml",
+      "content": "",
+      "priority": "low",
+      "sectors": [
+        "综合"
+      ],
+      "period": "night",
+      "date": "2026-12-20",
+      "time": "22:30",
+      "keywords": []
+    },
+    {
+      "title": "原油周报：中东冲突持续扰动，地缘溢价有所增加",
+      "source": "市场资讯",
+      "url": "https://finance.sina.com.cn/china/gncj/2026-12-21/doc-inkevxve3083940.shtml",
+      "content": "",
+      "priority": "low",
+      "sectors": [
+        "能源"
+      ],
+      "period": "night",
+      "date": "2026-12-20",
+      "time": "22:30",
+      "keywords": []
+    },
+    {
+      "title": "告别“拼价差”，售电转向“拼能力”（经济时评）",
+      "source": "人民日报",
+      "url": "https://finance.sina.com.cn/jjxw/2026-12-21/doc-inkevtnz7779613.shtml",
+      "content": "告别“拼价差”，售电转向“拼能力”（经济时评） 王云杉 《人民日报》（2026年12月21日第10版） 全国统一电力市场正加快建设，零售市场与现货、辅助服务...",
+      "priority": "low",
+      "sectors": [
+        "综合"
+      ],
+      "period": "night",
+      "date": "2026-12-20",
+      "time": "22:16",
+      "keywords": []
+    },
+    {
+      "title": "人民日报：中国以自身高质量发展为世界提供稳定性",
+      "source": "人民日报",
+      "url": "https://finance.sina.com.cn/jjxw/2026-12-21/doc-inkevtph3171144.shtml",
+      "content": "中国以自身高质量发展为世界提供稳定性 《人民日报》（2026年12月21日第03版） 中央经济工作会议日前在北京举行。会议关于培育和激发内需潜力、推动经济转型发展...",
+      "priority": "low",
+      "sectors": [
+        "综合"
+      ],
+      "period": "night",
+      "date": "2026-12-20",
+      "time": "22:16",
+      "keywords": []
+    },
+    {
+      "title": "人民时评：涵养克制使用AI的能力",
+      "source": "人民日报",
+      "url": "https://finance.sina.com.cn/jjxw/2026-12-21/doc-inkevtpe8690675.shtml",
+      "content": "涵养克制使用AI的能力（人民时评） 王 坤 《人民日报》（2026年12月21日第05版） 近段时间，多所大学向师生发放词元（Token），引发关注。",
+      "priority": "low",
+      "sectors": [
         "AI"
       ],
-      "period": "noon",
+      "period": "night",
       "date": "2026-12-20",
-      "time": "--:--",
-      "keywords": [
-        "今日盘面"
-      ]
+      "time": "22:16",
+      "keywords": []
     },
     {
-      "title": "在年末出行、元旦春节临近促消费预期刺激下，大消费板块盘中活跃，旅游酒店、冰雪经济、白酒等涨幅靠前",
-      "source": "财新",
-      "url": "https://database.caixin.com/2026-12-10/102513952.html?cxapp_link=true",
-      "content": "在年末出行、元旦春节临近促消费预期刺激下，大消费板块盘中活跃，旅游酒店、冰雪经济、白酒等涨幅靠前",
-      "priority": "medium",
+      "title": "人民日报望海楼：“四看”中国经济有底气",
+      "source": "人民日报",
+      "url": "https://finance.sina.com.cn/jjxw/2026-12-21/doc-inkevtph3171098.shtml",
+      "content": "“四看”中国经济有底气 望海楼《人民日报》 （2026年12月21日第01版） “当前，中国经济向新向优向好发展，‘十五五’实现良好开局，正在为世界提供越来越多投资机遇...",
+      "priority": "low",
       "sectors": [
-        "消费"
+        "综合"
       ],
-      "period": "noon",
+      "period": "night",
       "date": "2026-12-20",
-      "time": "--:--",
-      "keywords": [
-        "今日盘面"
-      ]
+      "time": "22:16",
+      "keywords": []
     },
     {
-      "title": "低评级债务信用利差显著扩大，部分银行贷款违约率2027年或升至5%至6%",
-      "source": "财新",
-      "url": "https://database.caixin.com/2026-12-10/102513831.html?cxapp_link=true",
-      "content": "低评级债务信用利差显著扩大，部分银行贷款违约率2027年或升至5%至6%",
-      "priority": "medium",
+      "title": "美债交易员已将目光投向明年初 通胀和就业数据将成关注焦点",
+      "source": "环球市场播报",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-21/doc-inkevtpe8686981.shtml",
+      "content": " 美国国债市场的目光已越过年末假期，转向下月公布的最新通胀和就业数据，以判断10年期国债收益率是否会继续徘徊在5%左右，而该水平距离数十年来的高点不远。",
+      "priority": "low",
+      "sectors": [
+        "综合"
+      ],
+      "period": "night",
+      "date": "2026-12-20",
+      "time": "22:09",
+      "keywords": []
+    },
+    {
+      "title": "SpaceX因天气和发射台故障推迟星舰试飞",
+      "source": "环球市场播报",
+      "url": "https://finance.sina.com.cn/7x24/2026-12-21/doc-inkevtpe8669006.shtml",
+      "content": " SpaceX推迟了周日星舰火箭的发射尝试，将这款飞行器的第16次试飞至少推迟到周一。公司直播的一位主持人表示，SpaceX用于向火箭加注推进剂的地面系统出现泄漏。",
+      "priority": "low",
+      "sectors": [
+        "综合"
+      ],
+      "period": "night",
+      "date": "2026-12-20",
+      "time": "21:23",
+      "keywords": []
+    },
+    {
+      "title": "贝森特抨击伊朗：把核野心置于民众取暖之上，天然气短缺已致学校停课、家庭断电",
+      "source": "环球市场播报",
+      "url": "https://finance.sina.com.cn/7x24/2026-12-21/doc-inkevtpe8664508.shtml",
+      "content": " 美国财长贝森特周日在社交媒体平台发帖称，伊朗领导层将核野心和代理人战争置于民众需求之上，与此同时，日益恶化的天然气短缺正迫使全国多地学校停课、电力中断。",
+      "priority": "low",
+      "sectors": [
+        "能源"
+      ],
+      "period": "night",
+      "date": "2026-12-20",
+      "time": "21:14",
+      "keywords": []
+    },
+    {
+      "title": "Anthropic和OpenAI即将取代英伟达 成为AI投资风向标",
+      "source": "环球市场播报",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-21/doc-inkevpfc7876286.shtml",
+      "content": "英伟达已不再像过去那样是人工智能（AI）市场人气的风向标。该公司股价需要上涨一倍才能重返历史高点，而新近上市的Anthropic以及即将加入的OpenAI和Nscale正准备主导AI交...",
+      "priority": "low",
+      "sectors": [
+        "半导体",
+        "AI"
+      ],
+      "period": "night",
+      "date": "2026-12-20",
+      "time": "20:47",
+      "keywords": []
+    },
+    {
+      "title": "美国共和党参议员加大对卢特尼克的批评 并质疑英伟达可信度",
+      "source": "环球市场播报",
+      "url": "https://finance.sina.com.cn/7x24/2026-12-21/doc-inkevhxq1482659.shtml",
+      "content": " 美国共和党参议员周日加大了对商务部长卢特尼克的批评力度，质疑商务部在芯片出口管制方面的处理方式，以及卢特尼克对英伟达先进芯片如何流出的处理方式。",
+      "priority": "low",
+      "sectors": [
+        "半导体"
+      ],
+      "period": "night",
+      "date": "2026-12-20",
+      "time": "18:20",
+      "keywords": []
+    },
+    {
+      "title": "中央农村工作会议定调强农主线 农业上市公司迎发展新机遇",
+      "source": "上海证券报",
+      "url": "https://finance.sina.com.cn/stock/relnews/cn/2026-12-21/doc-inkevhxf7960833.shtml",
+      "content": "◎记者刘立王乔琪 12月17日至18日，中央农村工作会议在北京召开。会议对2027年“三农”工作作出部署，提出要着力保障粮食等重要农产品稳定供给，统筹保数量、保多样、保质量...",
+      "priority": "low",
+      "sectors": [
+        "综合"
+      ],
+      "period": "night",
+      "date": "2026-12-20",
+      "time": "18:19",
+      "keywords": []
+    },
+    {
+      "title": "创新、扩能、强基 现代化产业体系建设“纲举目张”",
+      "source": "上海证券报",
+      "url": "https://finance.sina.com.cn/roll/2026-12-21/doc-inkevpfk3226742.shtml",
+      "content": "◎记者李雁争 中央经济工作会议把“因地制宜发展新质生产力，加快建设现代化产业体系”作为推动经济转型发展的重要任务加以部署。近日，工业和信息化部、科技部...",
+      "priority": "low",
+      "sectors": [
+        "综合"
+      ],
+      "period": "night",
+      "date": "2026-12-20",
+      "time": "18:19",
+      "keywords": []
+    },
+    {
+      "title": "华人文化拟亿元增持ST华谊",
+      "source": "上海证券报",
+      "url": "https://finance.sina.com.cn/stock/relnews/cn/2026-12-21/doc-inkevhxq1485510.shtml",
+      "content": "◎记者杨翔菲 12月18日晚，在公司股票收盘价连续三日低于1元后，ST华谊（原名“华谊兄弟”）披露公告称，其重整产业投资人华人文化有限责任公司（简称“华人文化”）拟以不低于1...",
+      "priority": "low",
       "sectors": [
         "金融"
       ],
-      "period": "noon",
+      "period": "night",
       "date": "2026-12-20",
-      "time": "--:--",
-      "keywords": [
-        "华尔街原声"
-      ]
+      "time": "18:18",
+      "keywords": []
     },
     {
-      "title": "这项措施可能让对冲基金经理获得可观的意外收获，在投资回报强劲的年份，可以获得巨额收益",
-      "source": "财新",
-      "url": "https://database.caixin.com/2026-12-10/102513823.html?cxapp_link=true",
-      "content": "这项措施可能让对冲基金经理获得可观的意外收获，在投资回报强劲的年份，可以获得巨额收益",
-      "priority": "medium",
+      "title": "国产GPU开启具身智能训练验证 性能与商业化迎来关键考验",
+      "source": "上海证券报",
+      "url": "https://finance.sina.com.cn/stock/hyyj/2026-12-21/doc-inkevhxk8861133.shtml",
+      "content": "◎记者严晓菲钱佳滢 天数智芯完成具身智能模型2万步零中断训练，沐曦股份首颗自研面向机器人的“大小脑一体”芯片计划于2028年量产……具身智能赛道正成为国产GPU厂商的新训练场...",
+      "priority": "low",
+      "sectors": [
+        "机器人",
+        "AI"
+      ],
+      "period": "night",
+      "date": "2026-12-20",
+      "time": "18:18",
+      "keywords": []
+    },
+    {
+      "title": "智能驾驶2026：从“智驾平权”驶向“敢用好用”",
+      "source": "上海证券报",
+      "url": "https://finance.sina.com.cn/stock/auto/2026-12-21/doc-inkevhxf7955706.shtml",
+      "content": "◎记者 邱思雨 俞立严 2026年，国产智驾硬件总成本被压进5000元以内，借着“智驾平权”，技术红利从高端车型下放到普通家用车；无人商用车在矿山...",
+      "priority": "low",
+      "sectors": [
+        "综合"
+      ],
+      "period": "night",
+      "date": "2026-12-20",
+      "time": "18:15",
+      "keywords": []
+    },
+    {
+      "title": "证券时报：“国家队”稳市如何加力才能事半功倍？",
+      "source": "证券时报",
+      "url": "https://finance.sina.com.cn/jjxw/2026-12-21/doc-inkevhxq1474096.shtml",
+      "content": "证券时报记者 谭楚丹 孙翔峰 证券时报网友留言：为什么“国家队”的动向总给人一种神秘感？能不能打明牌，免得各种“小作文”猜来猜去？",
+      "priority": "low",
+      "sectors": [
+        "综合"
+      ],
+      "period": "night",
+      "date": "2026-12-20",
+      "time": "18:06",
+      "keywords": []
+    },
+    {
+      "title": "艾森科特给特朗普的信息：我不会糊弄你",
+      "source": "环球市场播报",
+      "url": "https://finance.sina.com.cn/7x24/2026-12-21/doc-inkevhxk8845138.shtml",
+      "content": "以色列总理艾森科特周二在将与特朗普首次面对面会晤时，最先要说的事情之一就是：我对你永远实话实说。 据一位了解这位新总理想法的高级以色列官员透露...",
+      "priority": "low",
       "sectors": [
         "综合"
       ],
       "period": "noon",
       "date": "2026-12-20",
-      "time": "--:--",
-      "keywords": [
-        "市场动态"
-      ]
+      "time": "17:57",
+      "keywords": []
     },
     {
-      "title": "全市场超过 4400 只个股下跌。整体看，权重股撑住指数，小盘股和题材股普遍回落，量子科技和旅游酒店两大板块维持上涨韧性",
-      "source": "财新",
-      "url": "https://database.caixin.com/2026-12-09/102513548.html?cxapp_link=true",
-      "content": "全市场超过 4400 只个股下跌。整体看，权重股撑住指数，小盘股和题材股普遍回落，量子科技和旅游酒店两大板块维持上涨韧性",
-      "priority": "medium",
-      "sectors": [
-        "消费"
-      ],
-      "period": "noon",
-      "date": "2026-12-20",
-      "time": "--:--",
-      "keywords": [
-        "今日盘面"
-      ]
-    },
-    {
-      "title": "近年来，全球投资者对中国量化机构的咨询明显增加，尤其关注市场中性策略",
-      "source": "财新",
-      "url": "https://database.caixin.com/2026-12-09/102513440.html?cxapp_link=true",
-      "content": "近年来，全球投资者对中国量化机构的咨询明显增加，尤其关注市场中性策略",
-      "priority": "medium",
+      "title": "鲁比奥对共和党能否赢得2028年大选持怀疑态度",
+      "source": "环球市场播报",
+      "url": "https://finance.sina.com.cn/7x24/2026-12-21/doc-inkevhxk8827713.shtml",
+      "content": "美国国务卿鲁比奥曾讨论2028年总统大选，其曾对友人表示，他对任何共和党候选人能赢得2028年总统大选都持怀疑态度。 早在共和党中期选举失利之前，鲁比奥就已表达过怀疑。",
+      "priority": "low",
       "sectors": [
         "综合"
       ],
       "period": "noon",
       "date": "2026-12-20",
-      "time": "--:--",
-      "keywords": [
-        "市场动态"
-      ]
+      "time": "17:11",
+      "keywords": []
     },
     {
-      "title": "机构认为，这轮算力调整反映的是预期变化。调整的源头主要在海外",
-      "source": "财新",
-      "url": "https://database.caixin.com/2026-12-07/102512726.html?cxapp_link=true",
-      "content": "机构认为，这轮算力调整反映的是预期变化。调整的源头主要在海外",
-      "priority": "medium",
+      "title": "卢特尼克因英伟达芯片问题再遭共和党批评",
+      "source": "环球市场播报",
+      "url": "https://finance.sina.com.cn/7x24/2026-12-21/doc-inkevhxn3319808.shtml",
+      "content": "美国共和党参议员批评商务部长卢特尼克对其部门芯片出口管制的处理，质疑他关于先进英伟达芯片去向的解释。 参议员吉姆·班克斯拒绝卢特尼克把责任推给特朗普政府其他官员的...",
+      "priority": "low",
       "sectors": [
+        "半导体"
+      ],
+      "period": "noon",
+      "date": "2026-12-20",
+      "time": "17:09",
+      "keywords": []
+    },
+    {
+      "title": "美国参议院通过先进AI芯片出口管制法案 众议院料于周一表决",
+      "source": "环球市场播报",
+      "url": "https://finance.sina.com.cn/7x24/2026-12-21/doc-inkevhxn3317072.shtml",
+      "content": "在围绕英伟达首席执行官黄仁勋的争议发生后，美国参议院通过了针对先进人工智能（AI）芯片及设备的新出口管制法案。 一名参议院助手表示...",
+      "priority": "low",
+      "sectors": [
+        "半导体",
         "AI"
       ],
       "period": "noon",
       "date": "2026-12-20",
-      "time": "--:--",
-      "keywords": [
-        "今日盘面"
-      ]
-    },
-    {
-      "title": "人工智能投资回报将逐渐从基础设施建设者扩展至不同企业、行业及地区的应用受益者",
-      "source": "财新",
-      "url": "https://database.caixin.com/2026-12-07/102512602.html?cxapp_link=true",
-      "content": "人工智能投资回报将逐渐从基础设施建设者扩展至不同企业、行业及地区的应用受益者",
-      "priority": "medium",
-      "sectors": [
-        "综合"
-      ],
-      "period": "noon",
-      "date": "2026-12-20",
-      "time": "--:--",
-      "keywords": [
-        "研报精华"
-      ]
+      "time": "17:04",
+      "keywords": []
     },
     {
       "title": "纳德拉建议AI网络防御按算力成本定价",
@@ -1159,1145 +727,6 @@
       "date": "2026-12-20",
       "time": "16:31",
       "keywords": []
-    },
-    {
-      "title": "油轮在伊拉克近海被击中，残骸落至另一艘锚泊油轮",
-      "source": "环球市场播报",
-      "url": "https://finance.sina.com.cn/7x24/2026-12-21/doc-inkevarq3419829.shtml",
-      "content": " 伊拉克安全媒体小组称，一艘油轮在伊拉克领海内遭一架不明无人机攻击。油轮SHT2于周日下午13时55分在船对船转运区内被攻击。",
-      "priority": "low",
-      "sectors": [
-        "综合"
-      ],
-      "period": "noon",
-      "date": "2026-12-20",
-      "time": "16:02",
-      "keywords": []
-    },
-    {
-      "title": "基石资本总裁范永武：具身智能仍存多项难题待攻克，数据获取难度突出",
-      "source": "金融一线",
-      "url": "https://finance.sina.com.cn/jryx/bank/2026-12-20/doc-inkevars1521704.shtml",
-      "content": "12月20日金融一线消息，国民财富发展研究合作平台“创新生态”大会今日在北京举行。 基石资本总裁、合伙人范永武表示，从具身智能来看，做产业依然脱离不了Gartner曲线。",
-      "priority": "low",
-      "sectors": [
-        "机器人"
-      ],
-      "period": "noon",
-      "date": "2026-12-20",
-      "time": "14:55",
-      "keywords": []
-    },
-    {
-      "title": "Alphabet欧洲销售额1000亿美元 在爱尔兰以外欧盟地区仅缴纳3.62亿美元税款",
-      "source": "环球市场播报",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-20/doc-inkevars1517449.shtml",
-      "content": "Alphabet的主要利润来源是广告业务，其10-K年度报告显示，该公司去年在美国缴纳了170亿美元所得税。 Google母公司Alphabet报告称，2025年在爱尔兰以外的欧盟地区仅缴纳了3...",
-      "priority": "low",
-      "sectors": [
-        "综合"
-      ],
-      "period": "noon",
-      "date": "2026-12-20",
-      "time": "14:50",
-      "keywords": []
-    },
-    {
-      "title": "688186董事长，被取保候审",
-      "source": "上海证券报",
-      "url": "https://finance.sina.com.cn/jjxw/2026-12-20/doc-inkevars1514340.shtml",
-      "content": "今日看点 ▼聚焦一：广大特材（688186）：董事长因涉嫌内幕交易案被取保候审 公司于2026年12月19日收到公司实际控制人之一、董事长兼总经理徐卫明通知...",
-      "priority": "low",
-      "sectors": [
-        "综合"
-      ],
-      "period": "noon",
-      "date": "2026-12-20",
-      "time": "14:40",
-      "keywords": []
-    },
-    {
-      "title": "深度机智创始人陈凯：具身智能技术路径已清晰，后续重点聚焦研发投入",
-      "source": "金融一线",
-      "url": "https://finance.sina.com.cn/jryx/bank/2026-12-20/doc-inkevars1508478.shtml",
-      "content": "12月20日金融一线消息，国民财富发展研究合作平台“创新生态”大会今日在北京举行。 深度机智创始人陈凯认为，大模型在具身智能上的表现持续提升...",
-      "priority": "low",
-      "sectors": [
-        "机器人"
-      ],
-      "period": "noon",
-      "date": "2026-12-20",
-      "time": "14:31",
-      "keywords": []
-    },
-    {
-      "title": "原力灵机创始人唐文斌谈机器人发展方向：兼顾智能与灵巧能力",
-      "source": "金融一线",
-      "url": "https://finance.sina.com.cn/jryx/bank/2026-12-20/doc-inkevarn8875337.shtml",
-      "content": "12月20日金融一线消息，国民财富发展研究合作平台“创新生态”大会今日在北京举行。 原力灵机创始人兼CEO唐文斌表示，机器人发展包含两大核心维度：一是智能...",
-      "priority": "low",
-      "sectors": [
-        "机器人"
-      ],
-      "period": "noon",
-      "date": "2026-12-20",
-      "time": "14:13",
-      "keywords": []
-    },
-    {
-      "title": "手术机器人“小巨人”，终止科创板IPO",
-      "source": "滚动播报",
-      "url": "https://finance.sina.com.cn/roll/2026-12-20/doc-inkevarq3370339.shtml",
-      "content": "来源：科创板日报 本周（12月14日至12月20日），共4家公司更新科创板IPO进展。 其中，思哲睿科创板IPO终止注册；擎科生物、云洲智能、海和药物更新了招股说明书。",
-      "priority": "low",
-      "sectors": [
-        "机器人"
-      ],
-      "period": "noon",
-      "date": "2026-12-20",
-      "time": "14:04",
-      "keywords": []
-    },
-    {
-      "title": "讯兔科技创始人李罗丹：Token只是阶段性过渡模式，价值将锚定在决策本身",
-      "source": "金融一线",
-      "url": "https://finance.sina.com.cn/jryx/bank/2026-12-20/doc-inkeuwim8099563.shtml",
-      "content": "12月20日金融一线消息，国民财富发展研究合作平台“创新生态”大会今日在北京举行。 讯兔科技创始人兼CEO李罗丹表示，AI对商业本质最核心的冲击在于...",
-      "priority": "low",
-      "sectors": [
-        "综合"
-      ],
-      "period": "noon",
-      "date": "2026-12-20",
-      "time": "13:50",
-      "keywords": []
-    },
-    {
-      "title": "海致科技合伙人孙君博：发挥大模型泛化能力，保障可追溯性、可解释性是关键",
-      "source": "金融一线",
-      "url": "https://finance.sina.com.cn/jryx/bank/2026-12-20/doc-inkeuwis3472139.shtml",
-      "content": "12月20日金融一线消息，国民财富发展研究合作平台“创新生态”大会今日在北京举行。 金融等属于AI落地难度较高的领域，针对FDE类公司，帮助企业、政府...",
-      "priority": "low",
-      "sectors": [
-        "AI"
-      ],
-      "period": "noon",
-      "date": "2026-12-20",
-      "time": "13:13",
-      "keywords": []
-    },
-    {
-      "title": "拟重罚3.9亿元！天普股份易主造假案未来三大关注点",
-      "source": "市场资讯",
-      "url": "https://finance.sina.com.cn/stock/s/2026-12-20/doc-inkeuwis3462768.shtml",
-      "content": "来源：资本秘闻 证监会一纸公告揭开了天普股份（605255）易主事件背后的重重黑幕，也被市场视为今年A股财务造假案的典型。 事件起源于2025年8月。",
-      "priority": "low",
-      "sectors": [
-        "综合"
-      ],
-      "period": "noon",
-      "date": "2026-12-20",
-      "time": "12:55",
-      "keywords": []
-    },
-    {
-      "title": "嘉兴市委宣传部部长，出任高校党委书记",
-      "source": "滚动播报",
-      "url": "https://finance.sina.com.cn/stock/2026-12-20/doc-inkevarq3366080.shtml",
-      "content": "来源：嘉兴大学、浙江发布、浙江大学、中共湖州市委组织部 近日，嘉兴大学官网“现任领导”栏更新显示：张东和已任嘉兴大学党委书记。",
-      "priority": "low",
-      "sectors": [
-        "综合"
-      ],
-      "period": "noon",
-      "date": "2026-12-20",
-      "time": "12:30",
-      "keywords": []
-    },
-    {
-      "title": "2.2亿元无偿支持资金未到账！*ST康乐被北交所问询，庭外重组与保壳再添变数",
-      "source": "每日经济新闻",
-      "url": "https://finance.sina.com.cn/roll/2026-12-20/doc-inkeuwim8055232.shtml",
-      "content": "每经记者|黄博文每经编辑|陈俊杰 12月20日晚间，*ST康乐（BJ920575，股价2.93元）披露风险提示公告。四家财务投资人未能按照约定在12月20日之前支付2...",
-      "priority": "low",
-      "sectors": [
-        "综合"
-      ],
-      "period": "noon",
-      "date": "2026-12-20",
-      "time": "12:29",
-      "keywords": []
-    },
-    {
-      "title": "仙乐健康拟向子公司广东仙乐划转约1.88亿元资产并增资",
-      "source": "北京商报",
-      "url": "https://finance.sina.com.cn/stock/relnews/cn/2026-12-20/doc-inkeuwhf9567197.shtml",
-      "content": "北京商报讯（记者郭秀娟王悦彤）12月20日，仙乐健康发布公告称，公司拟将营养健康食品生产业务相关资产及人员一并划转至全资子公司仙乐健康科技（广东）有限公司（以下简称...",
-      "priority": "low",
-      "sectors": [
-        "综合"
-      ],
-      "period": "noon",
-      "date": "2026-12-20",
-      "time": "12:06",
-      "keywords": []
-    },
-    {
-      "title": "清华大学计算机系长聘教授钱学海：如何降低Token成本是一项重要课题",
-      "source": "金融一线",
-      "url": "https://finance.sina.com.cn/jryx/bank/2026-12-20/doc-inkeurzp8158777.shtml",
-      "content": "12月20日金融一线消息，国民财富发展研究合作平台“创新生态”大会今日在北京举行。 清华大学计算机系长聘教授、高性能所副所长钱学海表示...",
-      "priority": "low",
-      "sectors": [
-        "综合"
-      ],
-      "period": "morning",
-      "date": "2026-12-20",
-      "time": "11:39",
-      "keywords": []
-    },
-    {
-      "title": "广田集团，控股股东拟大手笔增持，股价仅剩0.88元！",
-      "source": "证券时报网",
-      "url": "https://finance.sina.com.cn/stock/relnews/cn/2026-12-20/doc-inkeurzp8149530.shtml",
-      "content": "12月20日晚间，广田集团(002482)公告，控股股东深圳市特区建工集团有限公司（下称“特区建工集团”）计划自本公告披露之日起6个月内以集中竞价方式增持公司股份。",
-      "priority": "low",
-      "sectors": [
-        "金融"
-      ],
-      "period": "morning",
-      "date": "2026-12-20",
-      "time": "10:55",
-      "keywords": []
-    },
-    {
-      "title": "中国证监会原首席顾问梁定邦：人工智能时代金融业的发展",
-      "source": "金融一线",
-      "url": "https://finance.sina.com.cn/jryx/bank/2026-12-20/doc-inkeurzu3523523.shtml",
-      "content": "12月20日，国民财富发展研究合作平台“创新生态”大会成功举办，香港证监会原主席、中国证监会原首席顾问梁定邦出席并做主旨演讲。",
-      "priority": "low",
-      "sectors": [
-        "金融"
-      ],
-      "period": "morning",
-      "date": "2026-12-20",
-      "time": "10:51",
-      "keywords": []
-    },
-    {
-      "title": "上海出租车新政今日实施！首次将网约车并入“出租汽车”，拒载甩客、臭车、平台未按规定报送数据等将被罚",
-      "source": "21世纪经济报道",
-      "url": "https://finance.sina.com.cn/wm/2026-12-20/doc-inkeurzs9023078.shtml",
-      "content": "据澎湃新闻报道，2026年12月20日，新版《上海市出租汽车条例》（以下简称新《条例》）正式施行。新《条例》最大的变化，就是把巡游出租车与网约车第一次被装进同一部法规...",
-      "priority": "low",
-      "sectors": [
-        "消费"
-      ],
-      "period": "morning",
-      "date": "2026-12-20",
-      "time": "10:50",
-      "keywords": []
-    },
-    {
-      "title": "股价仅剩0.88元！广田集团控股股东拟出手增持：最高2.66亿元",
-      "source": "大河财立方",
-      "url": "https://finance.sina.com.cn/stock/relnews/cn/2026-12-20/doc-inkeurzp8158795.shtml",
-      "content": "【大河财立方消息】股价跌至0.88元后，广田集团控股股东抛出最高2.66亿元的增持计划。 12月20日，广田集团公告称，控股股东深圳市特区建工集团有限公司（以下简称特区建工...",
-      "priority": "low",
-      "sectors": [
-        "金融"
-      ],
-      "period": "morning",
-      "date": "2026-12-20",
-      "time": "10:47",
-      "keywords": []
-    },
-    {
-      "title": "【本文系数据通用户提前专享】这位华人厨师的死，被视为美国",
-      "source": "财新",
-      "url": "https://database.caixin.com/2026-12-19/102516959.html?cxapp_link=true",
-      "content": "【本文系数据通用户提前专享】这位华人厨师的死，被视为美国",
-      "priority": "low",
-      "sectors": [
-        "综合"
-      ],
-      "period": "noon",
-      "date": "2026-12-20",
-      "time": "--:--",
-      "keywords": [
-        "周刊提前读"
-      ]
-    },
-    {
-      "title": "【本文系数据通用户提前专享】细胞与基因疗法赛道的发展或将洗牌，患者仍期待更创新的支付方案",
-      "source": "财新",
-      "url": "https://database.caixin.com/2026-12-19/102516980.html?cxapp_link=true",
-      "content": "【本文系数据通用户提前专享】细胞与基因疗法赛道的发展或将洗牌，患者仍期待更创新的支付方案",
-      "priority": "low",
-      "sectors": [
-        "综合"
-      ],
-      "period": "noon",
-      "date": "2026-12-20",
-      "time": "--:--",
-      "keywords": [
-        "周刊提前读"
-      ]
-    },
-    {
-      "title": "消费者对充电宝安全问题高度敏感，产品召回、3C标识等字眼都会触发条件反射；多家充电宝品牌的客服人员表示，新国标在电芯、电路、测试等环节都提出了更高要求，增加了成",
-      "source": "财新",
-      "url": "https://database.caixin.com/2026-12-19/102517062.html?cxapp_link=true",
-      "content": "消费者对充电宝安全问题高度敏感，产品召回、3C标识等字眼都会触发条件反射；多家充电宝品牌的客服人员表示，新国标在电芯、电路、测试等环节都提出了更高要求，增加了成本",
-      "priority": "low",
-      "sectors": [
-        "消费"
-      ],
-      "period": "noon",
-      "date": "2026-12-20",
-      "time": "--:--",
-      "keywords": [
-        "数据图解"
-      ]
-    },
-    {
-      "title": "地缘风险溢价与低库存共振，液化石油气短期偏强运行",
-      "source": "财新",
-      "url": "https://database.caixin.com/2026-12-19/102517031.html?cxapp_link=true",
-      "content": "地缘风险溢价与低库存共振，液化石油气短期偏强运行",
-      "priority": "low",
-      "sectors": [
-        "能源"
-      ],
-      "period": "noon",
-      "date": "2026-12-20",
-      "time": "--:--",
-      "keywords": [
-        "CCI快报"
-      ]
-    },
-    {
-      "title": "【本文系数据通用户提前专享】创造更多体验型、融合型、带情绪价值的新场景，正被视为提振消费的有效路径，金融支持消费也开始跟着场景走",
-      "source": "财新",
-      "url": "https://database.caixin.com/2026-12-19/102516970.html?cxapp_link=true",
-      "content": "【本文系数据通用户提前专享】创造更多体验型、融合型、带情绪价值的新场景，正被视为提振消费的有效路径，金融支持消费也开始跟着场景走",
-      "priority": "low",
-      "sectors": [
-        "消费",
-        "金融"
-      ],
-      "period": "noon",
-      "date": "2026-12-20",
-      "time": "--:--",
-      "keywords": [
-        "周刊提前读"
-      ]
-    },
-    {
-      "title": "【本文系数据通用户提前专享】试点园区面临绿电供给适配不足、企业转型动力偏弱、碳管控精细化不足等问题，商业模式能否打通是市场化资金介入的关键",
-      "source": "财新",
-      "url": "https://database.caixin.com/2026-12-19/102516967.html?cxapp_link=true",
-      "content": "【本文系数据通用户提前专享】试点园区面临绿电供给适配不足、企业转型动力偏弱、碳管控精细化不足等问题，商业模式能否打通是市场化资金介入的关键",
-      "priority": "low",
-      "sectors": [
-        "综合"
-      ],
-      "period": "noon",
-      "date": "2026-12-20",
-      "time": "--:--",
-      "keywords": [
-        "周刊提前读"
-      ]
-    },
-    {
-      "title": "市场近期仍以窄幅震荡为主，科技和红利股呈现明显的跷跷板走势",
-      "source": "财新",
-      "url": "https://database.caixin.com/2026-12-18/102516787.html?cxapp_link=true",
-      "content": "市场近期仍以窄幅震荡为主，科技和红利股呈现明显的跷跷板走势",
-      "priority": "low",
-      "sectors": [
-        "综合"
-      ],
-      "period": "noon",
-      "date": "2026-12-20",
-      "time": "--:--",
-      "keywords": [
-        "今日盘面"
-      ]
-    },
-    {
-      "title": "2027年高带宽存储器供应已全部售罄，客户累计资金承诺达410亿美元",
-      "source": "财新",
-      "url": "https://database.caixin.com/2026-12-18/102516778.html?cxapp_link=true",
-      "content": "2027年高带宽存储器供应已全部售罄，客户累计资金承诺达410亿美元",
-      "priority": "low",
-      "sectors": [
-        "综合"
-      ],
-      "period": "noon",
-      "date": "2026-12-20",
-      "time": "--:--",
-      "keywords": [
-        "华尔街原声"
-      ]
-    },
-    {
-      "title": "他的言论进一步表明，尽管黄仁勋已向英伟达董事会和国会议员道歉，但其个人行为引发的丑闻所造成的影响远未结束",
-      "source": "财新",
-      "url": "https://database.caixin.com/2026-12-18/102516699.html?cxapp_link=true",
-      "content": "他的言论进一步表明，尽管黄仁勋已向英伟达董事会和国会议员道歉，但其个人行为引发的丑闻所造成的影响远未结束",
-      "priority": "low",
-      "sectors": [
-        "半导体"
-      ],
-      "period": "noon",
-      "date": "2026-12-20",
-      "time": "--:--",
-      "keywords": [
-        "市场动态"
-      ]
-    },
-    {
-      "title": "结果来自一项正在进行的临床试验的期中分析，并不意味着该疫苗最终一定会取得成功",
-      "source": "财新",
-      "url": "https://database.caixin.com/2026-12-18/102516654.html?cxapp_link=true",
-      "content": "结果来自一项正在进行的临床试验的期中分析，并不意味着该疫苗最终一定会取得成功",
-      "priority": "low",
-      "sectors": [
-        "医药"
-      ],
-      "period": "noon",
-      "date": "2026-12-20",
-      "time": "--:--",
-      "keywords": [
-        "市场动态"
-      ]
-    },
-    {
-      "title": "这是特朗普的否决决定第二次被国会推翻。上一次发生在其首个总统任期即将结束之际，当时他竞选连任失败",
-      "source": "财新",
-      "url": "https://database.caixin.com/2026-12-18/102516652.html?cxapp_link=true",
-      "content": "这是特朗普的否决决定第二次被国会推翻。上一次发生在其首个总统任期即将结束之际，当时他竞选连任失败",
-      "priority": "low",
-      "sectors": [
-        "综合"
-      ],
-      "period": "noon",
-      "date": "2026-12-20",
-      "time": "--:--",
-      "keywords": [
-        "市场动态"
-      ]
-    },
-    {
-      "title": "客户账户服务中断约12天后恢复，未发现客户资金被盗，但部分客户个人信息可能泄露",
-      "source": "财新",
-      "url": "https://database.caixin.com/2026-12-17/102516368.html?cxapp_link=true",
-      "content": "客户账户服务中断约12天后恢复，未发现客户资金被盗，但部分客户个人信息可能泄露",
-      "priority": "low",
-      "sectors": [
-        "综合"
-      ],
-      "period": "noon",
-      "date": "2026-12-20",
-      "time": "--:--",
-      "keywords": [
-        "华尔街原声"
-      ]
-    },
-    {
-      "title": "这一转变凸显出科技股领涨的行情让位于抛售潮后，全球投资者如何重新审视亚洲市场",
-      "source": "财新",
-      "url": "https://database.caixin.com/2026-12-17/102516337.html?cxapp_link=true",
-      "content": "这一转变凸显出科技股领涨的行情让位于抛售潮后，全球投资者如何重新审视亚洲市场",
-      "priority": "low",
-      "sectors": [
-        "综合"
-      ],
-      "period": "noon",
-      "date": "2026-12-20",
-      "time": "--:--",
-      "keywords": [
-        "市场动态"
-      ]
-    },
-    {
-      "title": "公司目标于2027年上半年上市，具体时间表仍将取决于市场环境及新产品表现",
-      "source": "财新",
-      "url": "https://database.caixin.com/2026-12-17/102516329.html?cxapp_link=true",
-      "content": "公司目标于2027年上半年上市，具体时间表仍将取决于市场环境及新产品表现",
-      "priority": "low",
-      "sectors": [
-        "综合"
-      ],
-      "period": "noon",
-      "date": "2026-12-20",
-      "time": "--:--",
-      "keywords": [
-        "华尔街原声"
-      ]
-    },
-    {
-      "title": "这让AI技术研发企业的盈利能力受到质疑",
-      "source": "财新",
-      "url": "https://database.caixin.com/2026-12-17/102516328.html?cxapp_link=true",
-      "content": "这让AI技术研发企业的盈利能力受到质疑",
-      "priority": "low",
-      "sectors": [
-        "AI"
-      ],
-      "period": "noon",
-      "date": "2026-12-20",
-      "time": "--:--",
-      "keywords": [
-        "市场动态"
-      ]
-    },
-    {
-      "title": "法案经过修订，以避免波及梅赛德斯-奔驰集团，该公司近20%的股权由中资持有",
-      "source": "财新",
-      "url": "https://database.caixin.com/2026-12-17/102516313.html?cxapp_link=true",
-      "content": "法案经过修订，以避免波及梅赛德斯-奔驰集团，该公司近20%的股权由中资持有",
-      "priority": "low",
-      "sectors": [
-        "综合"
-      ],
-      "period": "noon",
-      "date": "2026-12-20",
-      "time": "--:--",
-      "keywords": [
-        "市场动态"
-      ]
-    },
-    {
-      "title": "一位知情人士称，卢拉上个月与卡尼会晤后提议举行三方会议",
-      "source": "财新",
-      "url": "https://database.caixin.com/2026-12-16/102515918.html?cxapp_link=true",
-      "content": "一位知情人士称，卢拉上个月与卡尼会晤后提议举行三方会议",
-      "priority": "low",
-      "sectors": [
-        "综合"
-      ],
-      "period": "noon",
-      "date": "2026-12-20",
-      "time": "--:--",
-      "keywords": [
-        "市场动态"
-      ]
-    },
-    {
-      "title": "AI投资热潮带来的价格压力已具有持续性，预计美国通胀率直至2029年才会回落至2%",
-      "source": "财新",
-      "url": "https://database.caixin.com/2026-12-16/102515914.html?cxapp_link=true",
-      "content": "AI投资热潮带来的价格压力已具有持续性，预计美国通胀率直至2029年才会回落至2%",
-      "priority": "low",
-      "sectors": [
-        "AI"
-      ],
-      "period": "noon",
-      "date": "2026-12-20",
-      "time": "--:--",
-      "keywords": [
-        "华尔街原声"
-      ]
-    },
-    {
-      "title": "人民币本轮涨势有望创下2011年以来最长季度连涨纪录，持续时间已超过2016年底以来的前三轮周期",
-      "source": "财新",
-      "url": "https://database.caixin.com/2026-12-16/102515911.html?cxapp_link=true",
-      "content": "人民币本轮涨势有望创下2011年以来最长季度连涨纪录，持续时间已超过2016年底以来的前三轮周期",
-      "priority": "low",
-      "sectors": [
-        "综合"
-      ],
-      "period": "noon",
-      "date": "2026-12-20",
-      "time": "--:--",
-      "keywords": [
-        "市场动态"
-      ]
-    },
-    {
-      "title": "一线城市二手住宅销售价格环比由上月上涨0.2%转为下降0.2%，近三年上海二手住宅成交均价下降15.2%，但包含商用房在内的二手房整体成交量却增长了63.7%",
-      "source": "财新",
-      "url": "https://database.caixin.com/2026-12-15/102515814.html?cxapp_link=true",
-      "content": "一线城市二手住宅销售价格环比由上月上涨0.2%转为下降0.2%，近三年上海二手住宅成交均价下降15.2%，但包含商用房在内的二手房整体成交量却增长了63.7%",
-      "priority": "low",
-      "sectors": [
-        "综合"
-      ],
-      "period": "noon",
-      "date": "2026-12-20",
-      "time": "--:--",
-      "keywords": [
-        "数据图解"
-      ]
-    },
-    {
-      "title": "韩国将持续改善资本市场透明度及公司治理，政府拟采取一切必要措施维护股市稳定",
-      "source": "财新",
-      "url": "https://database.caixin.com/2026-12-15/102515500.html?cxapp_link=true",
-      "content": "韩国将持续改善资本市场透明度及公司治理，政府拟采取一切必要措施维护股市稳定",
-      "priority": "low",
-      "sectors": [
-        "综合"
-      ],
-      "period": "noon",
-      "date": "2026-12-20",
-      "time": "--:--",
-      "keywords": [
-        "华尔街原声"
-      ]
-    },
-    {
-      "title": "夜间交易目前以散户为主，纳斯达克拟推出全天候交易的代币化证券市场",
-      "source": "财新",
-      "url": "https://database.caixin.com/2026-12-15/102515489.html?cxapp_link=true",
-      "content": "夜间交易目前以散户为主，纳斯达克拟推出全天候交易的代币化证券市场",
-      "priority": "low",
-      "sectors": [
-        "综合"
-      ],
-      "period": "noon",
-      "date": "2026-12-20",
-      "time": "--:--",
-      "keywords": [
-        "华尔街原声"
-      ]
-    },
-    {
-      "title": "这项利息支出分担协议凸显企业正设法应对数据中心融资成本飙升的问题。由于担心大规模支出能否获得回报，投资者要求更高回报率，才愿意继续为AI基础设施建设提供资金",
-      "source": "财新",
-      "url": "https://database.caixin.com/2026-12-15/102515486.html?cxapp_link=true",
-      "content": "这项利息支出分担协议凸显企业正设法应对数据中心融资成本飙升的问题。由于担心大规模支出能否获得回报，投资者要求更高回报率，才愿意继续为AI基础设施建设提供资金",
-      "priority": "low",
-      "sectors": [
-        "AI"
-      ],
-      "period": "noon",
-      "date": "2026-12-20",
-      "time": "--:--",
-      "keywords": [
-        "市场动态"
-      ]
-    },
-    {
-      "title": "预测2026年12月低风险及估值等因子表现更优",
-      "source": "财新",
-      "url": "https://database.caixin.com/2026-12-14/102515249.html?cxapp_link=true",
-      "content": "预测2026年12月低风险及估值等因子表现更优",
-      "priority": "low",
-      "sectors": [
-        "综合"
-      ],
-      "period": "noon",
-      "date": "2026-12-20",
-      "time": "--:--",
-      "keywords": [
-        "量化观察"
-      ]
-    },
-    {
-      "title": "鉴于银行通过提供信贷推动经济增长，银行股持续疲软可能是令人担忧的经济信号",
-      "source": "财新",
-      "url": "https://database.caixin.com/2026-12-14/102515050.html?cxapp_link=true",
-      "content": "鉴于银行通过提供信贷推动经济增长，银行股持续疲软可能是令人担忧的经济信号",
-      "priority": "low",
-      "sectors": [
-        "金融"
-      ],
-      "period": "noon",
-      "date": "2026-12-20",
-      "time": "--:--",
-      "keywords": [
-        "市场动态"
-      ]
-    },
-    {
-      "title": "美元多头指出，尽管AI驱动的股市涨势近期似乎出现裂痕，但美元依然从其传统避险属性中受益",
-      "source": "财新",
-      "url": "https://database.caixin.com/2026-12-14/102515047.html?cxapp_link=true",
-      "content": "美元多头指出，尽管AI驱动的股市涨势近期似乎出现裂痕，但美元依然从其传统避险属性中受益",
-      "priority": "low",
-      "sectors": [
-        "黄金",
-        "AI"
-      ],
-      "period": "noon",
-      "date": "2026-12-20",
-      "time": "--:--",
-      "keywords": [
-        "市场动态"
-      ]
-    },
-    {
-      "title": "新季丰产叠加库存累积，供强需弱下红枣盘面破位下跌",
-      "source": "财新",
-      "url": "https://database.caixin.com/2026-12-13/102514909.html?cxapp_link=true",
-      "content": "新季丰产叠加库存累积，供强需弱下红枣盘面破位下跌",
-      "priority": "low",
-      "sectors": [
-        "综合"
-      ],
-      "period": "noon",
-      "date": "2026-12-20",
-      "time": "--:--",
-      "keywords": [
-        "CCI快报"
-      ]
-    },
-    {
-      "title": "【本文系数据通用户提前专享】经历了过去一年多的跑马圈地后，2027年国内算力中心市场参与者将以芯片产能为锚，规划未来的增长节奏",
-      "source": "财新",
-      "url": "https://database.caixin.com/2026-12-12/102514605.html?cxapp_link=true",
-      "content": "【本文系数据通用户提前专享】经历了过去一年多的跑马圈地后，2027年国内算力中心市场参与者将以芯片产能为锚，规划未来的增长节奏",
-      "priority": "low",
-      "sectors": [
-        "半导体",
-        "AI"
-      ],
-      "period": "noon",
-      "date": "2026-12-20",
-      "time": "--:--",
-      "keywords": [
-        "周刊提前读"
-      ]
-    },
-    {
-      "title": "【本文系数据通用户提前专享】中国汽车品牌市场份额攀升，本地化经营仍待深化",
-      "source": "财新",
-      "url": "https://database.caixin.com/2026-12-12/102514604.html?cxapp_link=true",
-      "content": "【本文系数据通用户提前专享】中国汽车品牌市场份额攀升，本地化经营仍待深化",
-      "priority": "low",
-      "sectors": [
-        "消费"
-      ],
-      "period": "noon",
-      "date": "2026-12-20",
-      "time": "--:--",
-      "keywords": [
-        "周刊提前读"
-      ]
-    },
-    {
-      "title": "【本文系数据通用户提前专享】新一届以色列政府将面临何种挑战？又将会如何牵动中东地区错综复杂的局势走向？",
-      "source": "财新",
-      "url": "https://database.caixin.com/2026-12-12/102514602.html?cxapp_link=true",
-      "content": "【本文系数据通用户提前专享】新一届以色列政府将面临何种挑战？又将会如何牵动中东地区错综复杂的局势走向？",
-      "priority": "low",
-      "sectors": [
-        "综合"
-      ],
-      "period": "noon",
-      "date": "2026-12-20",
-      "time": "--:--",
-      "keywords": [
-        "周刊提前读"
-      ]
-    },
-    {
-      "title": "目前人工智能投资热潮正面临越来越大的财务和政治阻力，彭博预计2027年这一引擎对全球经济的拉动作用将会减弱",
-      "source": "财新",
-      "url": "https://database.caixin.com/2026-12-12/102514596.html?cxapp_link=true",
-      "content": "目前人工智能投资热潮正面临越来越大的财务和政治阻力，彭博预计2027年这一引擎对全球经济的拉动作用将会减弱",
-      "priority": "low",
-      "sectors": [
-        "综合"
-      ],
-      "period": "noon",
-      "date": "2026-12-20",
-      "time": "--:--",
-      "keywords": [
-        "市场洞察"
-      ]
-    },
-    {
-      "title": "【本文系数据通用户提前专享】在上一轮债务危机中，希腊有三轮清理政府拖欠账款行动，为何结果迥异？如何才能防止边清边欠？",
-      "source": "财新",
-      "url": "https://database.caixin.com/2026-12-12/102514594.html?cxapp_link=true",
-      "content": "【本文系数据通用户提前专享】在上一轮债务危机中，希腊有三轮清理政府拖欠账款行动，为何结果迥异？如何才能防止边清边欠？",
-      "priority": "low",
-      "sectors": [
-        "综合"
-      ],
-      "period": "noon",
-      "date": "2026-12-20",
-      "time": "--:--",
-      "keywords": [
-        "周刊提前读"
-      ]
-    },
-    {
-      "title": "【本文系数据通用户提前专享】从智能体攻击，到密钥数学公式可被破解，AI风险敞口大开，全球准备好了吗？",
-      "source": "财新",
-      "url": "https://database.caixin.com/2026-12-12/102514592.html?cxapp_link=true",
-      "content": "【本文系数据通用户提前专享】从智能体攻击，到密钥数学公式可被破解，AI风险敞口大开，全球准备好了吗？",
-      "priority": "low",
-      "sectors": [
-        "AI"
-      ],
-      "period": "noon",
-      "date": "2026-12-20",
-      "time": "--:--",
-      "keywords": [
-        "周刊提前读"
-      ]
-    },
-    {
-      "title": "【本文系数据通用户提前专享】作为高度数字化的国际金融中心，香港成为观察此轮全球网络攻击浪潮的一个重要样本",
-      "source": "财新",
-      "url": "https://database.caixin.com/2026-12-12/102514591.html?cxapp_link=true",
-      "content": "【本文系数据通用户提前专享】作为高度数字化的国际金融中心，香港成为观察此轮全球网络攻击浪潮的一个重要样本",
-      "priority": "low",
-      "sectors": [
-        "金融"
-      ],
-      "period": "noon",
-      "date": "2026-12-20",
-      "time": "--:--",
-      "keywords": [
-        "周刊提前读"
-      ]
-    },
-    {
-      "title": "【本文系数据通用户提前专享】人工智能体集群引发的新一轮全球黑客风暴，逼近金融系统，催促各方合作应对",
-      "source": "财新",
-      "url": "https://database.caixin.com/2026-12-12/102514590.html?cxapp_link=true",
-      "content": "【本文系数据通用户提前专享】人工智能体集群引发的新一轮全球黑客风暴，逼近金融系统，催促各方合作应对",
-      "priority": "low",
-      "sectors": [
-        "金融",
-        "AI"
-      ],
-      "period": "noon",
-      "date": "2026-12-20",
-      "time": "--:--",
-      "keywords": [
-        "周刊提前读"
-      ]
-    },
-    {
-      "title": "顶级资本愿意在一个公司没有任何产品的情况下，把估值推到410亿美元",
-      "source": "财新",
-      "url": "https://database.caixin.com/2026-12-11/102514246.html?cxapp_link=true",
-      "content": "顶级资本愿意在一个公司没有任何产品的情况下，把估值推到410亿美元",
-      "priority": "low",
-      "sectors": [
-        "综合"
-      ],
-      "period": "noon",
-      "date": "2026-12-20",
-      "time": "--:--",
-      "keywords": [
-        "商圈"
-      ]
-    },
-    {
-      "title": "这单商业史上最大的交易，终止在了一个比定价更早的阶段",
-      "source": "财新",
-      "url": "https://database.caixin.com/2026-12-11/102514226.html?cxapp_link=true",
-      "content": "这单商业史上最大的交易，终止在了一个比定价更早的阶段",
-      "priority": "low",
-      "sectors": [
-        "综合"
-      ],
-      "period": "noon",
-      "date": "2026-12-20",
-      "time": "--:--",
-      "keywords": [
-        "交易簿"
-      ]
-    },
-    {
-      "title": "攻击者向包括彭博新闻在内的多家新闻媒体，公布了他们声称窃取到的部分资料样本",
-      "source": "财新",
-      "url": "https://database.caixin.com/2026-12-11/102514199.html?cxapp_link=true",
-      "content": "攻击者向包括彭博新闻在内的多家新闻媒体，公布了他们声称窃取到的部分资料样本",
-      "priority": "low",
-      "sectors": [
-        "综合"
-      ],
-      "period": "noon",
-      "date": "2026-12-20",
-      "time": "--:--",
-      "keywords": [
-        "市场动态"
-      ]
-    },
-    {
-      "title": "美国议员已将三项出口管制措施纳入预计未来几天通过的年度国防法案，其中包括《硬件技术管制多边协调法案》（MATCH Act）",
-      "source": "财新",
-      "url": "https://database.caixin.com/2026-12-10/102513827.html?cxapp_link=true",
-      "content": "美国议员已将三项出口管制措施纳入预计未来几天通过的年度国防法案，其中包括《硬件技术管制多边协调法案》（MATCH Act）",
-      "priority": "low",
-      "sectors": [
-        "综合"
-      ],
-      "period": "noon",
-      "date": "2026-12-20",
-      "time": "--:--",
-      "keywords": [
-        "市场动态"
-      ]
-    },
-    {
-      "title": "即使这项禁令作为独立法案获得参众两院通过，也不能确定特朗普是否会将其签署成法",
-      "source": "财新",
-      "url": "https://database.caixin.com/2026-12-10/102513819.html?cxapp_link=true",
-      "content": "即使这项禁令作为独立法案获得参众两院通过，也不能确定特朗普是否会将其签署成法",
-      "priority": "low",
-      "sectors": [
-        "综合"
-      ],
-      "period": "noon",
-      "date": "2026-12-20",
-      "time": "--:--",
-      "keywords": [
-        "市场动态"
-      ]
-    },
-    {
-      "title": "上个月，一种用于智能手机数据存储的通用芯片的合约价格近两年来首次下降。与此同时，服务器组件价格趋于停滞",
-      "source": "财新",
-      "url": "https://database.caixin.com/2026-12-09/102513434.html?cxapp_link=true",
-      "content": "上个月，一种用于智能手机数据存储的通用芯片的合约价格近两年来首次下降。与此同时，服务器组件价格趋于停滞",
-      "priority": "low",
-      "sectors": [
-        "半导体"
-      ],
-      "period": "noon",
-      "date": "2026-12-20",
-      "time": "--:--",
-      "keywords": [
-        "市场动态"
-      ]
-    },
-    {
-      "title": "前沿AI模型加速迭代，网络攻击与安全防御技术之间的竞争日益激烈",
-      "source": "财新",
-      "url": "https://database.caixin.com/2026-12-09/102513432.html?cxapp_link=true",
-      "content": "前沿AI模型加速迭代，网络攻击与安全防御技术之间的竞争日益激烈",
-      "priority": "low",
-      "sectors": [
-        "AI"
-      ],
-      "period": "noon",
-      "date": "2026-12-20",
-      "time": "--:--",
-      "keywords": [
-        "华尔街原声"
-      ]
-    },
-    {
-      "title": "超5200只个股上涨，商业航天、人形机器人、半导体等方向表现活跃，银行、白酒逆势回调",
-      "source": "财新",
-      "url": "https://database.caixin.com/2026-12-08/102513240.html?cxapp_link=true",
-      "content": "超5200只个股上涨，商业航天、人形机器人、半导体等方向表现活跃，银行、白酒逆势回调",
-      "priority": "low",
-      "sectors": [
-        "半导体",
-        "机器人",
-        "消费",
-        "金融"
-      ],
-      "period": "noon",
-      "date": "2026-12-20",
-      "time": "--:--",
-      "keywords": [
-        "今日盘面"
-      ]
-    },
-    {
-      "title": "夜间交易买卖价差明显扩大，主要价格发现过程仍集中于常规交易时段",
-      "source": "财新",
-      "url": "https://database.caixin.com/2026-12-08/102513060.html?cxapp_link=true",
-      "content": "夜间交易买卖价差明显扩大，主要价格发现过程仍集中于常规交易时段",
-      "priority": "low",
-      "sectors": [
-        "综合"
-      ],
-      "period": "noon",
-      "date": "2026-12-20",
-      "time": "--:--",
-      "keywords": [
-        "华尔街原声"
-      ]
-    },
-    {
-      "title": "估值及公司治理问题或阻碍双方达成协议，合并谈判终止未必影响马斯克的AI战略",
-      "source": "财新",
-      "url": "https://database.caixin.com/2026-12-08/102513043.html?cxapp_link=true",
-      "content": "估值及公司治理问题或阻碍双方达成协议，合并谈判终止未必影响马斯克的AI战略",
-      "priority": "low",
-      "sectors": [
-        "AI"
-      ],
-      "period": "noon",
-      "date": "2026-12-20",
-      "time": "--:--",
-      "keywords": [
-        "华尔街原声"
-      ]
-    },
-    {
-      "title": "中国基准10年期国债收益率约为1.55%，而美国国债收益率为5.02%。2021年底，中国国债收益率比美国国债高出约127个基点",
-      "source": "财新",
-      "url": "https://database.caixin.com/2026-12-08/102513034.html?cxapp_link=true",
-      "content": "中国基准10年期国债收益率约为1.55%，而美国国债收益率为5.02%。2021年底，中国国债收益率比美国国债高出约127个基点",
-      "priority": "low",
-      "sectors": [
-        "综合"
-      ],
-      "period": "noon",
-      "date": "2026-12-20",
-      "time": "--:--",
-      "keywords": [
-        "市场动态"
-      ]
-    },
-    {
-      "title": "在马斯克首次披露这些特别委员会的存在不到两个月后，特斯拉率先出人意料地宣布终止谈判",
-      "source": "财新",
-      "url": "https://database.caixin.com/2026-12-08/102513031.html?cxapp_link=true",
-      "content": "在马斯克首次披露这些特别委员会的存在不到两个月后，特斯拉率先出人意料地宣布终止谈判",
-      "priority": "low",
-      "sectors": [
-        "综合"
-      ],
-      "period": "noon",
-      "date": "2026-12-20",
-      "time": "--:--",
-      "keywords": [
-        "市场动态"
-      ]
-    },
-    {
-      "title": "在美元融资成本高企之际，越来越多与中国贸易联系紧密的国际矿业公司进入人民币债券市场",
-      "source": "财新",
-      "url": "https://database.caixin.com/2026-12-08/102513030.html?cxapp_link=true",
-      "content": "在美元融资成本高企之际，越来越多与中国贸易联系紧密的国际矿业公司进入人民币债券市场",
-      "priority": "low",
-      "sectors": [
-        "综合"
-      ],
-      "period": "noon",
-      "date": "2026-12-20",
-      "time": "--:--",
-      "keywords": [
-        "市场动态"
-      ]
-    },
-    {
-      "title": "疫情以来的趋势正在延续，新一代交易者通过结合投资与赌博元素的应用程序大量涌入市场",
-      "source": "财新",
-      "url": "https://database.caixin.com/2026-12-08/102513028.html?cxapp_link=true",
-      "content": "疫情以来的趋势正在延续，新一代交易者通过结合投资与赌博元素的应用程序大量涌入市场",
-      "priority": "low",
-      "sectors": [
-        "综合"
-      ],
-      "period": "noon",
-      "date": "2026-12-20",
-      "time": "--:--",
-      "keywords": [
-        "市场动态"
-      ]
-    },
-    {
-      "title": "前三季度电子材料业务利润总额同比增长近三倍，联营企业投资收益下降制约整体盈利表现，经营现金流同比下降逾五成",
-      "source": "财新",
-      "url": "https://database.caixin.com/2026-12-07/102512734.html?cxapp_link=true",
-      "content": "前三季度电子材料业务利润总额同比增长近三倍，联营企业投资收益下降制约整体盈利表现，经营现金流同比下降逾五成",
-      "priority": "low",
-      "sectors": [
-        "综合"
-      ],
-      "period": "noon",
-      "date": "2026-12-20",
-      "time": "--:--",
-      "keywords": [
-        "公司速递"
-      ]
-    },
-    {
-      "title": "也门方向，5日胡塞武装公开威胁将打击位于利雅得市中心的办公地点，并警告航空公司沙特领空“未来数小时”不安全",
-      "source": "财新",
-      "url": "https://database.caixin.com/2026-12-07/102512498.html?cxapp_link=true",
-      "content": "也门方向，5日胡塞武装公开威胁将打击位于利雅得市中心的办公地点，并警告航空公司沙特领空“未来数小时”不安全",
-      "priority": "low",
-      "sectors": [
-        "综合"
-      ],
-      "period": "noon",
-      "date": "2026-12-20",
-      "time": "--:--",
-      "keywords": [
-        "霍尔木兹周报"
-      ]
-    },
-    {
-      "title": "受损液化天然气生产设施预计2029年恢复运营，部分天然气扩产项目因设备运输受阻而延期",
-      "source": "财新",
-      "url": "https://database.caixin.com/2026-12-07/102512478.html?cxapp_link=true",
-      "content": "受损液化天然气生产设施预计2029年恢复运营，部分天然气扩产项目因设备运输受阻而延期",
-      "priority": "low",
-      "sectors": [
-        "能源"
-      ],
-      "period": "noon",
-      "date": "2026-12-20",
-      "time": "--:--",
-      "keywords": [
-        "华尔街原声"
-      ]
-    },
-    {
-      "title": "英伟达宣布推迟发布完整季度财务报告时披露了上述消息",
-      "source": "财新",
-      "url": "https://database.caixin.com/2026-12-07/102512431.html?cxapp_link=true",
-      "content": "英伟达宣布推迟发布完整季度财务报告时披露了上述消息",
-      "priority": "low",
-      "sectors": [
-        "半导体"
-      ],
-      "period": "noon",
-      "date": "2026-12-20",
-      "time": "--:--",
-      "keywords": [
-        "市场动态"
-      ]
-    },
-    {
-      "title": "该行在香港、印度、巴基斯坦、新加坡、肯尼亚、尼日利亚和博茨瓦纳等市场的网站此前均发布了关于数字服务维护的通知，但未说明中断的原因或预计持续时间",
-      "source": "财新",
-      "url": "https://database.caixin.com/2026-12-07/102512429.html?cxapp_link=true",
-      "content": "该行在香港、印度、巴基斯坦、新加坡、肯尼亚、尼日利亚和博茨瓦纳等市场的网站此前均发布了关于数字服务维护的通知，但未说明中断的原因或预计持续时间",
-      "priority": "low",
-      "sectors": [
-        "综合"
-      ],
-      "period": "noon",
-      "date": "2026-12-20",
-      "time": "--:--",
-      "keywords": [
-        "市场动态"
-      ]
-    },
-    {
-      "title": "期权市场的变化显示，部分交易员开始更加关注人民币走弱的风险",
-      "source": "财新",
-      "url": "https://database.caixin.com/2026-12-07/102512418.html?cxapp_link=true",
-      "content": "期权市场的变化显示，部分交易员开始更加关注人民币走弱的风险",
-      "priority": "low",
-      "sectors": [
-        "综合"
-      ],
-      "period": "noon",
-      "date": "2026-12-20",
-      "time": "--:--",
-      "keywords": [
-        "市场动态"
-      ]
     }
   ]
 }
