@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24T23:13:01.222929",
+  "updated": "2026-12-25T06:54:31.751710",
   "total": 150,
   "sources": [
     "新浪财经",
@@ -7,56 +7,279 @@
     "Tushare"
   ],
   "priority_dist": {
-    "high": 26,
-    "medium": 26,
-    "low": 98
+    "high": 40,
+    "medium": 29,
+    "low": 81
   },
   "items": [
     {
-      "title": "四大证券报头版头条内容精华摘要_2026年12月25日_财经新闻",
-      "source": "股市直击",
-      "url": "https://finance.sina.com.cn/stock/y/2026-12-25/doc-inkfhyfa0906721.shtml",
-      "content": "12月25日（星期五），今日报刊头条主要内容精华如下： 中国证券报 央行行长潘功胜会见 香港金管局总裁余伟文 中国人民银行消息，2026年12月24日...",
+      "title": "苹果如何在动荡的科技行业中击败竞争对手",
+      "source": "环球市场播报",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-25/doc-inkfircm7116872.shtml",
+      "content": "对于全球最大的科技公司而言，过去几个月可谓跌宕起伏，但苹果（Apple）却是个例外。它的秘诀是什么？ 纪律性 当超大规模云服务商（Hyperscalers）集体投入数万亿美元推进...",
+      "priority": "high",
+      "sectors": [
+        "综合"
+      ],
+      "period": "morning",
+      "date": "2026-12-25",
+      "time": "06:52",
+      "keywords": []
+    },
+    {
+      "title": "杨德龙：人工智能技术不断突破带来的时代红利和风险",
+      "source": "新浪基金",
+      "url": "https://finance.sina.com.cn/money/fund/jjsy/2026-12-25/doc-inkfirau0882527.shtml",
+      "content": "当前我们正处于人类的第四次科技革命，也就是人工智能革命之中。在AI科技革命之下有哪些投资机会值得关注？ 回想一下过去20年，你错过了哪些时代红利？",
+      "priority": "high",
+      "sectors": [
+        "综合"
+      ],
+      "period": "morning",
+      "date": "2026-12-25",
+      "time": "06:31",
+      "keywords": []
+    },
+    {
+      "title": "Anthropic市值破2.1万亿美元，AI智能体主导约半数内部研发",
+      "source": "环球市场播报",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-25/doc-inkfirau0881475.shtml",
+      "content": "当地时间12月24日，Anthropic（NASDAQ： ANT）收涨2.71%至157.05美元，总市值升至约2.10万亿美元。在连续两个交易日累计增加约2570亿美元市值后...",
+      "priority": "high",
+      "sectors": [
+        "AI"
+      ],
+      "period": "morning",
+      "date": "2026-12-25",
+      "time": "06:30",
+      "keywords": []
+    },
+    {
+      "title": "A股利好！外资机构发布2027年展望 看好中国股市",
+      "source": "市场资讯",
+      "url": "https://finance.sina.com.cn/stock/roll/2026-12-25/doc-inkfirau0877050.shtml",
+      "content": "来源：中国商报 临近年末，摩根大通、高盛、摩根士丹利陆续发布2027年中国股市展望，3家机构均看好中国股市反弹。 以本周三（12月23日）收盘点位为基准...",
+      "priority": "high",
+      "sectors": [
+        "综合"
+      ],
+      "period": "morning",
+      "date": "2026-12-25",
+      "time": "06:23",
+      "keywords": []
+    },
+    {
+      "title": "辽宁彰武金通村镇银行获批解散 由阜新银行全面承接",
+      "source": "金融一线",
+      "url": "https://finance.sina.com.cn/jryx/bank/2026-12-25/doc-inkfircm7090972.shtml",
+      "content": "12月25日金融一线消息，辽宁金融监管局发布批复，同意解散辽宁彰武金通村镇银行股份有限公司。该行全部业务、资产、债权债务、机构网点...",
+      "priority": "high",
+      "sectors": [
+        "金融"
+      ],
+      "period": "morning",
+      "date": "2026-12-25",
+      "time": "06:09",
+      "keywords": []
+    },
+    {
+      "title": "徐昊获批出任融盛财险财务负责人",
+      "source": "金融一线",
+      "url": "https://finance.sina.com.cn/jryx/hm/2026-12-25/doc-inkfirci6508950.shtml",
+      "content": "12月25日金融一线消息，辽宁金融监管局发布批复，核准徐昊融盛财产保险股份有限公司财务负责人的任职资格。",
+      "priority": "high",
+      "sectors": [
+        "综合"
+      ],
+      "period": "morning",
+      "date": "2026-12-25",
+      "time": "06:08",
+      "keywords": []
+    },
+    {
+      "title": "章爱军获批出任江苏昆山农村商业银行总审计师",
+      "source": "金融一线",
+      "url": "https://finance.sina.com.cn/jryx/hm/2026-12-25/doc-inkfirau0866292.shtml",
+      "content": "12月25日金融一线消息，苏州金融监管分局发布批复，核准章爱军江苏昆山农村商业银行股份有限公司总审计师的任职资格。",
+      "priority": "high",
+      "sectors": [
+        "金融"
+      ],
+      "period": "morning",
+      "date": "2026-12-25",
+      "time": "06:07",
+      "keywords": []
+    },
+    {
+      "title": "赣州银行增资扩股方案获批",
+      "source": "金融一线",
+      "url": "https://finance.sina.com.cn/jryx/bank/2026-12-25/doc-inkfirau0865661.shtml",
+      "content": "12月25日金融一线消息，江西金融监管发布批复，同意赣州银行增资扩股方案。",
+      "priority": "high",
+      "sectors": [
+        "金融"
+      ],
+      "period": "morning",
+      "date": "2026-12-25",
+      "time": "06:06",
+      "keywords": []
+    },
+    {
+      "title": "江西裕民银行股权变更获批 南昌水业集团受让9.5%股权",
+      "source": "金融一线",
+      "url": "https://finance.sina.com.cn/jryx/bank/2026-12-25/doc-inkfirau0864763.shtml",
+      "content": "12月25日金融一线消息，国家金融监督管理总局江西金融监管局发布批复（赣金监复〔2026〕234号），同意江西裕民银行股份有限公司股权变更事项...",
+      "priority": "high",
+      "sectors": [
+        "金融"
+      ],
+      "period": "morning",
+      "date": "2026-12-25",
+      "time": "06:04",
+      "keywords": []
+    },
+    {
+      "title": "中国建设银行株洲市分行被罚30万元：内控管理不到位导致发生案件",
+      "source": "金融一线",
+      "url": "https://finance.sina.com.cn/jryx/fd/2026-12-25/doc-inkfirau0862742.shtml",
+      "content": " 12月25日金融一线消息，据国家金融监督管理总局株洲监管分局行政处罚信息公示列表显示，中国建设银行股份有限公司株洲市分行因内控管理不到位导致发生案件被罚款30万元。",
+      "priority": "high",
+      "sectors": [
+        "金融"
+      ],
+      "period": "morning",
+      "date": "2026-12-25",
+      "time": "06:00",
+      "keywords": []
+    },
+    {
+      "title": "900亿AI芯片龙头瑞芯微，午后跌停",
+      "source": "21世纪经济报道",
+      "url": "https://finance.sina.com.cn/wm/2026-12-25/doc-inkfirca7043092.shtml",
+      "content": " 21财经雷达数据显示，12月25日午后，AI芯片龙头瑞芯微盘中跌停，截至发稿，该股报213.21元/股，成交额48.8亿元，最新市值为903亿元。",
+      "priority": "high",
+      "sectors": [
+        "半导体",
+        "AI"
+      ],
+      "period": "night",
+      "date": "2026-12-25",
+      "time": "05:54",
+      "keywords": []
+    },
+    {
+      "title": "华软科技（002453）被警示，投资者索赔分析",
+      "source": "市场资讯",
+      "url": "https://finance.sina.com.cn/stock/gmwq/rightscase/2026-12-25/doc-inkfirci6498689.shtml",
+      "content": "近日，华软科技（002453）公告，公司收到收到中国证券监督管理委员会北京监管局（以下简称“北京证监局”）出具 的《关于对金陵华软科技股份有限公司、翟辉...",
       "priority": "high",
       "sectors": [
         "综合"
       ],
       "period": "night",
-      "date": "2026-12-24",
-      "time": "23:02",
-      "keywords": [
-        "上证报",
-        "中证报",
-        "证券日报"
-      ]
-    },
-    {
-      "title": "伦铝逼空未了，LME一个月内第四次出手！隔夜升水上限再砍一半",
-      "source": "市场资讯",
-      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-12-25/doc-inkfhyfr6589625.shtml",
-      "content": "来源：华尔街见闻 尽管伦铝现货升水已从一个月前的逾400美元暴跌至22美元，伦敦金属交易所（LME）仍在加码干预，试图化解这场持续困扰全球铝市场的逼空危机。",
-      "priority": "high",
-      "sectors": [
-        "有色"
-      ],
-      "period": "night",
-      "date": "2026-12-24",
-      "time": "22:45",
+      "date": "2026-12-25",
+      "time": "05:48",
       "keywords": []
     },
     {
-      "title": "美股多只网络安全ETF创下历史新高",
-      "source": "环球市场播报",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-25/doc-inkfhiis7291419.shtml",
-      "content": "周四，多只网络安全 ETF 盘中刷新历史纪录。 CIBR 与 HACK 两只 ETF 涨幅均超 1%；BUG ETF 上涨接近 2%，该 ETF 今年以来价格已经实现翻倍。",
+      "title": "新赛股份（600540）收处罚告知书，股民索赔分析",
+      "source": "市场资讯",
+      "url": "https://finance.sina.com.cn/stock/gmwq/rightscase/2026-12-25/doc-inkfirci6498531.shtml",
+      "content": " 2026年12月22日，新赛股份（600540）及相关当事人收到中国证监会新疆证监局（以下简称“新疆证监局”）出具的《行政处罚事先告知书》。部分股民或许存在索赔机会。",
+      "priority": "high",
+      "sectors": [
+        "综合"
+      ],
+      "period": "night",
+      "date": "2026-12-25",
+      "time": "05:48",
+      "keywords": []
+    },
+    {
+      "title": "大烨智能（300670）收处罚告知书，股民索赔分析",
+      "source": "市场资讯",
+      "url": "https://finance.sina.com.cn/stock/gmwq/rightscase/2026-12-25/doc-inkfircm7079004.shtml",
+      "content": "2026年12月22日，大烨智能（300670）公告，公司及相关当事人收到江苏证监局下发的《行政处罚决定书》、《关于对江苏大烨智能电气股份有限公司采取出具警示函措施的决定》。...",
+      "priority": "high",
+      "sectors": [
+        "综合"
+      ],
+      "period": "night",
+      "date": "2026-12-25",
+      "time": "05:48",
+      "keywords": []
+    },
+    {
+      "title": "超70亿，借ETF“抄底”！科创50ETF易方达、沪深300ETF华泰柏瑞、中证1000ETF华夏等，“吸金”居前",
+      "source": "滚动播报",
+      "url": "https://finance.sina.com.cn/stock/marketresearch/2026-12-25/doc-inkfirca7036116.shtml",
+      "content": "来源：中国基金报 【导读】12月24日全市场ETF合计净流入超70亿元，宽基ETF净流入高达83.77亿元，近5日超436亿元资金“加仓”沪深300指数 中国基金报记者 王思文 12月24日...",
+      "priority": "high",
+      "sectors": [
+        "综合"
+      ],
+      "period": "night",
+      "date": "2026-12-25",
+      "time": "05:44",
+      "keywords": []
+    },
+    {
+      "title": "工行、农行2600亿元定增落地，银行AH优选ETF招商（517900）盘中刷新历史新高",
+      "source": "新浪基金",
+      "url": "https://finance.sina.com.cn/money/fund/etf/2026-12-25/doc-inkfirca7020128.shtml",
+      "content": "12月25日，A股震荡调整，银行板块逆势走强。截至发稿，银行AH优选ETF招商（517900.SH）盘中创历史新高。 成份股方面，农业银行上涨2.26%，工商银行上涨2.04%，中信银行...",
+      "priority": "high",
+      "sectors": [
+        "金融"
+      ],
+      "period": "night",
+      "date": "2026-12-25",
+      "time": "05:35",
+      "keywords": []
+    },
+    {
+      "title": "央企资产总额首次突破百万亿！央企红利ETF华泰柏瑞（561580）助力捕捉央企改革机遇",
+      "source": "新浪基金",
+      "url": "https://finance.sina.com.cn/money/fund/etf/2026-12-25/doc-inkfikve7146780.shtml",
+      "content": "12月23日-24日，中央企业负责人会议在北京召开。会议披露，2026年1-11月中央企业实现增加值9.9万亿元、利润总额2.4万亿元，资产总额首次突破百万亿元。",
+      "priority": "high",
+      "sectors": [
+        "综合"
+      ],
+      "period": "night",
+      "date": "2026-12-25",
+      "time": "05:25",
+      "keywords": []
+    },
+    {
+      "title": "宋雪涛：过度紧缩，然后纠偏",
+      "source": "市场资讯",
+      "url": "https://finance.sina.com.cn/stock/marketresearch/2026-12-25/doc-inkfikve7147437.shtml",
+      "content": "雪涛宏观笔记 海外市场正在面临美联储政策立场与经济实际承受能力之间的错配。关注过度加息是否会引发新兴云厂商信用风险，或者使传统经济部门率先承压。",
+      "priority": "high",
+      "sectors": [
+        "综合"
+      ],
+      "period": "night",
+      "date": "2026-12-25",
+      "time": "05:25",
+      "keywords": []
+    },
+    {
+      "title": "Richard Fisher认为美国通胀仍然过高，预计美联储明年1月可能再次加息，警告政治干预或推高美国债务融资成本",
+      "source": "财新",
+      "url": "https://database.caixin.com/2026-12-25/102518805.html?cxapp_link=true",
+      "content": "Richard Fisher认为美国通胀仍然过高，预计美联储明年1月可能再次加息，警告政治干预或推高美国债务融资成本",
       "priority": "high",
       "sectors": [
         "综合"
       ],
       "period": "noon",
-      "date": "2026-12-24",
-      "time": "16:57",
-      "keywords": []
+      "date": "2026-12-25",
+      "time": "--:--",
+      "keywords": [
+        "华尔街原声"
+      ]
     },
     {
       "title": "AI相关股票占比更少的日本市场逐渐吸引外资注入；对比之下，早在6月韩国股市达峰之前外资就开始撤离，新的投资偏好是否已经形成？",
@@ -68,7 +291,7 @@
         "AI"
       ],
       "period": "noon",
-      "date": "2026-12-24",
+      "date": "2026-12-25",
       "time": "--:--",
       "keywords": [
         "数据图解"
@@ -84,7 +307,7 @@
         "综合"
       ],
       "period": "noon",
-      "date": "2026-12-24",
+      "date": "2026-12-25",
       "time": "--:--",
       "keywords": [
         "商圈"
@@ -100,7 +323,7 @@
         "综合"
       ],
       "period": "noon",
-      "date": "2026-12-24",
+      "date": "2026-12-25",
       "time": "--:--",
       "keywords": [
         "市场动态"
@@ -117,7 +340,7 @@
         "消费"
       ],
       "period": "noon",
-      "date": "2026-12-24",
+      "date": "2026-12-25",
       "time": "--:--",
       "keywords": [
         "市场动态"
@@ -133,7 +356,7 @@
         "综合"
       ],
       "period": "noon",
-      "date": "2026-12-24",
+      "date": "2026-12-25",
       "time": "--:--",
       "keywords": [
         "华尔街原声"
@@ -149,7 +372,7 @@
         "金融"
       ],
       "period": "noon",
-      "date": "2026-12-24",
+      "date": "2026-12-25",
       "time": "--:--",
       "keywords": [
         "市场动态"
@@ -165,7 +388,7 @@
         "综合"
       ],
       "period": "noon",
-      "date": "2026-12-24",
+      "date": "2026-12-25",
       "time": "--:--",
       "keywords": [
         "今日盘面"
@@ -181,7 +404,7 @@
         "AI"
       ],
       "period": "noon",
-      "date": "2026-12-24",
+      "date": "2026-12-25",
       "time": "--:--",
       "keywords": [
         "华尔街原声"
@@ -197,7 +420,7 @@
         "综合"
       ],
       "period": "noon",
-      "date": "2026-12-24",
+      "date": "2026-12-25",
       "time": "--:--",
       "keywords": [
         "周刊提前读"
@@ -213,7 +436,7 @@
         "综合"
       ],
       "period": "noon",
-      "date": "2026-12-24",
+      "date": "2026-12-25",
       "time": "--:--",
       "keywords": [
         "周刊提前读"
@@ -229,7 +452,7 @@
         "综合"
       ],
       "period": "noon",
-      "date": "2026-12-24",
+      "date": "2026-12-25",
       "time": "--:--",
       "keywords": [
         "市场动态"
@@ -245,7 +468,7 @@
         "综合"
       ],
       "period": "noon",
-      "date": "2026-12-24",
+      "date": "2026-12-25",
       "time": "--:--",
       "keywords": [
         "市场动态"
@@ -261,7 +484,7 @@
         "能源"
       ],
       "period": "noon",
-      "date": "2026-12-24",
+      "date": "2026-12-25",
       "time": "--:--",
       "keywords": [
         "商圈"
@@ -277,7 +500,7 @@
         "综合"
       ],
       "period": "noon",
-      "date": "2026-12-24",
+      "date": "2026-12-25",
       "time": "--:--",
       "keywords": [
         "数据图解"
@@ -293,7 +516,7 @@
         "消费"
       ],
       "period": "noon",
-      "date": "2026-12-24",
+      "date": "2026-12-25",
       "time": "--:--",
       "keywords": [
         "今日盘面"
@@ -309,7 +532,7 @@
         "消费"
       ],
       "period": "noon",
-      "date": "2026-12-24",
+      "date": "2026-12-25",
       "time": "--:--",
       "keywords": [
         "市场动态"
@@ -325,7 +548,7 @@
         "AI"
       ],
       "period": "noon",
-      "date": "2026-12-24",
+      "date": "2026-12-25",
       "time": "--:--",
       "keywords": [
         "华尔街原声"
@@ -341,7 +564,7 @@
         "消费"
       ],
       "period": "noon",
-      "date": "2026-12-24",
+      "date": "2026-12-25",
       "time": "--:--",
       "keywords": [
         "权益周观察"
@@ -357,7 +580,7 @@
         "综合"
       ],
       "period": "noon",
-      "date": "2026-12-24",
+      "date": "2026-12-25",
       "time": "--:--",
       "keywords": [
         "华尔街原声"
@@ -373,7 +596,7 @@
         "AI"
       ],
       "period": "noon",
-      "date": "2026-12-24",
+      "date": "2026-12-25",
       "time": "--:--",
       "keywords": [
         "华尔街原声"
@@ -389,168 +612,192 @@
         "AI"
       ],
       "period": "noon",
-      "date": "2026-12-24",
+      "date": "2026-12-25",
       "time": "--:--",
       "keywords": [
         "周刊提前读"
       ]
     },
     {
-      "title": "持续加息或使市场情绪冲击演变为经济增长冲击，2027年市场表现将取决于美联储政策走向",
-      "source": "财新",
-      "url": "https://database.caixin.com/2026-12-11/102514241.html?cxapp_link=true",
-      "content": "持续加息或使市场情绪冲击演变为经济增长冲击，2027年市场表现将取决于美联储政策走向",
-      "priority": "high",
-      "sectors": [
-        "综合"
-      ],
-      "period": "noon",
-      "date": "2026-12-24",
-      "time": "--:--",
-      "keywords": [
-        "华尔街原声"
-      ]
-    },
-    {
-      "title": "技术安全事故或融资突然中断可能冲击全球金融市场，美联储或在一年内取消利率点阵图",
-      "source": "财新",
-      "url": "https://database.caixin.com/2026-12-11/102514236.html?cxapp_link=true",
-      "content": "技术安全事故或融资突然中断可能冲击全球金融市场，美联储或在一年内取消利率点阵图",
-      "priority": "high",
+      "title": "剑指破发、流动性难题，2600亿REITs市场迎机制优化",
+      "source": "界面",
+      "url": "https://finance.sina.com.cn/jjxw/2026-12-25/doc-inkfircm7111850.shtml",
+      "content": "界面新闻记者 | 杜萌 2021年6月7日，首批9只公募REITs成立。2026年11月3日，随着广发新城吾悦商业REIT首发上市，全市场上市的REITs数量达到100只。",
+      "priority": "medium",
       "sectors": [
         "金融"
       ],
-      "period": "noon",
-      "date": "2026-12-24",
-      "time": "--:--",
-      "keywords": [
-        "华尔街原声"
-      ]
+      "period": "morning",
+      "date": "2026-12-25",
+      "time": "06:43",
+      "keywords": []
     },
     {
-      "title": "白银超跌反转信号出现？本世纪仅有两次先例，随后均暴涨",
+      "title": "纯手搓|以PB-ROE与市赚率视角，看红利调仓后的性价比~",
+      "source": "新浪基金",
+      "url": "https://finance.sina.com.cn/money/fund/etf/2026-12-25/doc-inkfirau0889126.shtml",
+      "content": "（来源：ETF大白，已获授权转载） 大家好，我是（●—●）。 迄今，A股主要红利类指数都已调仓完毕。恰逢上证红利、红利低波指数重要变更，本次调仓则显得尤为关键。",
+      "priority": "medium",
+      "sectors": [
+        "综合"
+      ],
+      "period": "morning",
+      "date": "2026-12-25",
+      "time": "06:40",
+      "keywords": []
+    },
+    {
+      "title": "AI这一年，未来来过好几次｜回望2026",
+      "source": "界面",
+      "url": "https://finance.sina.com.cn/jjxw/2026-12-25/doc-inkfircm7109700.shtml",
+      "content": "界面新闻记者 | 周末界面新闻编辑 | 文姝琪 人们通常根据一段时间里发生了多少事情来判断时间的长度。照此衡量，2026年对于人工智能行业来说，是相当漫长的一年。",
+      "priority": "medium",
+      "sectors": [
+        "AI"
+      ],
+      "period": "morning",
+      "date": "2026-12-25",
+      "time": "06:39",
+      "keywords": []
+    },
+    {
+      "title": "CFTC下期期货持仓报告因圣诞假期顺延至12月30日",
+      "source": "环球市场播报",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-25/doc-inkfirca7066290.shtml",
+      "content": "美国商品期货交易委员会（CFTC）近日发布公告称，受美国联邦办公机构12月24日关闭及12月25日圣诞节法定假日影响，原定于周五发布的半周度交易员持仓报告（COT）将顺延至美...",
+      "priority": "medium",
+      "sectors": [
+        "综合"
+      ],
+      "period": "morning",
+      "date": "2026-12-25",
+      "time": "06:38",
+      "keywords": []
+    },
+    {
+      "title": "东京12月核心CPI同比涨3.1%创一年半新高",
+      "source": "环球市场播报",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-25/doc-inkfirau0877078.shtml",
+      "content": "12月25日，日本总务省公布的数据显示，作为全国通胀先行指标的东京都区部12月剔除生鲜食品后的核心消费者价格指数（CPI）同比上涨3.1%。",
+      "priority": "medium",
+      "sectors": [
+        "综合"
+      ],
+      "period": "morning",
+      "date": "2026-12-25",
+      "time": "06:23",
+      "keywords": []
+    },
+    {
+      "title": "新加坡数据分析和AI公司Straive申请印度IPO，筹资至多300亿卢比",
+      "source": "环球市场播报",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-25/doc-inkfircm7091933.shtml",
+      "content": "周五披露的初步文件显示，由欧洲私募巨头殷拓（EQT）支持的新加坡数据分析与人工智能（AI）服务公司Straive已在印度提交首次公开募股（IPO）申请...",
+      "priority": "medium",
+      "sectors": [
+        "AI"
+      ],
+      "period": "morning",
+      "date": "2026-12-25",
+      "time": "06:13",
+      "keywords": []
+    },
+    {
+      "title": "棉花期货主力合约跌超3% 创今年3月以来新低",
       "source": "市场资讯",
-      "url": "https://finance.sina.com.cn/money/nmetal/gjshz/2026-12-25/doc-inkfhyfa0903660.shtml",
-      "content": "来源：金十期货 投资机构Crescat Capital创始人兼首席执行官凯文·史密斯（Kevin Smith）周三撰文称，按其跟踪的指标，白银60日跌幅超过30%，金银比高于80倍。",
+      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-12-25/doc-inkfirci6511018.shtml",
+      "content": "12月25日，棉花期货主力合约跌超3%，创今年3月以来新低。 ICE农产品期货主力合约收盘全线下跌 当地时间12月24日，洲际交易所（ICE）农产品期货主力合约收盘全线下跌...",
+      "priority": "medium",
+      "sectors": [
+        "综合"
+      ],
+      "period": "morning",
+      "date": "2026-12-25",
+      "time": "06:13",
+      "keywords": []
+    },
+    {
+      "title": "红利群里欢声笑语！五只红利ETF争奇斗艳，一文看懂怎么选",
+      "source": "新浪基金",
+      "url": "https://finance.sina.com.cn/money/fund/etf/2026-12-25/doc-inkfirca7048191.shtml",
+      "content": "12月25日，红利全面飘红。A500红利低波ETF招商（562180）、红利质量ETF招商（159209）、中证红利ETF招商（515080）、港股红利低波ETF招商（520550）...",
+      "priority": "medium",
+      "sectors": [
+        "综合"
+      ],
+      "period": "morning",
+      "date": "2026-12-25",
+      "time": "06:12",
+      "keywords": []
+    },
+    {
+      "title": "智能电车板块承压，智能电动车ETF华宝（516380）标的指数跌近2.8%",
+      "source": "新浪基金",
+      "url": "https://finance.sina.com.cn/money/fund/etf/2026-12-25/doc-inkfirca7040605.shtml",
+      "content": "2026年12月25日（星期五），智能电动车板块承压。智能电动车ETF华宝（516380）最新价0.655元，标的指数盘中跌近2.8%。成份方面，豪威集团跌3.94%，芯原股份跌3.12%...",
+      "priority": "medium",
+      "sectors": [
+        "综合"
+      ],
+      "period": "morning",
+      "date": "2026-12-25",
+      "time": "06:00",
+      "keywords": []
+    },
+    {
+      "title": "【焦点】存款往哪里搬？连续19日、爆揽80亿！国债ETF招商(511580)规模新高意味着什么？",
+      "source": "新浪基金",
+      "url": "https://finance.sina.com.cn/money/fund/etf/2026-12-25/doc-inkfirau0854659.shtml",
+      "content": "临近年末，资金加速涌入短端利率债。截至12月24日，国债ETF招商（511580）连续19日净申购、累计82.42亿元，最新规模158.98亿元、创成立以来新高。",
       "priority": "medium",
       "sectors": [
         "综合"
       ],
       "period": "night",
-      "date": "2026-12-24",
-      "time": "22:56",
+      "date": "2026-12-25",
+      "time": "05:49",
       "keywords": []
     },
     {
-      "title": "12月25日热门中概股多数上涨，京东涨1.34%",
-      "source": "环球市场播报",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-25/doc-inkfhprx7364942.shtml",
-      "content": "12月25日热门中概股多数上涨，纳斯达克中国金龙指数（HXC）收涨2.03%。 上涨个股（按市值从高到低）：阿里巴巴涨0.20%，拼多多涨0.28%，网易涨1.66%，中华电信涨0.23%...",
+      "title": "消费红利午后拉升，中证红利ETF招商（515080）涨幅扩大！机构：指数筹码结构相对均衡，明年或延续相对优势",
+      "source": "新浪基金",
+      "url": "https://finance.sina.com.cn/money/fund/etf/2026-12-25/doc-inkfircm7077496.shtml",
+      "content": "12月25日午后，红利资产延续强势，除银行、交运外，包括兔宝宝、海澜之家、雅戈尔在内的多只消费红利成份股拉升明显。截至发文中证红利ETF招商（515080）逆市涨幅扩大...",
+      "priority": "medium",
+      "sectors": [
+        "消费"
+      ],
+      "period": "night",
+      "date": "2026-12-25",
+      "time": "05:47",
+      "keywords": []
+    },
+    {
+      "title": "国泰君安期货：盘面领跑的合成橡胶，现实也很丰满么？",
+      "source": "市场资讯",
+      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-12-25/doc-inkfirau0840303.shtml",
+      "content": "国泰君安期货市场分析师 张驰宁 Z0020302 最近橡胶板块可谓风生水起，虽然前期都经历了一波回调，但都在关键位置跌不下去，验证支撑之后又重新反弹。",
       "priority": "medium",
       "sectors": [
         "综合"
       ],
       "period": "night",
-      "date": "2026-12-24",
-      "time": "20:16",
+      "date": "2026-12-25",
+      "time": "05:33",
       "keywords": []
     },
     {
-      "title": "美国国债：节前长端国债小幅下跌 美国股市收盘走高",
-      "source": "环球市场播报",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-25/doc-inkfhprv6766075.shtml",
-      "content": "美国国债收益率曲线长端领跌，推动收益率曲线趋陡，此前标普500指数上涨，部分得益于人工智能（AI）主题交易持续反弹。交易时段因节日因素而缩短...",
+      "title": "猪价创十年新低，2027年能等来反转吗",
+      "source": "经济观察报",
+      "url": "https://finance.sina.com.cn/stock/marketresearch/2026-12-25/doc-inkfikvp7195299.shtml",
+      "content": "母猪存栏下降，为什么猪肉供给没有同步收缩？生产效率、出栏体重和消费结构的变化，正在改变传统猪周期的传导逻辑。机构普遍预计，2027 年猪价或呈前低后高...",
       "priority": "medium",
       "sectors": [
         "综合"
       ],
       "period": "night",
-      "date": "2026-12-24",
-      "time": "19:38",
-      "keywords": []
-    },
-    {
-      "title": "12月25日收盘：美股平安夜提前收涨，道指涨逾430点，特朗普证实将签芯片出口管制法案",
-      "source": "环球市场播报",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-25/doc-inkfhprx7342849.shtml",
-      "content": "美东时间周四，在圣诞节假期前的提前休市交易日中，美股三大指数集体收高，延续了本周以来的反弹势头，并正式拉开华尔街传统的“圣诞老人行情”序幕。",
-      "priority": "medium",
-      "sectors": [
-        "半导体"
-      ],
-      "period": "night",
-      "date": "2026-12-24",
-      "time": "19:30",
-      "keywords": []
-    },
-    {
-      "title": "“巨无霸”ETF举牌潮起 大象起舞影响几何",
-      "source": "上海证券报",
-      "url": "https://finance.sina.com.cn/stock/relnews/cn/2026-12-25/doc-inkfhiik1139444.shtml",
-      "content": "◎记者赵明超 近期科创50ETF华夏、科创半导体ETF华夏密集举牌多家上市公司，备受市场关注。随着资金大量涌入，ETF规模快速增长，“巨无霸”ETF大象起舞。",
-      "priority": "medium",
-      "sectors": [
-        "综合"
-      ],
-      "period": "noon",
-      "date": "2026-12-24",
-      "time": "17:26",
-      "keywords": []
-    },
-    {
-      "title": "A股市场小幅上扬 人形机器人概念表现亮眼",
-      "source": "上海证券报",
-      "url": "https://finance.sina.com.cn/stock/relnews/cn/2026-12-25/doc-inkfhiix6847698.shtml",
-      "content": "◎记者李雨琪 12月24日，A股市场小幅上扬，主要指数集体上涨。截至收盘，上证指数报3583.72点，涨0.14%；深证成指报10478.06点，涨0.39%；创业板指报2238.04点，涨0...",
-      "priority": "medium",
-      "sectors": [
-        "机器人"
-      ],
-      "period": "noon",
-      "date": "2026-12-24",
-      "time": "17:26",
-      "keywords": []
-    },
-    {
-      "title": "标普500信息技术板块本周跑输大盘",
-      "source": "环球市场播报",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-25/doc-inkfhiis7290854.shtml",
-      "content": "在标普 500 指数的 11 个行业板块当中，信息技术板块为本周表现最差的板块。 该板块本周迄今为止仅上涨 0.6%，而同期标普 500 指数接近上涨 2%。",
-      "priority": "medium",
-      "sectors": [
-        "综合"
-      ],
-      "period": "noon",
-      "date": "2026-12-24",
-      "time": "16:55",
-      "keywords": []
-    },
-    {
-      "title": "Solana 2026全年复盘：行情残酷，但速度创下新高",
-      "source": "环球市场播报",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-25/doc-inkfhiix6816511.shtml",
-      "content": "网络速度大幅提升；一家拥有 175 年历史的汇款巨头在其上发行稳定币；即便行情下行，华尔街仍持续买入 SOL ETF。 但市场并不买账。",
-      "priority": "medium",
-      "sectors": [
-        "综合"
-      ],
-      "period": "noon",
-      "date": "2026-12-24",
-      "time": "16:21",
-      "keywords": []
-    },
-    {
-      "title": "陷入困境的资管机构迎来创纪录并购潮",
-      "source": "环球市场播报",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-25/doc-inkfhiis7264505.shtml",
-      "content": " 大型资产管理机构在 2026 年斥巨资扩张，押注规模优势可帮助其抵御利润率收窄，以及技术、合规和网络安全方面的高昂投入。",
-      "priority": "medium",
-      "sectors": [
-        "综合"
-      ],
-      "period": "noon",
-      "date": "2026-12-24",
-      "time": "16:06",
+      "date": "2026-12-25",
+      "time": "05:24",
       "keywords": []
     },
     {
@@ -563,7 +810,7 @@
         "金融"
       ],
       "period": "noon",
-      "date": "2026-12-24",
+      "date": "2026-12-25",
       "time": "--:--",
       "keywords": [
         "研报精华"
@@ -580,7 +827,7 @@
         "金融"
       ],
       "period": "noon",
-      "date": "2026-12-24",
+      "date": "2026-12-25",
       "time": "--:--",
       "keywords": [
         "今日盘面"
@@ -596,7 +843,7 @@
         "机器人"
       ],
       "period": "noon",
-      "date": "2026-12-24",
+      "date": "2026-12-25",
       "time": "--:--",
       "keywords": [
         "市场动态"
@@ -613,7 +860,7 @@
         "AI"
       ],
       "period": "noon",
-      "date": "2026-12-24",
+      "date": "2026-12-25",
       "time": "--:--",
       "keywords": [
         "权益周观察"
@@ -629,7 +876,7 @@
         "综合"
       ],
       "period": "noon",
-      "date": "2026-12-24",
+      "date": "2026-12-25",
       "time": "--:--",
       "keywords": [
         "研报精华"
@@ -645,7 +892,7 @@
         "综合"
       ],
       "period": "noon",
-      "date": "2026-12-24",
+      "date": "2026-12-25",
       "time": "--:--",
       "keywords": [
         "周刊提前读"
@@ -661,7 +908,7 @@
         "综合"
       ],
       "period": "noon",
-      "date": "2026-12-24",
+      "date": "2026-12-25",
       "time": "--:--",
       "keywords": [
         "周刊提前读"
@@ -677,7 +924,7 @@
         "AI"
       ],
       "period": "noon",
-      "date": "2026-12-24",
+      "date": "2026-12-25",
       "time": "--:--",
       "keywords": [
         "华尔街原声"
@@ -695,7 +942,7 @@
         "消费"
       ],
       "period": "noon",
-      "date": "2026-12-24",
+      "date": "2026-12-25",
       "time": "--:--",
       "keywords": [
         "今日盘面"
@@ -711,7 +958,7 @@
         "综合"
       ],
       "period": "noon",
-      "date": "2026-12-24",
+      "date": "2026-12-25",
       "time": "--:--",
       "keywords": [
         "市场动态"
@@ -727,7 +974,7 @@
         "综合"
       ],
       "period": "noon",
-      "date": "2026-12-24",
+      "date": "2026-12-25",
       "time": "--:--",
       "keywords": [
         "商圈"
@@ -743,7 +990,7 @@
         "消费"
       ],
       "period": "noon",
-      "date": "2026-12-24",
+      "date": "2026-12-25",
       "time": "--:--",
       "keywords": [
         "今日盘面"
@@ -759,7 +1006,7 @@
         "消费"
       ],
       "period": "noon",
-      "date": "2026-12-24",
+      "date": "2026-12-25",
       "time": "--:--",
       "keywords": [
         "今日盘面"
@@ -777,7 +1024,7 @@
         "AI"
       ],
       "period": "noon",
-      "date": "2026-12-24",
+      "date": "2026-12-25",
       "time": "--:--",
       "keywords": [
         "数据图解"
@@ -793,7 +1040,7 @@
         "综合"
       ],
       "period": "noon",
-      "date": "2026-12-24",
+      "date": "2026-12-25",
       "time": "--:--",
       "keywords": [
         "周刊提前读"
@@ -809,565 +1056,326 @@
         "金融"
       ],
       "period": "noon",
-      "date": "2026-12-24",
+      "date": "2026-12-25",
       "time": "--:--",
       "keywords": [
         "市场洞察"
       ]
     },
     {
-      "title": "今日科技股不复昨日盛况，算力硬件大幅调整，细分方向HBM、华为算力、光刻机、CPO、先进封装、存储芯片、华为昇腾等纷纷走低；防御板块再度走强，大消费板块维持上涨",
-      "source": "财新",
-      "url": "https://database.caixin.com/2026-12-11/102514367.html?cxapp_link=true",
-      "content": "今日科技股不复昨日盛况，算力硬件大幅调整，细分方向HBM、华为算力、光刻机、CPO、先进封装、存储芯片、华为昇腾等纷纷走低；防御板块再度走强，大消费板块维持上涨韧性",
-      "priority": "medium",
+      "title": "沃尔玛计划于2027年初完成Apple Pay全面推广",
+      "source": "环球市场播报",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-25/doc-inkfirca7075119.shtml",
+      "content": "在坚持多年之后，沃尔玛终于于今年8月开始在部分沃尔玛和山姆会员店接受Apple Pay、Google Pay等非接触式支付方式。当时，这家零售商表示...",
+      "priority": "low",
       "sectors": [
-        "半导体",
-        "光模块",
-        "消费",
+        "综合"
+      ],
+      "period": "morning",
+      "date": "2026-12-25",
+      "time": "06:50",
+      "keywords": []
+    },
+    {
+      "title": "大客户依赖研究|中导光电IPO：前五大客户收入占比超80%远超同行均值 应收账款两年增三倍",
+      "source": "新浪证券",
+      "url": "https://finance.sina.com.cn/stock/aigcy/2026-12-25/doc-inkfircm7106733.shtml",
+      "content": "截至11月20日，A股IPO在审企业数量为376家（以交易所受理为准，不包括已注册及已终止企业）。 根据wind数据统计，376家企业中，前五大客户收入占比超过70%的企业有101家（2...",
+      "priority": "low",
+      "sectors": [
+        "综合"
+      ],
+      "period": "morning",
+      "date": "2026-12-25",
+      "time": "06:37",
+      "keywords": []
+    },
+    {
+      "title": "伊利疑似官宣羊年代言人杨超越",
+      "source": "新浪财经",
+      "url": "https://finance.sina.com.cn/stock/marketresearch/2026-12-25/doc-inkfircm7104072.shtml",
+      "content": " 12月25日，近日，伊利官方账号发布了一张海报显示，“急急急！马年有天选代言人，羊年还能怎么超越？”。同时，伊利还配文称“马年伊利有天选代言人，羊年还能怎么超越？”",
+      "priority": "low",
+      "sectors": [
+        "综合"
+      ],
+      "period": "morning",
+      "date": "2026-12-25",
+      "time": "06:33",
+      "keywords": []
+    },
+    {
+      "title": "美国前议员质疑：特朗普盯上了古巴的镍和钴资源，想打一场“委内瑞拉式的战争”",
+      "source": "环球市场播报",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-25/doc-inkfircm7101274.shtml",
+      "content": " 美国前众议员玛乔丽·泰勒·格林（Marjorie Taylor Greene）质疑，古巴的镍和钴资源是否在推动美国总统特朗普考虑对古巴采取军事行动。",
+      "priority": "low",
+      "sectors": [
+        "有色"
+      ],
+      "period": "morning",
+      "date": "2026-12-25",
+      "time": "06:28",
+      "keywords": []
+    },
+    {
+      "title": "大客户依赖研究|永志股份IPO：前五大客户收入占比超80% 远超同行均值",
+      "source": "新浪证券",
+      "url": "https://finance.sina.com.cn/stock/aigcy/2026-12-25/doc-inkfirau0877449.shtml",
+      "content": "截至11月20日，A股IPO在审企业数量为376家（以交易所受理为准，不包括已注册及已终止企业）。 根据wind数据统计，376家企业中，前五大客户收入占比超过70%的企业有101家（2...",
+      "priority": "low",
+      "sectors": [
+        "综合"
+      ],
+      "period": "morning",
+      "date": "2026-12-25",
+      "time": "06:24",
+      "keywords": []
+    },
+    {
+      "title": "明年重点任务！财政部最新部署",
+      "source": "央视",
+      "url": "https://finance.sina.com.cn/china/2026-12-25/doc-inkfircm7109103.shtml",
+      "content": "央视财经 12月24日至25日，全国财政工作会议在北京召开。会议总结2026年财政工作，布置2027年重点任务。财政部党组书记、部长蓝佛安作工作报告。",
+      "priority": "low",
+      "sectors": [
+        "综合"
+      ],
+      "period": "morning",
+      "date": "2026-12-25",
+      "time": "06:23",
+      "keywords": []
+    },
+    {
+      "title": "博杰股份定增“瘦身”：环评产能与申报文件相差五倍 控股子公司净利润“打架”、被告到限高",
+      "source": "新浪证券",
+      "url": "https://finance.sina.com.cn/stock/observe/2026-12-25/doc-inkfirci6516114.shtml",
+      "content": "出品：新浪财经上市公司研究院 作者：渚 12月9日晚，珠海博杰电子股份有限公司一口气挂出十余份公告。排在最前面的不是市场期待已久的订单捷报...",
+      "priority": "low",
+      "sectors": [
+        "综合"
+      ],
+      "period": "morning",
+      "date": "2026-12-25",
+      "time": "06:21",
+      "keywords": []
+    },
+    {
+      "title": "软银搁置AI数据中心子公司SB Energy上市计划",
+      "source": "环球市场播报",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-25/doc-inkfirca7052897.shtml",
+      "content": "软银搁置AI数据中心子公司SB Energy上市计划 12月25日，知情人士透露，软银集团（TYO： 9984）已搁置旗下人工智能（AI）数据中心子公司SB...",
+      "priority": "low",
+      "sectors": [
+        "AI"
+      ],
+      "period": "morning",
+      "date": "2026-12-25",
+      "time": "06:19",
+      "keywords": []
+    },
+    {
+      "title": "韩国海关在线报关系统疑遭黑客攻击，约86万人数据泄露",
+      "source": "环球市场播报",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-25/doc-inkfirca7045832.shtml",
+      "content": "韩国关税厅（海关）周五表示，怀疑有黑客利用人工智能入侵了其在线报关系统，这可能导致约86万人的个人数据遭到泄露。 韩国关税厅表示，在周二监测到了异常访问...",
+      "priority": "low",
+      "sectors": [
+        "综合"
+      ],
+      "period": "morning",
+      "date": "2026-12-25",
+      "time": "06:09",
+      "keywords": []
+    },
+    {
+      "title": "扬州最大A股IPO来了：神州半导体科创板IPO注册生效，拟募资21.83亿元",
+      "source": "市场资讯",
+      "url": "https://finance.sina.com.cn/stock/marketresearch/2026-12-25/doc-inkfirau0870251.shtml",
+      "content": "来源：融中财经 导读 THECAPITAL 在国产化率不足7%的市场，做到本土第一。 从维修DVD生产设备的电源起家，朱培文创业25年，即将迎来一个半导体IPO。",
+      "priority": "low",
+      "sectors": [
+        "半导体"
+      ],
+      "period": "morning",
+      "date": "2026-12-25",
+      "time": "06:09",
+      "keywords": []
+    },
+    {
+      "title": "每年死亡人数为新生儿两倍，马斯克称日本正走向衰亡",
+      "source": "界面",
+      "url": "https://finance.sina.com.cn/jjxw/2026-12-25/doc-inkfirci6510346.shtml",
+      "content": " 世界首富马斯克于美东时间12月24日在社交平台转发网友贴文，并评论：“日本每年死亡人数是出生人数的两倍。日本正在走向衰亡，许多其他国家也是如此。”",
+      "priority": "low",
+      "sectors": [
+        "综合"
+      ],
+      "period": "morning",
+      "date": "2026-12-25",
+      "time": "06:08",
+      "keywords": []
+    },
+    {
+      "title": "特斯拉柏林工厂拟增聘数千员工，为Cybercab生产做准备",
+      "source": "环球市场播报",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-25/doc-inkfirci6507130.shtml",
+      "content": " 据特斯拉柏林超级工厂经理安德烈·蒂里格（André Thierig）近日透露，特斯拉计划在该厂增聘数千名员工，以扩大其“Cybercab”自动驾驶出租车的产能。",
+      "priority": "low",
+      "sectors": [
+        "综合"
+      ],
+      "period": "morning",
+      "date": "2026-12-25",
+      "time": "06:06",
+      "keywords": []
+    },
+    {
+      "title": "四年四次出手，中邮人寿为何逆势买楼？",
+      "source": "界面",
+      "url": "https://finance.sina.com.cn/roll/2026-12-25/doc-inkfirca7043735.shtml",
+      "content": "界面新闻记者 | 吕文琦 继北京、西安、上海之后，中邮人寿保险股份有限公司（下称中邮保险）又将买楼的目光投向了深圳。 界面新闻从深圳房产中介处了解到...",
+      "priority": "low",
+      "sectors": [
+        "综合"
+      ],
+      "period": "morning",
+      "date": "2026-12-25",
+      "time": "06:04",
+      "keywords": []
+    },
+    {
+      "title": "晶丰明源原有业务盈利能力持续改善 三季度剔除并表影响后毛利率升至45.37%",
+      "source": "新浪证券",
+      "url": "https://finance.sina.com.cn/stock/observe/2026-12-25/doc-inkfirci6506231.shtml",
+      "content": "出品：新浪财经上市公司研究院 作者：杳 2026年，随着四川易冲科技有限公司（以下简称四川易冲）完成并表，晶丰明源的业务规模和产品结构发生显著变化。",
+      "priority": "low",
+      "sectors": [
+        "金融"
+      ],
+      "period": "morning",
+      "date": "2026-12-25",
+      "time": "06:04",
+      "keywords": []
+    },
+    {
+      "title": "行云科技近期多笔服务器订单全额交付超16亿元，自有供应链超200台库存待交付",
+      "source": "长三角资本局",
+      "url": "https://finance.sina.com.cn/stock/csjzbj/2026-12-25/doc-inkfirca7042208.shtml",
+      "content": " 12月24日，行云科技（300209）发布重大销售合同公告，公司与VJ客户签署金额约3.52亿元（含税）的算力服务器销售合同，相关设备已于12月23日前全部完成交付。",
+      "priority": "low",
+      "sectors": [
+        "综合"
+      ],
+      "period": "morning",
+      "date": "2026-12-25",
+      "time": "06:03",
+      "keywords": []
+    },
+    {
+      "title": "大客户依赖研究|映日科技IPO：前五大客户收入占比超80% 远超同行均值",
+      "source": "新浪证券",
+      "url": "https://finance.sina.com.cn/stock/aigcy/2026-12-25/doc-inkfirca7041225.shtml",
+      "content": "截至11月20日，A股IPO在审企业数量为376家（以交易所受理为准，不包括已注册及已终止企业）。 根据wind数据统计，376家企业中，前五大客户收入占比超过70%的企业有101家（2...",
+      "priority": "low",
+      "sectors": [
+        "综合"
+      ],
+      "period": "morning",
+      "date": "2026-12-25",
+      "time": "06:01",
+      "keywords": []
+    },
+    {
+      "title": "大客户依赖研究|永康防务IPO：前五大客户收入占比接近100% 第四季度收入占比超八成",
+      "source": "新浪证券",
+      "url": "https://finance.sina.com.cn/stock/aigcy/2026-12-25/doc-inkfirci6500845.shtml",
+      "content": "截至11月20日，A股IPO在审企业数量为376家（以交易所受理为准，不包括已注册及已终止企业）。 根据wind数据统计，376家企业中，前五大客户收入占比超过70%的企业有101家（2...",
+      "priority": "low",
+      "sectors": [
+        "综合"
+      ],
+      "period": "night",
+      "date": "2026-12-25",
+      "time": "05:53",
+      "keywords": []
+    },
+    {
+      "title": "艾布鲁(301259)被立案，投资者索赔分析",
+      "source": "市场资讯",
+      "url": "https://finance.sina.com.cn/stock/gmwq/rightscase/2026-12-25/doc-inkfircm7080036.shtml",
+      "content": "近日，艾布鲁（301259）公告，公司收到中国证券监督管理委员会（以下简称“中国证监会”）对公司下发的《中国证券监督管理委员会立案告知书》。",
+      "priority": "low",
+      "sectors": [
+        "综合"
+      ],
+      "period": "night",
+      "date": "2026-12-25",
+      "time": "05:48",
+      "keywords": []
+    },
+    {
+      "title": "日本数字厅：Mynaportal遭非法访问 恐致约30万人个人信息及1.1万个银行账号泄露",
+      "source": "环球市场播报",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-25/doc-inkfikuw0968258.shtml",
+      "content": "日本数字厅25日发布声明称，与个人编号门户网站（Mynaportal）关联的系统日前遭到非法访问，可能导致约30万人的个人信息泄露，其中包括约1...",
+      "priority": "low",
+      "sectors": [
+        "金融"
+      ],
+      "period": "night",
+      "date": "2026-12-25",
+      "time": "05:26",
+      "keywords": []
+    },
+    {
+      "title": "建议对AI模型智能水平设限，确保人类掌握控制权，并对前沿模型实施审批",
+      "source": "财新",
+      "url": "https://database.caixin.com/2026-12-25/102518802.html?cxapp_link=true",
+      "content": "建议对AI模型智能水平设限，确保人类掌握控制权，并对前沿模型实施审批",
+      "priority": "low",
+      "sectors": [
         "AI"
       ],
       "period": "noon",
-      "date": "2026-12-24",
+      "date": "2026-12-25",
       "time": "--:--",
       "keywords": [
-        "今日盘面"
+        "华尔街原声"
       ]
     },
     {
-      "title": "今日市场休市提醒：圣诞假期全球多国股市及大宗商品交易所休市",
-      "source": "环球市场播报",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-25/doc-inkfhyfk7088552.shtml",
-      "content": "12月25日电，今日为西方圣诞节，全球多家主要证券及衍生品交易所休市一日： •美洲市场：美国纽约证券交易所、加拿大多伦多证券交易所休市一日；美国芝商所（CME）旗下贵金...",
-      "priority": "low",
-      "sectors": [
-        "综合"
-      ],
-      "period": "night",
-      "date": "2026-12-24",
-      "time": "23:10",
-      "keywords": []
-    },
-    {
-      "title": "大客户依赖研究|天运股份IPO终止 第一大客户收入占比超七成 上半年扣非净利润大降50%以上",
-      "source": "新浪证券",
-      "url": "https://finance.sina.com.cn/stock/aigcy/2026-12-25/doc-inkfhiis7279755.shtml",
-      "content": "截至11月20日，A股IPO在审企业数量为376家（以交易所受理为准，不包括已注册及已终止企业）。 根据wind数据统计，376家企业中，前五大客户收入占比超过70%的企业有101家（2...",
-      "priority": "low",
-      "sectors": [
-        "综合"
-      ],
-      "period": "night",
-      "date": "2026-12-24",
-      "time": "23:00",
-      "keywords": []
-    },
-    {
-      "title": "特朗普：古巴军队不能对美国构成任何威胁",
-      "source": "环球市场播报",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-25/doc-inkfhyfr6591603.shtml",
-      "content": "美国总统特朗普表示，他不希望古巴拥有一支会对美国构成“任何威胁，哪怕是轻微威胁”的军队。 “我们将看看未来一段时间古巴的局势如何发展，”特朗普还表示。",
-      "priority": "low",
-      "sectors": [
-        "综合"
-      ],
-      "period": "night",
-      "date": "2026-12-24",
-      "time": "22:53",
-      "keywords": []
-    },
-    {
-      "title": "巴西B16生柴新政来袭，大豆压榨扩容反成豆粕升贴水“噩梦”？",
-      "source": "市场资讯",
-      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-12-25/doc-inkfhyft7173059.shtml",
-      "content": "来源：华尔街见闻 B16生柴新政箭在弦上，2027年巴西大豆压榨与豆粕出口有望同步扩张 据Bruno Castro分析，巴西计划将柴油中生物柴油的强制掺混比例从15%上调至16%（B16）...",
-      "priority": "low",
-      "sectors": [
-        "综合"
-      ],
-      "period": "night",
-      "date": "2026-12-24",
-      "time": "22:52",
-      "keywords": []
-    },
-    {
-      "title": "特朗普称将签署芯片出口管制法案",
-      "source": "环球市场播报",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-25/doc-inkfhyfa0894805.shtml",
-      "content": "被问及芯片出口管制法案以及是否担心采取反制措施时，美国总统特朗普表示，美国将会“状况良好”。 特朗普表示，他将签署该法案，但补充称，许多细节“取决于总统”。",
-      "priority": "low",
-      "sectors": [
-        "半导体"
-      ],
-      "period": "night",
-      "date": "2026-12-24",
-      "time": "22:43",
-      "keywords": []
-    },
-    {
-      "title": "12月25日隔夜要闻：美股收涨 油价持稳 铝价跌 以色列据称正筹划对伊军事行动",
-      "source": "环球市场播报",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-25/doc-inkfhtxe1024640.shtml",
-      "content": "市场 12月25日收盘：美股平安夜提前收涨，道指涨逾430点，特朗普证实将签芯片出口管制法案 12月25日热门中概股多数上涨，京东涨1...",
-      "priority": "low",
-      "sectors": [
-        "有色"
-      ],
-      "period": "night",
-      "date": "2026-12-24",
-      "time": "22:42",
-      "keywords": []
-    },
-    {
-      "title": "配合美国封锁措施 以色列据称正筹划对伊军事行动",
-      "source": "央视",
-      "url": "https://finance.sina.com.cn/jjxw/2026-12-25/doc-inkfhtxv7289128.shtml",
-      "content": "转自：央视新闻 以色列总理办公室当地时间24日发表声明称，以总理埃森科特当天召开了安全内阁会议，但并未透露更多信息。 以色列方面有消息称...",
-      "priority": "low",
-      "sectors": [
-        "综合"
-      ],
-      "period": "night",
-      "date": "2026-12-24",
-      "time": "22:15",
-      "keywords": []
-    },
-    {
-      "title": "阿联酋“间谍酋长”放弃特朗普家族拟议加密货币银行49%股权，全面退出相关业务",
-      "source": "环球市场播报",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-25/doc-inkfhtxe1008360.shtml",
-      "content": "美东时间周四，据知情人士透露，由阿联酋极具权势的国家安全顾问、绰号“间谍酋长”（Spy Sheikh）的塔赫农·本·扎耶德·阿勒纳哈扬支持的阿联酋投资者...",
-      "priority": "low",
-      "sectors": [
-        "金融"
-      ],
-      "period": "night",
-      "date": "2026-12-24",
-      "time": "22:10",
-      "keywords": []
-    },
-    {
-      "title": "12月25日外盘头条：特朗普称将签署芯片管制法案 LME进一步下调铝合约关键价差上限 俄乌基本遵守停火协议",
-      "source": "环球市场播报",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-25/doc-inkfhtxe1002209.shtml",
-      "content": "全球财经媒体昨夜今晨共同关注的头条新闻主要有： 1、报道：特朗普虽有保留，仍将签署大规模出口管制法案 2、 俄乌基本遵守圣诞节停火协议 普京称未收到不间断停火提议 3...",
-      "priority": "low",
-      "sectors": [
-        "有色",
-        "半导体"
-      ],
-      "period": "night",
-      "date": "2026-12-24",
-      "time": "21:57",
-      "keywords": []
-    },
-    {
-      "title": "特朗普称将在几周内决定是否对古巴采取军事行动",
-      "source": "央视",
-      "url": "https://finance.sina.com.cn/jjxw/2026-12-25/doc-inkfhtxv7278564.shtml",
-      "content": "转自：央视新闻 △美国总统特朗普（资料图） 当地时间12月24日，美国总统特朗普表示，美国将评估是否对古巴采取军事行动，并将在几周内“作出决定”。",
-      "priority": "low",
-      "sectors": [
-        "综合"
-      ],
-      "period": "night",
-      "date": "2026-12-24",
-      "time": "21:54",
-      "keywords": []
-    },
-    {
-      "title": "大宗商品综述：油价持稳 铝价跌 LME第四次出手干预 金价涨",
-      "source": "环球市场播报",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-25/doc-inkfhtxt6659093.shtml",
-      "content": "原油震荡，伊朗持续袭击商船，但对霍尔木兹海峡原油运输的影响有限。伦敦期铜上涨，投资者权衡现货铜供应持续短缺与高价正在抑制需求的迹象。",
-      "priority": "low",
-      "sectors": [
-        "黄金",
-        "有色"
-      ],
-      "period": "night",
-      "date": "2026-12-24",
-      "time": "20:30",
-      "keywords": []
-    },
-    {
-      "title": "原油：油价持稳 伊朗袭击对霍尔木兹海峡原油运输影响有限",
-      "source": "环球市场播报",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-25/doc-inkfhtxv7238935.shtml",
-      "content": "原油震荡，伊朗持续袭击商船，但对霍尔木兹海峡原油运输的影响有限。 圣诞节假期前，WTI期货微跌，结算价接近每桶81美元。市场参与度较低...",
-      "priority": "low",
-      "sectors": [
-        "能源"
-      ],
-      "period": "night",
-      "date": "2026-12-24",
-      "time": "20:28",
-      "keywords": []
-    },
-    {
-      "title": "报道：特朗普称将在未来几周内确定有无必要对古巴采取军事行动",
-      "source": "环球市场播报",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-25/doc-inkfhprq7240718.shtml",
-      "content": "美国总统特朗普对NBC新闻表示，政府将在未来几周内确定是否有必要对古巴采取军事行动。 NBC援引周四与特朗普的电话交谈作出上述报道。",
-      "priority": "low",
-      "sectors": [
-        "综合"
-      ],
-      "period": "night",
-      "date": "2026-12-24",
-      "time": "19:45",
-      "keywords": []
-    },
-    {
-      "title": "美国财长贝森特：伊朗关于油轮在霍尔木兹海峡触雷的说法是撒谎",
-      "source": "环球市场播报",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-25/doc-inkfhprq7239850.shtml",
-      "content": "美国财政部长斯科特·贝森特表示，伊朗伊斯兰革命卫队领导层声称有油轮在霍尔木兹海峡触雷，这是在“撒谎”。 贝森特在X平台发帖谈及伊朗。",
-      "priority": "low",
-      "sectors": [
-        "综合"
-      ],
-      "period": "night",
-      "date": "2026-12-24",
-      "time": "19:44",
-      "keywords": []
-    },
-    {
-      "title": "比特币逼近5万美元 市场对量子计算威胁的担忧缓解",
-      "source": "环球市场播报",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-25/doc-inkfhprh1060367.shtml",
-      "content": "随着油价回落和科技股反弹提振风险偏好，比特币两周来首次逼近5万美元，延续了温和复苏的势头。 “Anthropic本周早些时候发布的密码学研究笔记是一个重要的催化剂...",
-      "priority": "low",
-      "sectors": [
-        "综合"
-      ],
-      "period": "night",
-      "date": "2026-12-24",
-      "time": "19:43",
-      "keywords": []
-    },
-    {
-      "title": "伦敦金属交易所进一步下调铝合约关键价差上限 以缓解历史性逼仓",
-      "source": "环球市场播报",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-25/doc-inkfhprh1063792.shtml",
-      "content": "伦敦金属交易所（LME）第四次出手缓解铝市场的历史性逼仓行情，进一步下调一项关键的1天期价差上限。 LME周四在声明中表示，明日/次日（tom/next）价差的升水上限将降至该...",
-      "priority": "low",
-      "sectors": [
-        "有色"
-      ],
-      "period": "night",
-      "date": "2026-12-24",
-      "time": "19:00",
-      "keywords": []
-    },
-    {
-      "title": "美国国防部发布新网络战略 寻求加强与私营企业合作",
-      "source": "环球市场播报",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-25/doc-inkfhprv6745551.shtml",
-      "content": " 美国国防部计划借助私营企业的力量协助军方开展网络行动，这是其新战略的一部分，旨在提升网络战在美国军事行动中的地位，并充分利用人工智能技术的快速发展。",
-      "priority": "low",
-      "sectors": [
-        "综合"
-      ],
-      "period": "night",
-      "date": "2026-12-24",
-      "time": "18:45",
-      "keywords": []
-    },
-    {
-      "title": "纽约汇市：美元在清淡交投中走低 本周跌幅扩大",
-      "source": "环球市场播报",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-25/doc-inkfhprq7199000.shtml",
-      "content": " 随着圣诞假期临近，市场流动性逐渐枯竭，美元在纽约交易时段走低，衡量美元强弱的一项指标料创截至10月23日当周以来的首次单周下跌。",
-      "priority": "low",
-      "sectors": [
-        "综合"
-      ],
-      "period": "night",
-      "date": "2026-12-24",
-      "time": "18:27",
-      "keywords": []
-    },
-    {
-      "title": "海外AIDC储能机遇迸发 国内企业加速全球卡位",
-      "source": "证券时报",
-      "url": "https://finance.sina.com.cn/stock/relnews/cn/2026-12-25/doc-inkfhiix6860038.shtml",
-      "content": "证券时报记者 叶玲珍 随着全球人工智能数据中心（AIDC）建设进入爆发期，稳定可靠、绿色经济的电力供应成为刚需，推动AIDC储能从辅助配套设施升级为算力核心基建。",
-      "priority": "low",
-      "sectors": [
-        "能源",
-        "AI"
-      ],
-      "period": "night",
-      "date": "2026-12-24",
-      "time": "18:05",
-      "keywords": []
-    },
-    {
-      "title": "报道：特朗普虽有保留，仍将签署大规模出口管制法案",
-      "source": "环球市场播报",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-25/doc-inkfhiik1133374.shtml",
-      "content": "美国总统唐纳德・特朗普周四表示，尽管心存疑虑，他仍将签署国会本周一致通过的大规模新出口管制法案，使其成为法律。 特朗普在佛罗里达通过电话里表示：“我认为这是一项可...",
+      "title": "该系统主要供行政人员使用。警务行动未受影响",
+      "source": "财新",
+      "url": "https://database.caixin.com/2026-12-25/102518796.html?cxapp_link=true",
+      "content": "该系统主要供行政人员使用。警务行动未受影响",
       "priority": "low",
       "sectors": [
         "综合"
       ],
       "period": "noon",
-      "date": "2026-12-24",
-      "time": "17:45",
-      "keywords": []
+      "date": "2026-12-25",
+      "time": "--:--",
+      "keywords": [
+        "市场动态"
+      ]
     },
     {
-      "title": "人形机器人企业加力推动场景验证",
-      "source": "证券日报",
-      "url": "https://finance.sina.com.cn/jjxw/2026-12-25/doc-inkfhiiz7431161.shtml",
-      "content": "近日，人形机器人（886069）产业在场景应用、标准建设等方面取得新进展。12月23日，宇树科技（688836）股份有限公司发布消息称，该公司近期成功将G1-D双臂人形机器人（8860...",
+      "title": "他表示，从短期来看，全球AI相关需求的增长带动了日本出口和资本投资的扩张，同时也推高了半导体及相关产品的价格，加剧了通胀",
+      "source": "财新",
+      "url": "https://database.caixin.com/2026-12-25/102518795.html?cxapp_link=true",
+      "content": "他表示，从短期来看，全球AI相关需求的增长带动了日本出口和资本投资的扩张，同时也推高了半导体及相关产品的价格，加剧了通胀",
       "priority": "low",
       "sectors": [
-        "机器人"
-      ],
-      "period": "noon",
-      "date": "2026-12-24",
-      "time": "17:32",
-      "keywords": []
-    },
-    {
-      "title": "中央企业负责人会议圈定明年六大任务 奋力实现“两增一控三提升”",
-      "source": "上海证券报",
-      "url": "https://finance.sina.com.cn/stock/relnews/cn/2026-12-25/doc-inkfhprx7311939.shtml",
-      "content": "◎记者王子霖 12月23日至24日，中央企业负责人会议在北京召开。会议总结2026年国资央企工作，研究部署2027年重点任务。会议提出，2027年要坚持稳中求进、以进促稳...",
-      "priority": "low",
-      "sectors": [
-        "综合"
-      ],
-      "period": "noon",
-      "date": "2026-12-24",
-      "time": "17:27",
-      "keywords": []
-    },
-    {
-      "title": "债市对外开放再迈步 债券“南向通”拓展至澳门市场",
-      "source": "上海证券报",
-      "url": "https://finance.sina.com.cn/stock/relnews/cn/2026-12-25/doc-inkfhiix6859980.shtml",
-      "content": "◎记者徐潇潇 债券市场对外开放再进一步。 12月23日，澳门中央证券托管结算一人有限公司（下称“MCSD”）、银行间市场清算所股份有限公司（下称“上海清算所”）及迅清结算有限...",
-      "priority": "low",
-      "sectors": [
-        "综合"
-      ],
-      "period": "noon",
-      "date": "2026-12-24",
-      "time": "17:26",
-      "keywords": []
-    },
-    {
-      "title": "实探追觅科技生产线复工状况",
-      "source": "上海证券报",
-      "url": "https://finance.sina.com.cn/stock/relnews/cn/2026-12-25/doc-inkfhprx7328756.shtml",
-      "content": "◎记者俞立严邹传科 12月22日，京东集团发布《关于助力追觅科技纾困发展的声明》，宣布决定向追觅科技注资，帮助企业走出阶段性资金困境、恢复经营连续性。",
-      "priority": "low",
-      "sectors": [
-        "综合"
-      ],
-      "period": "noon",
-      "date": "2026-12-24",
-      "time": "17:25",
-      "keywords": []
-    },
-    {
-      "title": "兆易创新实控人完成10亿元增持",
-      "source": "上海证券报",
-      "url": "https://finance.sina.com.cn/stock/relnews/cn/2026-12-25/doc-inkfhiix6858251.shtml",
-      "content": "◎记者窦世平 兆易创新12月24日晚公告称，公司控股股东、实际控制人朱一明于12月14日至24日，通过集中竞价交易方式累计增持公司股份456.48万股，占公司总股本的0.65%...",
-      "priority": "low",
-      "sectors": [
-        "金融"
-      ],
-      "period": "noon",
-      "date": "2026-12-24",
-      "time": "17:25",
-      "keywords": []
-    },
-    {
-      "title": "俄乌基本遵守圣诞节停火协议 普京称未收到不间断停火提议",
-      "source": "环球市场播报",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-25/doc-inkfhiix6842803.shtml",
-      "content": " 俄罗斯和乌克兰正在遵守由美国总统唐纳德·特朗普斡旋达成的为期两天的圣诞节停火协议，与此同时，面对乌克兰延长停火期限的呼吁，克里姆林宫淡化了延长停火的可能性。",
-      "priority": "low",
-      "sectors": [
-        "综合"
-      ],
-      "period": "noon",
-      "date": "2026-12-24",
-      "time": "17:24",
-      "keywords": []
-    },
-    {
-      "title": "早期Airbnb投资人海茨曼：武器化AI，让网络安全成为我2027年首选投资赛道",
-      "source": "环球市场播报",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-25/doc-inkfhiix6832277.shtml",
-      "content": "一位因早期投资 Airbnb、Shopify 而出名的科技投资人，将网络安全列为新一年的头号投资方向。 FirstMark 资本创始人兼合伙人里克・海茨 mann 在该赛道布局了大量投资。",
-      "priority": "low",
-      "sectors": [
+        "半导体",
         "AI"
       ],
       "period": "noon",
-      "date": "2026-12-24",
-      "time": "16:54",
-      "keywords": []
-    },
-    {
-      "title": "英伟达的2026年：在历史高点与毁灭性低谷之间坐上过山车",
-      "source": "环球市场播报",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-25/doc-inkfhiix6825994.shtml",
-      "content": "作者：丹尼尔・豪利 英伟达的 2026 年，经历了前所未有的大起大落。在这一年大部分时间里，这家公司凭借在 AI 芯片领域持续的统治地位收获丰厚回报。",
-      "priority": "low",
-      "sectors": [
-        "半导体"
-      ],
-      "period": "noon",
-      "date": "2026-12-24",
-      "time": "16:42",
-      "keywords": []
-    },
-    {
-      "title": "普京：未收到节日期间连续停火的提议",
-      "source": "环球市场播报",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-25/doc-inkfhiis7282248.shtml",
-      "content": "俄罗斯总统弗拉基米尔·普京在接受国家电视台采访时表示，俄罗斯未收到任何有关节日期间连续停火的提议。 普京表示，他曾与美国总统唐纳德·特朗普讨论分三个时段实施节日停...",
-      "priority": "low",
-      "sectors": [
-        "综合"
-      ],
-      "period": "noon",
-      "date": "2026-12-24",
-      "time": "16:41",
-      "keywords": []
-    },
-    {
-      "title": "马斯克售价29990美元的特斯拉Cybercab，或将给投资者敲响警钟",
-      "source": "环球市场播报",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-25/doc-inkfhiix6817931.shtml",
-      "content": "特斯拉自动驾驶业务终于走出演示阶段，来到投资者可以实实在在接触到的现实世界。 这件事最值得关注的点，并不仅仅是一台没有方向盘的汽车 ——Waymo 早就推出过这类产品。",
-      "priority": "low",
-      "sectors": [
-        "综合"
-      ],
-      "period": "noon",
-      "date": "2026-12-24",
-      "time": "16:24",
-      "keywords": []
-    },
-    {
-      "title": "迎战超强厄尔尼诺 农业能源领域成防范重点",
-      "source": "第一财经",
-      "url": "https://finance.sina.com.cn/jjxw/2026-12-25/doc-inkfhiis7269443.shtml",
-      "content": " [ 本轮事件需重点警惕北方阶段性干旱、南方洪涝、冬春冷暖交替以及台风等多重风险叠加，特别是旱涝急转、灾害连续发生，可能进一步加大农业生产损失。 ]",
-      "priority": "low",
-      "sectors": [
-        "能源"
-      ],
-      "period": "noon",
-      "date": "2026-12-24",
-      "time": "16:15",
-      "keywords": []
-    },
-    {
-      "title": "大客户依赖研究|威邦运动二度IPO终止 对第一大客户收入占比超70%显著高于同行",
-      "source": "新浪证券",
-      "url": "https://finance.sina.com.cn/stock/aigcy/2026-12-25/doc-inkfhiis7265631.shtml",
-      "content": "截至11月20日，A股IPO在审企业数量为376家（以交易所受理为准，不包括已注册及已终止企业）。 根据wind数据统计，376家企业中，前五大客户收入占比超过70%的企业有101家（2...",
-      "priority": "low",
-      "sectors": [
-        "综合"
-      ],
-      "period": "noon",
-      "date": "2026-12-24",
-      "time": "16:09",
-      "keywords": []
-    },
-    {
-      "title": "俄乌基本遵守节日停火协议",
-      "source": "环球市场播报",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-24/doc-inkfhiik1082078.shtml",
-      "content": " 由美国总统唐纳德·特朗普斡旋的为期两天的圣诞节停火生效后，俄乌冲突烈度有所下降，但双方均报告存在违反停火的行为。",
-      "priority": "low",
-      "sectors": [
-        "综合"
-      ],
-      "period": "noon",
-      "date": "2026-12-24",
-      "time": "15:58",
-      "keywords": []
-    },
-    {
-      "title": "俄罗斯扩大禁止入境名单以回应欧盟制裁",
-      "source": "",
-      "url": "https://finance.sina.com.cn/jjxw/2026-12-24/doc-inkfhiix6804666.shtml",
-      "content": "转自：新华社新华社莫斯科12月24日电 俄罗斯外交部发言人扎哈罗娃24日说，为回应欧盟对俄制裁，俄方已大幅扩大禁止入境俄罗斯的人员名单。",
-      "priority": "low",
-      "sectors": [
-        "综合"
-      ],
-      "period": "noon",
-      "date": "2026-12-24",
-      "time": "15:54",
-      "keywords": []
-    },
-    {
-      "title": "芯片制造商恩智浦签下奥斯汀2026年最大写字楼租约",
-      "source": "环球市场播报",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-24/doc-inkfhazu7387631.shtml",
-      "content": "奥斯汀今年规模最大的十笔写字楼租赁交易，代表了当地最重要的经济驱动力：芯片制造商和埃隆・马斯克旗下企业。 榜单首位是恩智浦半导体...",
-      "priority": "low",
-      "sectors": [
-        "半导体"
-      ],
-      "period": "noon",
-      "date": "2026-12-24",
-      "time": "15:48",
-      "keywords": []
-    },
-    {
-      "title": "美国东北部遭遇罕见暖风暴 暴雨及强风扰乱圣诞假期出行",
-      "source": "环球市场播报",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-24/doc-inkfhazn1206697.shtml",
-      "content": " 一场伴随异常暖空气的强风暴正席卷美国东北部，降雨和强风扰乱圣诞假期出行，飞往纽约市周边两座机场的相关航班暂缓起飞。",
-      "priority": "low",
-      "sectors": [
-        "综合"
-      ],
-      "period": "noon",
-      "date": "2026-12-24",
-      "time": "15:44",
-      "keywords": []
-    },
-    {
-      "title": "美国国防部发布2026年网络战略摘要",
-      "source": "环球市场播报",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-24/doc-inkfhazu7384914.shtml",
-      "content": "美国国防部发布2026年网络战略摘要。 美国国防部表示，人工智能（AI）和前沿模型的快速发展正在加快网络威胁出现的速度，并扩大其规模。",
-      "priority": "low",
-      "sectors": [
-        "综合"
-      ],
-      "period": "noon",
-      "date": "2026-12-24",
-      "time": "15:43",
-      "keywords": []
-    },
-    {
-      "title": "巴菲特在比亚迪上估算获利 70 亿美元，如今迈克尔・伯里也买入",
-      "source": "环球市场播报",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-24/doc-inkfhazu7374761.shtml",
-      "content": "沃伦・巴菲特的伯克希尔把一笔 2.3 亿美元的比亚迪投资变成约 70 亿美元收益。 沃伦・巴菲特的伯克希尔・哈撒韦在 2025 年出售比亚迪股份之前...",
-      "priority": "low",
-      "sectors": [
-        "消费"
-      ],
-      "period": "noon",
-      "date": "2026-12-24",
-      "time": "15:20",
-      "keywords": []
+      "date": "2026-12-25",
+      "time": "--:--",
+      "keywords": [
+        "市场动态"
+      ]
     },
     {
       "title": "10月当月太阳能发电量为594亿千瓦时，同比增长31.0%，增速较9月加快11.5个百分点",
@@ -1379,7 +1387,7 @@
         "综合"
       ],
       "period": "noon",
-      "date": "2026-12-24",
+      "date": "2026-12-25",
       "time": "--:--",
       "keywords": [
         "光伏观察"
@@ -1395,7 +1403,7 @@
         "综合"
       ],
       "period": "noon",
-      "date": "2026-12-24",
+      "date": "2026-12-25",
       "time": "--:--",
       "keywords": [
         "今日盘面"
@@ -1412,7 +1420,7 @@
         "AI"
       ],
       "period": "noon",
-      "date": "2026-12-24",
+      "date": "2026-12-25",
       "time": "--:--",
       "keywords": [
         "华尔街原声"
@@ -1428,7 +1436,7 @@
         "半导体"
       ],
       "period": "noon",
-      "date": "2026-12-24",
+      "date": "2026-12-25",
       "time": "--:--",
       "keywords": [
         "华尔街原声"
@@ -1444,7 +1452,7 @@
         "综合"
       ],
       "period": "noon",
-      "date": "2026-12-24",
+      "date": "2026-12-25",
       "time": "--:--",
       "keywords": [
         "市场动态"
@@ -1460,7 +1468,7 @@
         "综合"
       ],
       "period": "noon",
-      "date": "2026-12-24",
+      "date": "2026-12-25",
       "time": "--:--",
       "keywords": [
         "今日盘面"
@@ -1477,7 +1485,7 @@
         "AI"
       ],
       "period": "noon",
-      "date": "2026-12-24",
+      "date": "2026-12-25",
       "time": "--:--",
       "keywords": [
         "商圈"
@@ -1493,7 +1501,7 @@
         "综合"
       ],
       "period": "noon",
-      "date": "2026-12-24",
+      "date": "2026-12-25",
       "time": "--:--",
       "keywords": [
         "华尔街原声"
@@ -1509,7 +1517,7 @@
         "AI"
       ],
       "period": "noon",
-      "date": "2026-12-24",
+      "date": "2026-12-25",
       "time": "--:--",
       "keywords": [
         "华尔街原声"
@@ -1525,7 +1533,7 @@
         "综合"
       ],
       "period": "noon",
-      "date": "2026-12-24",
+      "date": "2026-12-25",
       "time": "--:--",
       "keywords": [
         "交易簿"
@@ -1541,7 +1549,7 @@
         "综合"
       ],
       "period": "noon",
-      "date": "2026-12-24",
+      "date": "2026-12-25",
       "time": "--:--",
       "keywords": [
         "市场动态"
@@ -1557,7 +1565,7 @@
         "综合"
       ],
       "period": "noon",
-      "date": "2026-12-24",
+      "date": "2026-12-25",
       "time": "--:--",
       "keywords": [
         "市场动态"
@@ -1573,7 +1581,7 @@
         "综合"
       ],
       "period": "noon",
-      "date": "2026-12-24",
+      "date": "2026-12-25",
       "time": "--:--",
       "keywords": [
         "市场动态"
@@ -1589,7 +1597,7 @@
         "综合"
       ],
       "period": "noon",
-      "date": "2026-12-24",
+      "date": "2026-12-25",
       "time": "--:--",
       "keywords": [
         "市场动态"
@@ -1605,7 +1613,7 @@
         "AI"
       ],
       "period": "noon",
-      "date": "2026-12-24",
+      "date": "2026-12-25",
       "time": "--:--",
       "keywords": [
         "市场洞察"
@@ -1621,7 +1629,7 @@
         "AI"
       ],
       "period": "noon",
-      "date": "2026-12-24",
+      "date": "2026-12-25",
       "time": "--:--",
       "keywords": [
         "华尔街原声"
@@ -1638,7 +1646,7 @@
         "AI"
       ],
       "period": "noon",
-      "date": "2026-12-24",
+      "date": "2026-12-25",
       "time": "--:--",
       "keywords": [
         "市场动态"
@@ -1654,7 +1662,7 @@
         "综合"
       ],
       "period": "noon",
-      "date": "2026-12-24",
+      "date": "2026-12-25",
       "time": "--:--",
       "keywords": [
         "市场动态"
@@ -1670,7 +1678,7 @@
         "AI"
       ],
       "period": "noon",
-      "date": "2026-12-24",
+      "date": "2026-12-25",
       "time": "--:--",
       "keywords": [
         "市场动态"
@@ -1686,7 +1694,7 @@
         "AI"
       ],
       "period": "noon",
-      "date": "2026-12-24",
+      "date": "2026-12-25",
       "time": "--:--",
       "keywords": [
         "市场动态"
@@ -1702,7 +1710,7 @@
         "半导体"
       ],
       "period": "noon",
-      "date": "2026-12-24",
+      "date": "2026-12-25",
       "time": "--:--",
       "keywords": [
         "华尔街原声"
@@ -1718,7 +1726,7 @@
         "综合"
       ],
       "period": "noon",
-      "date": "2026-12-24",
+      "date": "2026-12-25",
       "time": "--:--",
       "keywords": [
         "市场动态"
@@ -1734,7 +1742,7 @@
         "综合"
       ],
       "period": "noon",
-      "date": "2026-12-24",
+      "date": "2026-12-25",
       "time": "--:--",
       "keywords": [
         "市场动态"
@@ -1750,7 +1758,7 @@
         "消费"
       ],
       "period": "noon",
-      "date": "2026-12-24",
+      "date": "2026-12-25",
       "time": "--:--",
       "keywords": [
         "交易簿"
@@ -1766,7 +1774,7 @@
         "消费"
       ],
       "period": "noon",
-      "date": "2026-12-24",
+      "date": "2026-12-25",
       "time": "--:--",
       "keywords": [
         "数据图解"
@@ -1782,7 +1790,7 @@
         "能源"
       ],
       "period": "noon",
-      "date": "2026-12-24",
+      "date": "2026-12-25",
       "time": "--:--",
       "keywords": [
         "CCI快报"
@@ -1799,7 +1807,7 @@
         "金融"
       ],
       "period": "noon",
-      "date": "2026-12-24",
+      "date": "2026-12-25",
       "time": "--:--",
       "keywords": [
         "周刊提前读"
@@ -1815,7 +1823,7 @@
         "综合"
       ],
       "period": "noon",
-      "date": "2026-12-24",
+      "date": "2026-12-25",
       "time": "--:--",
       "keywords": [
         "周刊提前读"
@@ -1831,7 +1839,7 @@
         "综合"
       ],
       "period": "noon",
-      "date": "2026-12-24",
+      "date": "2026-12-25",
       "time": "--:--",
       "keywords": [
         "周刊提前读"
@@ -1847,7 +1855,7 @@
         "综合"
       ],
       "period": "noon",
-      "date": "2026-12-24",
+      "date": "2026-12-25",
       "time": "--:--",
       "keywords": [
         "周刊提前读"
@@ -1863,7 +1871,7 @@
         "综合"
       ],
       "period": "noon",
-      "date": "2026-12-24",
+      "date": "2026-12-25",
       "time": "--:--",
       "keywords": [
         "今日盘面"
@@ -1879,7 +1887,7 @@
         "综合"
       ],
       "period": "noon",
-      "date": "2026-12-24",
+      "date": "2026-12-25",
       "time": "--:--",
       "keywords": [
         "华尔街原声"
@@ -1895,7 +1903,7 @@
         "半导体"
       ],
       "period": "noon",
-      "date": "2026-12-24",
+      "date": "2026-12-25",
       "time": "--:--",
       "keywords": [
         "市场动态"
@@ -1911,7 +1919,7 @@
         "医药"
       ],
       "period": "noon",
-      "date": "2026-12-24",
+      "date": "2026-12-25",
       "time": "--:--",
       "keywords": [
         "市场动态"
@@ -1927,7 +1935,7 @@
         "综合"
       ],
       "period": "noon",
-      "date": "2026-12-24",
+      "date": "2026-12-25",
       "time": "--:--",
       "keywords": [
         "市场动态"
@@ -1943,7 +1951,7 @@
         "综合"
       ],
       "period": "noon",
-      "date": "2026-12-24",
+      "date": "2026-12-25",
       "time": "--:--",
       "keywords": [
         "华尔街原声"
@@ -1959,7 +1967,7 @@
         "综合"
       ],
       "period": "noon",
-      "date": "2026-12-24",
+      "date": "2026-12-25",
       "time": "--:--",
       "keywords": [
         "市场动态"
@@ -1975,7 +1983,7 @@
         "综合"
       ],
       "period": "noon",
-      "date": "2026-12-24",
+      "date": "2026-12-25",
       "time": "--:--",
       "keywords": [
         "华尔街原声"
@@ -1991,7 +1999,7 @@
         "AI"
       ],
       "period": "noon",
-      "date": "2026-12-24",
+      "date": "2026-12-25",
       "time": "--:--",
       "keywords": [
         "市场动态"
@@ -2007,7 +2015,7 @@
         "综合"
       ],
       "period": "noon",
-      "date": "2026-12-24",
+      "date": "2026-12-25",
       "time": "--:--",
       "keywords": [
         "市场动态"
@@ -2023,7 +2031,7 @@
         "综合"
       ],
       "period": "noon",
-      "date": "2026-12-24",
+      "date": "2026-12-25",
       "time": "--:--",
       "keywords": [
         "市场动态"
@@ -2039,7 +2047,7 @@
         "AI"
       ],
       "period": "noon",
-      "date": "2026-12-24",
+      "date": "2026-12-25",
       "time": "--:--",
       "keywords": [
         "华尔街原声"
@@ -2055,7 +2063,7 @@
         "综合"
       ],
       "period": "noon",
-      "date": "2026-12-24",
+      "date": "2026-12-25",
       "time": "--:--",
       "keywords": [
         "市场动态"
@@ -2071,7 +2079,7 @@
         "综合"
       ],
       "period": "noon",
-      "date": "2026-12-24",
+      "date": "2026-12-25",
       "time": "--:--",
       "keywords": [
         "数据图解"
@@ -2087,7 +2095,7 @@
         "综合"
       ],
       "period": "noon",
-      "date": "2026-12-24",
+      "date": "2026-12-25",
       "time": "--:--",
       "keywords": [
         "华尔街原声"
@@ -2103,7 +2111,7 @@
         "综合"
       ],
       "period": "noon",
-      "date": "2026-12-24",
+      "date": "2026-12-25",
       "time": "--:--",
       "keywords": [
         "华尔街原声"
@@ -2119,7 +2127,7 @@
         "AI"
       ],
       "period": "noon",
-      "date": "2026-12-24",
+      "date": "2026-12-25",
       "time": "--:--",
       "keywords": [
         "市场动态"
@@ -2135,7 +2143,7 @@
         "综合"
       ],
       "period": "noon",
-      "date": "2026-12-24",
+      "date": "2026-12-25",
       "time": "--:--",
       "keywords": [
         "量化观察"
@@ -2151,7 +2159,7 @@
         "金融"
       ],
       "period": "noon",
-      "date": "2026-12-24",
+      "date": "2026-12-25",
       "time": "--:--",
       "keywords": [
         "市场动态"
@@ -2168,7 +2176,7 @@
         "AI"
       ],
       "period": "noon",
-      "date": "2026-12-24",
+      "date": "2026-12-25",
       "time": "--:--",
       "keywords": [
         "市场动态"
@@ -2184,7 +2192,7 @@
         "综合"
       ],
       "period": "noon",
-      "date": "2026-12-24",
+      "date": "2026-12-25",
       "time": "--:--",
       "keywords": [
         "CCI快报"
@@ -2201,7 +2209,7 @@
         "AI"
       ],
       "period": "noon",
-      "date": "2026-12-24",
+      "date": "2026-12-25",
       "time": "--:--",
       "keywords": [
         "周刊提前读"
@@ -2217,7 +2225,7 @@
         "消费"
       ],
       "period": "noon",
-      "date": "2026-12-24",
+      "date": "2026-12-25",
       "time": "--:--",
       "keywords": [
         "周刊提前读"
@@ -2233,7 +2241,7 @@
         "综合"
       ],
       "period": "noon",
-      "date": "2026-12-24",
+      "date": "2026-12-25",
       "time": "--:--",
       "keywords": [
         "周刊提前读"
@@ -2249,7 +2257,7 @@
         "综合"
       ],
       "period": "noon",
-      "date": "2026-12-24",
+      "date": "2026-12-25",
       "time": "--:--",
       "keywords": [
         "市场洞察"
@@ -2265,7 +2273,7 @@
         "综合"
       ],
       "period": "noon",
-      "date": "2026-12-24",
+      "date": "2026-12-25",
       "time": "--:--",
       "keywords": [
         "周刊提前读"
@@ -2281,7 +2289,7 @@
         "AI"
       ],
       "period": "noon",
-      "date": "2026-12-24",
+      "date": "2026-12-25",
       "time": "--:--",
       "keywords": [
         "周刊提前读"
@@ -2297,7 +2305,7 @@
         "金融"
       ],
       "period": "noon",
-      "date": "2026-12-24",
+      "date": "2026-12-25",
       "time": "--:--",
       "keywords": [
         "周刊提前读"
@@ -2314,26 +2322,10 @@
         "AI"
       ],
       "period": "noon",
-      "date": "2026-12-24",
+      "date": "2026-12-25",
       "time": "--:--",
       "keywords": [
         "周刊提前读"
-      ]
-    },
-    {
-      "title": "顶级资本愿意在一个公司没有任何产品的情况下，把估值推到410亿美元",
-      "source": "财新",
-      "url": "https://database.caixin.com/2026-12-11/102514246.html?cxapp_link=true",
-      "content": "顶级资本愿意在一个公司没有任何产品的情况下，把估值推到410亿美元",
-      "priority": "low",
-      "sectors": [
-        "综合"
-      ],
-      "period": "noon",
-      "date": "2026-12-24",
-      "time": "--:--",
-      "keywords": [
-        "商圈"
       ]
     }
   ]
