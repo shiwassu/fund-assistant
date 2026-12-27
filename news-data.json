@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-27T17:04:54.360148",
+  "updated": "2026-12-27T22:37:33.791187",
   "total": 150,
   "sources": [
     "新浪财经",
@@ -7,11 +7,25 @@
     "Tushare"
   ],
   "priority_dist": {
-    "high": 30,
+    "high": 31,
     "medium": 21,
-    "low": 99
+    "low": 98
   },
   "items": [
+    {
+      "title": "12月28日周末要闻：特朗普不会签署芯片法案 称对美联储不满 多国多企业及团体遭网络攻击",
+      "source": "环球市场播报",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-28/doc-inkfrrkr5338693.shtml",
+      "content": "市场 圣诞节美股债市全天休市，汇市清淡交投，下周一恢复交易 宏观 以色列媒体爆料：万斯与贝森特向伊朗发送密信 特朗普称对古巴制造无人机和导弹感到不满...",
+      "priority": "high",
+      "sectors": [
+        "半导体"
+      ],
+      "period": "night",
+      "date": "2026-12-27",
+      "time": "22:30",
+      "keywords": []
+    },
     {
       "title": "加息大消息！美联储，重磅来袭！",
       "source": "券商中国",
@@ -814,6 +828,146 @@
       ]
     },
     {
+      "title": "特朗普称不会签署芯片出口管制法案 但允许法案按程序生效",
+      "source": "环球市场播报",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-28/doc-inkfrrkh5516067.shtml",
+      "content": " 美国总统特朗普周日表示，他不会这份获得国会压倒性支持的出口管制法案，但同时称会“允许这项存在误导的立法继续推进”。",
+      "priority": "low",
+      "sectors": [
+        "半导体"
+      ],
+      "period": "night",
+      "date": "2026-12-27",
+      "time": "22:33",
+      "keywords": []
+    },
+    {
+      "title": "谷歌限制Gemini协助破解加密",
+      "source": "环球市场播报",
+      "url": "https://finance.sina.com.cn/7x24/2026-12-28/doc-inkfrrkt0310801.shtml",
+      "content": "谷歌DeepMind周日表示，已经为最新Gemini模型Carbon和Neon上线防护机制，防止用户利用它们破解主流加密软件。 公司在博客中称，同时会更新禁止使用条款...",
+      "priority": "low",
+      "sectors": [
+        "综合"
+      ],
+      "period": "night",
+      "date": "2026-12-27",
+      "time": "21:36",
+      "keywords": []
+    },
+    {
+      "title": "俄国防部称别洛乌索夫签署2027年征兵命令",
+      "source": "环球市场播报",
+      "url": "https://finance.sina.com.cn/7x24/2026-12-28/doc-inkfrrkt0307103.shtml",
+      "content": "俄国防部表示，防长别洛乌索夫签署了征召俄罗斯公民于2027年服兵役的命令。该命令适用于年龄在18至30岁、不在预备役且符合征召条件的公民。",
+      "priority": "low",
+      "sectors": [
+        "综合"
+      ],
+      "period": "night",
+      "date": "2026-12-27",
+      "time": "21:23",
+      "keywords": []
+    },
+    {
+      "title": "特朗普称对古巴制造无人机和导弹感到不满",
+      "source": "环球市场播报",
+      "url": "https://finance.sina.com.cn/7x24/2026-12-28/doc-inkfrmar4858162.shtml",
+      "content": "美国总统特朗普表示，古巴正在国内制造更多无人机与导弹，他对此感到不满。 特朗普表示美国有机会解放古巴，但拒绝谈论针对古巴可能采取的军事行动。",
+      "priority": "low",
+      "sectors": [
+        "综合"
+      ],
+      "period": "night",
+      "date": "2026-12-27",
+      "time": "20:49",
+      "keywords": []
+    },
+    {
+      "title": "法国Mistral AI在11月遭遇网络攻击",
+      "source": "环球市场播报",
+      "url": "https://finance.sina.com.cn/7x24/2026-12-28/doc-inkfrmat5421528.shtml",
+      "content": "法国人工智能初创企业Mistral AI在11月发生一起安全事件，部分沙箱环境受到影响。 公司表示，这起发生在11月3日至4日的事件在数小时内得到控制...",
+      "priority": "low",
+      "sectors": [
+        "AI"
+      ],
+      "period": "night",
+      "date": "2026-12-27",
+      "time": "19:53",
+      "keywords": []
+    },
+    {
+      "title": "以色列媒体爆料：万斯与贝森特向伊朗发送密信",
+      "source": "环球市场播报",
+      "url": "https://finance.sina.com.cn/7x24/2026-12-28/doc-inkfreux0503395.shtml",
+      "content": " 以色列媒体报道，大约两周前，美国副总统万斯和财长贝森特向伊朗发送了一份秘密书面信息，提议“在数日内”举行直接谈判，以防止局势升级。",
+      "priority": "low",
+      "sectors": [
+        "综合"
+      ],
+      "period": "night",
+      "date": "2026-12-27",
+      "time": "18:09",
+      "keywords": []
+    },
+    {
+      "title": "沃达丰：数字业务遭遇网络攻击，部分客户有限信息遭访问",
+      "source": "环球市场播报",
+      "url": "https://finance.sina.com.cn/7x24/2026-12-28/doc-inkfreut4933445.shtml",
+      "content": "英国移动通信巨头沃达丰表示，公司数字业务遭到网络攻击。部分客户的少量信息被获取，已于周日通过邮件通知受影响用户。沃达丰12月22日发现...",
+      "priority": "low",
+      "sectors": [
+        "综合"
+      ],
+      "period": "night",
+      "date": "2026-12-27",
+      "time": "18:04",
+      "keywords": []
+    },
+    {
+      "title": "特朗普宣布计划禁止从美国向索马里汇款",
+      "source": "环球市场播报",
+      "url": "https://finance.sina.com.cn/7x24/2026-12-28/doc-inkfreun5670685.shtml",
+      "content": "美国总统特朗普表示，他已指示政府禁止从美国向索马里汇款，理由是福利欺诈和国家安全问题。 特朗普声称，数十亿美元的欺诈性福利金已被转移至海外...",
+      "priority": "low",
+      "sectors": [
+        "综合"
+      ],
+      "period": "noon",
+      "date": "2026-12-27",
+      "time": "17:21",
+      "keywords": []
+    },
+    {
+      "title": "纳德拉主张限制智能体的系统访问权限",
+      "source": "环球市场播报",
+      "url": "https://finance.sina.com.cn/7x24/2026-12-28/doc-inkfqynv5020883.shtml",
+      "content": " 微软CEO纳德拉提出，应当将AI智能体视作内部安全风险，因为任何能力足够强、接入重要系统的主体，都有可能出错或者遭到入侵。",
+      "priority": "low",
+      "sectors": [
+        "AI"
+      ],
+      "period": "noon",
+      "date": "2026-12-27",
+      "time": "16:09",
+      "keywords": []
+    },
+    {
+      "title": "共和党参议员施密特主张对古巴实施制裁 而非战争",
+      "source": "环球市场播报",
+      "url": "https://finance.sina.com.cn/7x24/2026-12-27/doc-inkfqynx5590068.shtml",
+      "content": "美国共和党参议员埃里克·施密特表示，美国对古巴施加的经济压力已经见效，降低了特朗普采取军事行动的必要性。 一年来美国持续加码对古巴经济施压...",
+      "priority": "low",
+      "sectors": [
+        "综合"
+      ],
+      "period": "noon",
+      "date": "2026-12-27",
+      "time": "15:33",
+      "keywords": []
+    },
+    {
       "title": "也门武装称已对胡塞发动千余次打击，消灭五百余名人员",
       "source": "环球市场播报",
       "url": "https://finance.sina.com.cn/7x24/2026-12-27/doc-inkfqynq5752865.shtml",
@@ -1200,160 +1354,6 @@
       "priority": "low",
       "sectors": [
         "综合"
-      ],
-      "period": "morning",
-      "date": "2026-12-27",
-      "time": "11:54",
-      "keywords": []
-    },
-    {
-      "title": "科沃斯：拟回购注销10名激励对象持有的65849股限制性股票",
-      "source": "证券日报",
-      "url": "https://finance.sina.com.cn/stock/relnews/cn/2026-12-27/doc-inkfquex5075615.shtml",
-      "content": "证券日报网讯12月27日，科沃斯发布公告称，公司于2026年10月29日召开第四届董事会第十三次会议，审议通过《关于回购注销部分激励对象已获授但尚未解除限售的限制性股票的议...",
-      "priority": "low",
-      "sectors": [
-        "金融"
-      ],
-      "period": "morning",
-      "date": "2026-12-27",
-      "time": "11:54",
-      "keywords": []
-    },
-    {
-      "title": "迪安诊断：拟变更公司名称、证券简称及经营范围并修订公司章程",
-      "source": "证券日报",
-      "url": "https://finance.sina.com.cn/stock/relnews/cn/2026-12-27/doc-inkfquez5656624.shtml",
-      "content": "证券日报网讯12月27日，迪安诊断发布公告称，公司于2026年12月25日召开第六届董事会第二次会议，审议通过拟变更公司名称、证券简称及经营范围并相应修订《公司章程》的事项...",
-      "priority": "low",
-      "sectors": [
-        "综合"
-      ],
-      "period": "morning",
-      "date": "2026-12-27",
-      "time": "11:54",
-      "keywords": []
-    },
-    {
-      "title": "和远气体：完成向特定对象发行股票 控股股东及其一致行动人持股比例增至39.24%",
-      "source": "证券日报",
-      "url": "https://finance.sina.com.cn/stock/relnews/cn/2026-12-27/doc-inkfqufc0639775.shtml",
-      "content": "证券日报网讯12月27日，和远气体发布公告称，公司控股股东及其一致行动人持有公司股票的数量由68,872,078股增加至91,536,292股，持股比例由32.70%增加至39.24%。",
-      "priority": "low",
-      "sectors": [
-        "综合"
-      ],
-      "period": "morning",
-      "date": "2026-12-27",
-      "time": "11:54",
-      "keywords": []
-    },
-    {
-      "title": "海思科：董事会审议通过《关于拟购买房产的议案》等议案",
-      "source": "证券日报",
-      "url": "https://finance.sina.com.cn/stock/relnews/cn/2026-12-27/doc-inkfquex5074738.shtml",
-      "content": "证券日报网讯12月27日，海思科发布公告称，公司于2026年12月25日召开第六届董事会第三次会议，审议通过《关于2025年度向特定对象发行A股股票使用自有资金支付募投项目部分...",
-      "priority": "low",
-      "sectors": [
-        "综合"
-      ],
-      "period": "morning",
-      "date": "2026-12-27",
-      "time": "11:54",
-      "keywords": []
-    },
-    {
-      "title": "英威腾：徐铁柱申请辞去公司副总裁等职务",
-      "source": "证券日报",
-      "url": "https://finance.sina.com.cn/stock/relnews/cn/2026-12-27/doc-inkfquex5072912.shtml",
-      "content": "证券日报网讯12月27日，英威腾发布公告称，公司董事会近日收到公司副总裁徐铁柱先生提交的书面辞职报告。徐铁柱先生因个人原因申请辞去公司副总裁职务...",
-      "priority": "low",
-      "sectors": [
-        "综合"
-      ],
-      "period": "morning",
-      "date": "2026-12-27",
-      "time": "11:54",
-      "keywords": []
-    },
-    {
-      "title": "中公教育：股价短期跌幅较大 存在市场情绪波动、非理性交易风险",
-      "source": "证券日报",
-      "url": "https://finance.sina.com.cn/stock/relnews/cn/2026-12-27/doc-inkfqufc0640446.shtml",
-      "content": "证券日报网讯12月27日，中公教育发布公告称，公司股票于2026年12月23日、12月24日、12月25日连续三个交易日内收盘价格跌幅偏离值累计为23.23%...",
-      "priority": "low",
-      "sectors": [
-        "综合"
-      ],
-      "period": "morning",
-      "date": "2026-12-27",
-      "time": "11:54",
-      "keywords": []
-    },
-    {
-      "title": "拓斯达：将于2027年1月13日召开2027年第一次临时股东会",
-      "source": "证券日报",
-      "url": "https://finance.sina.com.cn/stock/relnews/cn/2026-12-27/doc-inkfques5819477.shtml",
-      "content": "证券日报网讯12月27日，拓斯达发布公告称，公司将于2027年1月13日召开2027年第一次临时股东会。（文章来源：证券日报）",
-      "priority": "low",
-      "sectors": [
-        "综合"
-      ],
-      "period": "morning",
-      "date": "2026-12-27",
-      "time": "11:54",
-      "keywords": []
-    },
-    {
-      "title": "华润材料：聘任肖宁为公司副总经理、熊海波为总法律顾问",
-      "source": "证券日报",
-      "url": "https://finance.sina.com.cn/stock/relnews/cn/2026-12-27/doc-inkfquex5062786.shtml",
-      "content": "证券日报网讯12月27日，华润材料发布公告称，公司于2026年12月25日召开第三届董事会第九次会议，分别审议通过了《关于聘任肖宁为公司副总经理的议案》《关于聘任熊海波为公...",
-      "priority": "low",
-      "sectors": [
-        "综合"
-      ],
-      "period": "morning",
-      "date": "2026-12-27",
-      "time": "11:54",
-      "keywords": []
-    },
-    {
-      "title": "好上好：因向特定对象发行股票 控股股东、实际控制人持股比例被动稀释触及1%的整数倍",
-      "source": "证券日报",
-      "url": "https://finance.sina.com.cn/stock/relnews/cn/2026-12-27/doc-inkfquez5652916.shtml",
-      "content": "证券日报网讯12月27日，好上好发布公告称，公司向特定对象发行股票导致总股本增加，控股股东热点投资、实际控制人王玉成及范理南合计持股比例从39.57%被动稀释至38.51%...",
-      "priority": "low",
-      "sectors": [
-        "综合"
-      ],
-      "period": "morning",
-      "date": "2026-12-27",
-      "time": "11:54",
-      "keywords": []
-    },
-    {
-      "title": "金时科技：董事会审议通过《关于拟为参股公司提供担保的议案》等议案",
-      "source": "证券日报",
-      "url": "https://finance.sina.com.cn/stock/relnews/cn/2026-12-27/doc-inkfquez5656339.shtml",
-      "content": "证券日报网讯12月27日，金时科技发布公告称，公司于2026年12月25日召开第四届董事会第四次会议，审议通过《关于拟为参股公司提供担保的议案》《关于房屋租赁暨关联交易的议...",
-      "priority": "low",
-      "sectors": [
-        "综合"
-      ],
-      "period": "morning",
-      "date": "2026-12-27",
-      "time": "11:54",
-      "keywords": []
-    },
-    {
-      "title": "中国石油：吸收合并4家全资子公司并通知债权人",
-      "source": "证券日报",
-      "url": "https://finance.sina.com.cn/stock/relnews/cn/2026-12-27/doc-inkfquez5656634.shtml",
-      "content": "证券日报网讯12月27日，中国石油发布公告，就吸收合并4家全资子公司事项通知债权人。公司于2026年12月18日召开第十届董事会第四次会议...",
-      "priority": "low",
-      "sectors": [
-        "能源"
       ],
       "period": "morning",
       "date": "2026-12-27",
