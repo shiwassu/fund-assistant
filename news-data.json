@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29T04:23:43.137172",
+  "updated": "2026-12-29T13:00:17.085184",
   "total": 150,
   "sources": [
     "新浪财经",
@@ -7,328 +7,281 @@
     "Tushare"
   ],
   "priority_dist": {
-    "high": 45,
-    "medium": 25,
-    "low": 80
+    "high": 41,
+    "medium": 23,
+    "low": 86
   },
   "items": [
     {
-      "title": "港股午评：恒指涨0.98% 科指涨1.57% 科网股活跃 光通信板块大涨",
-      "source": "新浪港股",
-      "url": "https://finance.sina.com.cn/stock/hkstock/marketalerts/2026-12-29/doc-inkfumfq1328424.shtml",
-      "content": "12月29日消息，港股三大指数集体上涨。截至午间收盘，恒生指数涨0.98%，报22602.24，恒生科技指数涨1.57%，国企指数涨0.95%。盘面上，科网股涨多跌少，联想涨超8%，快手...",
-      "priority": "high",
-      "sectors": [
-        "光模块"
-      ],
-      "period": "night",
-      "date": "2026-12-29",
-      "time": "04:00",
-      "keywords": []
-    },
-    {
-      "title": "国民技术午前涨超12% 公司具备后量子密码相关能力芯片已批量出货",
-      "source": "新浪港股",
-      "url": "https://finance.sina.com.cn/stock/hkstock/marketalerts/2026-12-29/doc-inkfumfk9850218.shtml",
-      "content": "国民技术（02701）今早一度涨超13%，截至发稿，股价上涨12.14%，现报6.28港元，成交额7530.54万港元。 近期全球网络安全风险升温，多家企业紧急追加网络安全预算。",
-      "priority": "high",
-      "sectors": [
-        "半导体"
-      ],
-      "period": "night",
-      "date": "2026-12-29",
-      "time": "03:58",
-      "keywords": [
-        "国民技术",
-        "涨超"
-      ]
-    },
-    {
-      "title": "丹诺医药-B午前大涨逾26% 利福喹酮近日获临床试验许可",
-      "source": "新浪港股",
-      "url": "https://finance.sina.com.cn/stock/hkstock/marketalerts/2026-12-29/doc-inkfumfq1320612.shtml",
-      "content": " 丹诺医药-B（06872）早盘一度涨超38%，高见48.48港元。截至发稿，股价上涨25.96%，现报43.94港元，成交额4722.95万港元。",
-      "priority": "high",
-      "sectors": [
-        "医药"
-      ],
-      "period": "night",
-      "date": "2026-12-29",
-      "time": "03:53",
-      "keywords": [
-        "丹诺医药-B",
-        "大涨"
-      ]
-    },
-    {
-      "title": "三环集团午前涨超5% 高盛对于MLCC需求前景乐观",
-      "source": "新浪港股",
-      "url": "https://finance.sina.com.cn/stock/hkstock/marketalerts/2026-12-29/doc-inkfumfq1315195.shtml",
-      "content": "三环集团（06951）早盘涨超5%，截至发稿，股价上涨5.09%，现报50.80港元，成交额4574.72万港元。 近日高盛发布研报称，日本11月MLCC出口均价同比大涨35%...",
-      "priority": "high",
-      "sectors": [
-        "综合"
-      ],
-      "period": "night",
-      "date": "2026-12-29",
-      "time": "03:47",
-      "keywords": [
-        "三环集团",
-        "涨超"
-      ]
-    },
-    {
-      "title": "博乐国民村镇银行股权变更获批，第五师供销合作社联合社持股10%",
-      "source": "金融一线",
-      "url": "https://finance.sina.com.cn/jryx/bank/2026-12-29/doc-inkfumfq1311211.shtml",
-      "content": "12月29日金融一线消息，新疆金融监管局发布批复，同意新疆生产建设兵团第五师供销合作社联合社受让新疆双河市国有资产经营有限责任公司持有的博乐国民村镇银行350...",
-      "priority": "high",
-      "sectors": [
-        "金融"
-      ],
-      "period": "night",
-      "date": "2026-12-29",
-      "time": "03:41",
-      "keywords": []
-    },
-    {
-      "title": "鄞州农商行增持绿洲国民村镇银行，持股比例升至51.55%",
-      "source": "金融一线",
-      "url": "https://finance.sina.com.cn/jryx/bank/2026-12-29/doc-inkfumfq1310181.shtml",
-      "content": "12月29日金融一线消息，新疆金融监管局发布批复，同意宁波鄞州农村商业银行受让任明、周振宇、俞文宏合计持有的绿洲国民村镇银行525.3万股股份。",
-      "priority": "high",
-      "sectors": [
-        "金融"
-      ],
-      "period": "night",
-      "date": "2026-12-29",
-      "time": "03:39",
-      "keywords": []
-    },
-    {
-      "title": "九江银行密集增持六家九银村镇银行 两家实现全资控股",
-      "source": "金融一线",
-      "url": "https://finance.sina.com.cn/jryx/bank/2026-12-29/doc-inkfumfk9833078.shtml",
-      "content": "12月29日金融一线消息，国家金融监督管理总局江西监管局集中披露股权变更批复，同意九江银行受让多家村镇银行股东所持股份。完成受让后...",
-      "priority": "high",
-      "sectors": [
-        "金融"
-      ],
-      "period": "night",
-      "date": "2026-12-29",
-      "time": "03:34",
-      "keywords": []
-    },
-    {
-      "title": "高盛公然叫板债市：2027年美联储只会再加息一次，11月就降息？",
-      "source": "滚动播报",
-      "url": "https://finance.sina.com.cn/money/forex/hbfx/2026-12-29/doc-inkfumfn5670652.shtml",
-      "content": "汇通财经APP讯——眼下，华尔街最热闹的争论，莫过于美联储在2027年究竟还有多大的“加息胃口”。 作为全球最受关注的投行之一，高盛首席美国经济学家戴维·梅里克尔在12月27日...",
-      "priority": "high",
-      "sectors": [
-        "金融"
-      ],
-      "period": "night",
-      "date": "2026-12-29",
-      "time": "03:24",
-      "keywords": []
-    },
-    {
-      "title": "加拿大央行加息或近尾声，通胀回落削弱紧缩预期",
-      "source": "滚动播报",
-      "url": "https://finance.sina.com.cn/money/forex/hbfx/2026-12-29/doc-inkfumfn5666342.shtml",
-      "content": "汇通财经APP讯——加拿大央行行长表态，在过去三个月两次上调基准利率之后，市场认为2027年继续加息的可能性不大，这一判断具备合理性。",
-      "priority": "high",
-      "sectors": [
-        "综合"
-      ],
-      "period": "night",
-      "date": "2026-12-29",
-      "time": "03:17",
-      "keywords": []
-    },
-    {
-      "title": "大连普兰店汇丰村镇银行获批解散 存贷款业务已基本清零",
-      "source": "金融一线",
-      "url": "https://finance.sina.com.cn/jryx/bank/2026-12-29/doc-inkfumfs1869940.shtml",
-      "content": "12月29日金融一线消息，国家金融监督管理总局大连监管局发布批复，同意大连普兰店汇丰村镇银行有限责任公司解散。 据批复，该行拟通过解散方式实现村镇银行市场化退出。",
-      "priority": "high",
-      "sectors": [
-        "金融"
-      ],
-      "period": "night",
-      "date": "2026-12-29",
-      "time": "03:13",
-      "keywords": []
-    },
-    {
-      "title": "马斯克泼冷水：Grok 4.8仍处内部封测阶段，预测市场发布概率瞬间暴跌",
+      "title": "高盛：到2027年底 美国AI投资规模将达到1.4万亿美元",
       "source": "环球市场播报",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-29/doc-inkfumfn5661857.shtml",
-      "content": "12月29日，埃隆·马斯克在社交平台X上亲自下场，浇灭了市场对xAI新一代大模型Grok 4.8于当日正式上线的预期。 此前，去中心化预测平台Polymarket上关于“下一代Grok模型（4...",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-29/doc-inkfvhmh1776701.shtml",
+      "content": " 美国各地社区出于电费上涨、噪音扰民的担忧，反对新建数据中心。明年1月民主党主导华盛顿之后，这类大型设施建设企业的经营环境或将更加严峻。",
       "priority": "high",
       "sectors": [
-        "综合"
-      ],
-      "period": "night",
-      "date": "2026-12-29",
-      "time": "03:13",
-      "keywords": []
-    },
-    {
-      "title": "兰岚获批出任江西上栗富民村镇银行董事长",
-      "source": "金融一线",
-      "url": "https://finance.sina.com.cn/jryx/hm/2026-12-29/doc-inkfumfs1868061.shtml",
-      "content": " 12月29日金融一线消息，国家金融监督管理总局萍乡监管分局发布批复，核准兰岚江西上栗富民村镇银行股份有限公司董事长的任职资格。",
-      "priority": "high",
-      "sectors": [
-        "金融"
-      ],
-      "period": "night",
-      "date": "2026-12-29",
-      "time": "03:12",
-      "keywords": []
-    },
-    {
-      "title": "东至农商行获批定向募股，芜湖扬子农商行等参与入股",
-      "source": "金融一线",
-      "url": "https://finance.sina.com.cn/jryx/hm/2026-12-29/doc-inkfumfn5660528.shtml",
-      "content": " 12月29日金融一线消息，池州金融监管分局发布批复，同意安徽东至农村商业银行股份有限公司定向募股方案，定向募集不超过4440万股股份。",
-      "priority": "high",
-      "sectors": [
-        "综合"
-      ],
-      "period": "night",
-      "date": "2026-12-29",
-      "time": "03:11",
-      "keywords": []
-    },
-    {
-      "title": "安徽青阳农村商业银行获批增资，注册资本增至3.61亿元",
-      "source": "金融一线",
-      "url": "https://finance.sina.com.cn/jryx/hm/2026-12-29/doc-inkfumfq1285286.shtml",
-      "content": " 12月29日金融一线消息，池州金融监管分局发布批复，同意安徽青阳农村商业银行股份有限公司增加注册资本75934700元人民币，由284879814元人民币变更为360814514元人民币。",
-      "priority": "high",
-      "sectors": [
-        "金融"
-      ],
-      "period": "night",
-      "date": "2026-12-29",
-      "time": "03:09",
-      "keywords": []
-    },
-    {
-      "title": "冀银金融租赁获批增资5亿元 注册资本增至25亿元",
-      "source": "金融一线",
-      "url": "https://finance.sina.com.cn/jryx/hm/2026-12-29/doc-inkfumfq1279408.shtml",
-      "content": " 12月29日金融一线消息，河北金融监管局发布批复，同意冀银金融租赁股份有限公司增加注册资本5亿元人民币，由20亿元人民币变更为25亿元人民币。",
-      "priority": "high",
-      "sectors": [
-        "金融"
-      ],
-      "period": "night",
-      "date": "2026-12-29",
-      "time": "03:03",
-      "keywords": []
-    },
-    {
-      "title": "美国四季度增长预估跌破1%，为何未必能挡住美联储1月加息？",
-      "source": "滚动播报",
-      "url": "https://finance.sina.com.cn/money/forex/forexroll/2026-12-29/doc-inkfumfq1294072.shtml",
-      "content": "华尔街见闻 东吴证券指出，亚特兰大联储GDPNow已将四季度美国GDP预测下修至0.78%，主要原因是净出口拖累，私人国内最终购买增速仍有3.11%，增长动能稳健...",
-      "priority": "high",
-      "sectors": [
-        "综合"
-      ],
-      "period": "night",
-      "date": "2026-12-29",
-      "time": "03:03",
-      "keywords": []
-    },
-    {
-      "title": "李天获批出任中化集团财务有限责任公司董事、董事长",
-      "source": "金融一线",
-      "url": "https://finance.sina.com.cn/jryx/hm/2026-12-29/doc-inkfumfs1857499.shtml",
-      "content": "12月29日金融一线消息，河北金融监管局发布批复，核准李天中化集团财务有限责任公司董事、董事长的任职资格。",
-      "priority": "high",
-      "sectors": [
-        "综合"
-      ],
-      "period": "night",
-      "date": "2026-12-29",
-      "time": "03:01",
-      "keywords": []
-    },
-    {
-      "title": "许鹏贵获批出任河钢集团财务有限公司董事、总经理",
-      "source": "金融一线",
-      "url": "https://finance.sina.com.cn/jryx/hm/2026-12-29/doc-inkfumfq1275865.shtml",
-      "content": "12月29日金融一线消息，河北金融监管局发布批复，核准许鹏贵河钢集团财务有限公司董事、总经理的任职资格。",
-      "priority": "high",
-      "sectors": [
-        "综合"
-      ],
-      "period": "night",
-      "date": "2026-12-29",
-      "time": "02:59",
-      "keywords": []
-    },
-    {
-      "title": "明年黄金怎么走？最新判断",
-      "source": "市场资讯",
-      "url": "https://finance.sina.com.cn/wm/2026-12-29/doc-inkfumfq1287165.shtml",
-      "content": "文章来源：财联社 由于美联储维持其“鹰派倾向”，黄金市场在2027 年开局就将面临挑战，价格目前在每盎司3600美元附近盘整。但一位分析师认为...",
-      "priority": "high",
-      "sectors": [
-        "黄金"
-      ],
-      "period": "night",
-      "date": "2026-12-29",
-      "time": "02:58",
-      "keywords": []
-    },
-    {
-      "title": "涨价潮来袭？光模三杰集体走强！创业板AI(159243)盘中连续4日吸金，DSP从年头缺到年尾、800G现货确认涨价",
-      "source": "新浪基金",
-      "url": "https://finance.sina.com.cn/money/fund/2026-12-29/doc-inkfumfs1852973.shtml",
-      "content": "光模块涨价潮来袭，AI硬件侧强势拉升。创业板人工智能ETF招商（159243）盘中放量拉升、连续4日净流入——截至2026年12月29日10时43分，创业板人工智能涨2.81%、一度涨3.50%...",
-      "priority": "high",
-      "sectors": [
-        "光模块",
         "AI"
       ],
-      "period": "night",
+      "period": "noon",
       "date": "2026-12-29",
-      "time": "02:57",
+      "time": "12:56",
       "keywords": []
     },
     {
-      "title": "华尔街2026市场预测年终复盘：油价冲击与加息令标普500表现平淡，2027聚焦消费股",
-      "source": "环球市场播报",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-29/doc-inkfumfs1851809.shtml",
-      "content": "随着2026年交易日步入尾声，美股市场即将告别过去三年连续录得两位数暴涨的狂飙时代，交出一份相对温和的年度成绩单。在BI发布的年度“华尔街预言家”（Oracles of Wall...",
+      "title": "农业银行明确个人消费贷贴息政策延续至2027年底 已签约客户自动适用新政策",
+      "source": "金融一线",
+      "url": "https://finance.sina.com.cn/jryx/bank/2026-12-29/doc-inkfvhmh1764424.shtml",
+      "content": "12月29日金融一线消息，中国农业银行通过官方公众号发布《关于个人消费贷款（含信用卡分期）财政贴息政策客户关注问题解答（五）》...",
+      "priority": "high",
+      "sectors": [
+        "消费",
+        "金融"
+      ],
+      "period": "noon",
+      "date": "2026-12-29",
+      "time": "12:38",
+      "keywords": []
+    },
+    {
+      "title": "个人消费贷贴息经办机构再扩围，未再列明3A评级要求，影响有多大？",
+      "source": "滚动播报",
+      "url": "https://finance.sina.com.cn/jjxw/2026-12-29/doc-inkfvhmh1766307.shtml",
+      "content": "财联社12月29日讯（记者 郭子硕） 个人消费贷款财政贴息政策再延长一年，经办机构范围也将进一步扩大。 今日，财政部等六部门发布《关于延续并优化实施财政金融协同促内需...",
       "priority": "high",
       "sectors": [
         "消费"
       ],
-      "period": "night",
+      "period": "noon",
       "date": "2026-12-29",
-      "time": "02:55",
+      "time": "12:37",
       "keywords": []
     },
     {
-      "title": "高盛前瞻：为何无惧2027年美股面临的最大宏观“拦路虎”",
+      "title": "美国监管部门升级特斯拉电子门把手调查 涉约370万辆车",
       "source": "环球市场播报",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-29/doc-inkfumfk9795275.shtml",
-      "content": "站在2026年岁末展望即将到来的2027年，华尔街投资者普遍对一个核心宏观变量感到焦虑——美联储的紧缩货币政策路径。在经历了2026年两次加息之后，当前利率期货市场定价显示...",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-29/doc-inkfvhma5554723.shtml",
+      "content": " 美国国家公路交通安全管理局（NHTSA）推进对特斯拉电子门把手的调查。在收到更多相关投诉——门把手失效、可能困住车内人员后，调查范围扩大至更多车型。",
       "priority": "high",
       "sectors": [
         "综合"
       ],
-      "period": "night",
+      "period": "noon",
       "date": "2026-12-29",
-      "time": "02:53",
+      "time": "12:35",
       "keywords": []
+    },
+    {
+      "title": "今天20%涨停！688244，董事长被留置",
+      "source": "证券时报",
+      "url": "https://finance.sina.com.cn/stock/s/2026-12-29/doc-inkfvhme1184915.shtml",
+      "content": "永信至诚（688244）实控人、董事长被留置，今天（12月29日）股价20%涨停。 12月29日晚，科创板公司永信至诚公告，公司于近日收到相关监察机关的通知，公司实际控制人...",
+      "priority": "high",
+      "sectors": [
+        "综合"
+      ],
+      "period": "noon",
+      "date": "2026-12-29",
+      "time": "12:34",
+      "keywords": []
+    },
+    {
+      "title": "建设银行明确个人消费贷款财政贴息政策延期 每人每年贴息上限5000元",
+      "source": "金融一线",
+      "url": "https://finance.sina.com.cn/jryx/bank/2026-12-29/doc-inkfvhme1177618.shtml",
+      "content": "12月29日金融一线消息，中国建设银行通过官方公众号发布《关于个人消费贷款（含信用卡分期）财政贴息政策客户关注问题解答》（下称《解答》）...",
+      "priority": "high",
+      "sectors": [
+        "消费",
+        "金融"
+      ],
+      "period": "noon",
+      "date": "2026-12-29",
+      "time": "12:31",
+      "keywords": []
+    },
+    {
+      "title": "陈开栋获批担任遵义红花岗富民村镇银行董事长",
+      "source": "金融一线",
+      "url": "https://finance.sina.com.cn/jryx/bank/2026-12-29/doc-inkfvhme1172313.shtml",
+      "content": "12月29日金融一线消息，遵义金融监管分局发布批复，核准陈开栋遵义红花岗富民村镇银行股份有限公司董事长的任职资格。",
+      "priority": "high",
+      "sectors": [
+        "金融"
+      ],
+      "period": "noon",
+      "date": "2026-12-29",
+      "time": "12:24",
+      "keywords": []
+    },
+    {
+      "title": "央行长短工具齐发 ，护资金面平稳跨年",
+      "source": "一财网",
+      "url": "https://finance.sina.com.cn/roll/2026-12-29/doc-inkfvhmh1755358.shtml",
+      "content": "央行仍将延续中长期工具灵活调控、短端适时补位的操作思路。 跨年前后，金融机构的资金需求往往集中，市场利率也更易出现波动，市场对这一时段的资金面一向较为关注。",
+      "priority": "high",
+      "sectors": [
+        "综合"
+      ],
+      "period": "noon",
+      "date": "2026-12-29",
+      "time": "12:23",
+      "keywords": []
+    },
+    {
+      "title": "齐鲁银行：葛萍董事任职资格获核准",
+      "source": "金融一线",
+      "url": "https://finance.sina.com.cn/jryx/bank/2026-12-29/doc-inkfvhma5545116.shtml",
+      "content": "12月29日金融一线消息，齐鲁银行发布公告称，近日，公司收到《山东金融监管局关于葛萍齐鲁银行股份有限公司董事任职资格的批复》（鲁金复〔2026〕523号）...",
+      "priority": "high",
+      "sectors": [
+        "金融"
+      ],
+      "period": "noon",
+      "date": "2026-12-29",
+      "time": "12:23",
+      "keywords": []
+    },
+    {
+      "title": "田志国获批担任百瑞信托董事、董事长，苏欣获批担任百瑞信托董事",
+      "source": "金融一线",
+      "url": "https://finance.sina.com.cn/jryx/bank/2026-12-29/doc-inkfvhky9697650.shtml",
+      "content": " 12月29日金融一线消息，河南金融监管局发布批复，核准田志国百瑞信托有限责任公司董事、董事长的任职资格；核准苏欣百瑞信托有限责任公司董事的任职资格。",
+      "priority": "high",
+      "sectors": [
+        "综合"
+      ],
+      "period": "noon",
+      "date": "2026-12-29",
+      "time": "12:22",
+      "keywords": []
+    },
+    {
+      "title": "江西农村商业联合银行获批入股三家农商行",
+      "source": "金融一线",
+      "url": "https://finance.sina.com.cn/jryx/bank/2026-12-29/doc-inkfvhma5542821.shtml",
+      "content": " 12月29日金融一线消息，抚州金融监管分局集中披露三则批复显示，江西农村商业联合银行股份有限公司获批入股或受让江西三家农商行股份，均触及5%持股比例线。",
+      "priority": "high",
+      "sectors": [
+        "金融"
+      ],
+      "period": "noon",
+      "date": "2026-12-29",
+      "time": "12:20",
+      "keywords": []
+    },
+    {
+      "title": "调整行情踩了一脚刹车！网络安全板块行情再迎消息面助攻？",
+      "source": "每日经济新闻",
+      "url": "https://finance.sina.com.cn/jjxw/2026-12-29/doc-inkfvhky9684162.shtml",
+      "content": "今天，A股九大宽基指数集体上涨。 截至收盘，上证指数上涨0.25%，深证成指、创业板指数分别上涨0.42%、0.23%。市场成交额仅有1.17万亿元，较昨日小幅放量305亿元。",
+      "priority": "high",
+      "sectors": [
+        "综合"
+      ],
+      "period": "noon",
+      "date": "2026-12-29",
+      "time": "12:02",
+      "keywords": []
+    },
+    {
+      "title": "脑机接口产业版图初现，长三角下一步拼什么",
+      "source": "一财网",
+      "url": "https://finance.sina.com.cn/roll/2026-12-29/doc-inkfvhme1158071.shtml",
+      "content": "如果说上海靠的是产业禀赋和三甲医院临床资源、监管绿色通道等，苏浙皖三省在2026年则拿出了不同的地方打法。 12月25日，杭州公布了浙江首张植入式脑机接口处方...",
+      "priority": "high",
+      "sectors": [
+        "综合"
+      ],
+      "period": "noon",
+      "date": "2026-12-29",
+      "time": "12:00",
+      "keywords": []
+    },
+    {
+      "title": "市值跌破3亿元，*ST晶华双重退市风险压顶",
+      "source": "每日经济新闻",
+      "url": "https://finance.sina.com.cn/roll/2026-12-29/doc-inkfvace5658069.shtml",
+      "content": "每经记者|陈俊杰每经编辑|文多 市值退市的红线，*ST晶华（SH688130，股价2.48元）首次站到了线下方。12月29日，公司股价收跌11.43%，报2.48元，总市值2.998亿元...",
+      "priority": "high",
+      "sectors": [
+        "综合"
+      ],
+      "period": "morning",
+      "date": "2026-12-29",
+      "time": "11:54",
+      "keywords": []
+    },
+    {
+      "title": "湖南南粤基金被监管出具警示函",
+      "source": "证券时报网",
+      "url": "https://finance.sina.com.cn/jjxw/2026-12-29/doc-inkfvace5657743.shtml",
+      "content": "人民财讯12月29日电，湖南证监局披露，经查，发现湖南南粤基金管理有限公司存在以下违规事项：一是该公司部分备案信息与实际情况不符...",
+      "priority": "high",
+      "sectors": [
+        "综合"
+      ],
+      "period": "morning",
+      "date": "2026-12-29",
+      "time": "11:54",
+      "keywords": []
+    },
+    {
+      "title": "AI制药再起攻势，晶泰控股飙近10%，核心标的159137跟踪指数摸高2.86%！政策定调，创新药同步“回血”",
+      "source": "新浪基金",
+      "url": "https://finance.sina.com.cn/money/fund/etf/2026-12-29/doc-inkfvach1267630.shtml",
+      "content": "12月29日，港股通医药前一日补跌后企稳回升。 AI制药方向再度领衔，晶泰控股领涨近10%，百奥赛图-B、金斯瑞生物科技分别大涨6.22%、4.86%...",
+      "priority": "high",
+      "sectors": [
+        "医药",
+        "AI"
+      ],
+      "period": "morning",
+      "date": "2026-12-29",
+      "time": "11:32",
+      "keywords": []
+    },
+    {
+      "title": "连续三年破千亿后，2026年险企发债缩量“退热”至649亿，利率下探至1.85%｜年终盘点",
+      "source": "市场资讯",
+      "url": "https://finance.sina.com.cn/money/insurance/bxdt/2026-12-29/doc-inkfvack1847136.shtml",
+      "content": "蓝鲸新闻12月29日讯（记者 陈晓娟）近几年，受偿付能力新规影响，发行债券以补充资本是行业热议话题。然而，险企发债动态在2026年发生了明显变化。",
+      "priority": "high",
+      "sectors": [
+        "金融"
+      ],
+      "period": "morning",
+      "date": "2026-12-29",
+      "time": "11:21",
+      "keywords": []
+    },
+    {
+      "title": "2027年“两新”政策，最新解读来了！",
+      "source": "证券时报",
+      "url": "https://finance.sina.com.cn/wm/2026-12-29/doc-inkfvace5637319.shtml",
+      "content": "12月29日，国家发展改革委、财政部印发《关于2027年实施大规模设备更新和消费品以旧换新政策的通知》（下称《通知》），明确2027年“两新”政策的支持范围、补助标准...",
+      "priority": "high",
+      "sectors": [
+        "综合"
+      ],
+      "period": "morning",
+      "date": "2026-12-29",
+      "time": "11:18",
+      "keywords": []
+    },
+    {
+      "title": "超3400只个股上涨，网络安全概念掀涨停潮，机构认为跨年行情缺席未必影响春季躁动。",
+      "source": "财新",
+      "url": "https://database.caixin.com/2026-12-29/102520132.html?cxapp_link=true",
+      "content": "超3400只个股上涨，网络安全概念掀涨停潮，机构认为跨年行情缺席未必影响春季躁动。",
+      "priority": "high",
+      "sectors": [
+        "综合"
+      ],
+      "period": "noon",
+      "date": "2026-12-29",
+      "time": "--:--",
+      "keywords": [
+        "今日盘面"
+      ]
     },
     {
       "title": "通信板块由领涨转为领跌，多只高股息股逆势创新高，低价股面临退市压力。宽基ETF加速吸金，融资余额持续回落，跨年行情仍待成交回暖",
@@ -684,172 +637,115 @@
       ]
     },
     {
-      "title": "市场整固期，因获得政策、旺季预期与红利属性的多重加持，大消费年尾获资金追捧",
-      "source": "财新",
-      "url": "https://database.caixin.com/2026-12-15/102515691.html?cxapp_link=true",
-      "content": "市场整固期，因获得政策、旺季预期与红利属性的多重加持，大消费年尾获资金追捧",
-      "priority": "high",
+      "title": "短期闲钱如何巧理？关注嘉实基金持仓求稳“四件套”",
+      "source": "新浪基金",
+      "url": "https://finance.sina.com.cn/money/fund/jjh/2026-12-29/doc-inkfvhme1158660.shtml",
+      "content": "对于广大投资者而言，年终岁尾往往是收支变动和闲钱打理的关键节点：刚到手的年终奖、工资，下周信用卡还款、新年出行预算等，要想闲钱不闲置，有必要给它们找到投资期限...",
+      "priority": "medium",
       "sectors": [
-        "消费"
+        "综合"
       ],
       "period": "noon",
       "date": "2026-12-29",
-      "time": "--:--",
-      "keywords": [
-        "权益周观察"
-      ]
+      "time": "12:06",
+      "keywords": []
     },
     {
-      "title": "天数智芯午前涨超6% 5.32亿智算基金完善GPU生态 通富微电披露参投",
-      "source": "新浪港股",
-      "url": "https://finance.sina.com.cn/stock/hkstock/marketalerts/2026-12-29/doc-inkfumfk9844315.shtml",
-      "content": "天数智芯（09903）盘中涨超7%，截至发稿，股价上涨6.49%，现报42.68港元，成交额2.09亿港元。 天数智芯与上海国盛资本合作设立上海盛启智算创业投资合伙企业...",
-      "priority": "medium",
-      "sectors": [
-        "AI"
-      ],
-      "period": "night",
-      "date": "2026-12-29",
-      "time": "03:50",
-      "keywords": [
-        "天数智芯",
-        "涨超"
-      ]
-    },
-    {
-      "title": "日元保持疲态 但策略师淡化汇市干预可能性",
+      "title": "盘前：美股三大期指走弱 古巴局势压制股市",
       "source": "环球市场播报",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-29/doc-inkfumfs1893299.shtml",
-      "content": " 策略师认为，即使周一下跌使日元接近夏季促使日本和美国进行干预的水平，但日本当局也可能要等到日元进一步走弱后才会出手支撑。",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-29/doc-inkfvhme1154784.shtml",
+      "content": "周二早盘美股期货走低，此前三大指数在2026年最后一周开盘即回落。 标普500期货下跌0.12%，纳斯达克100期货下跌约0.24%。道琼斯工业平均指数期货下跌115点，跌幅0.23%。",
       "priority": "medium",
       "sectors": [
         "综合"
       ],
-      "period": "night",
+      "period": "morning",
       "date": "2026-12-29",
-      "time": "03:43",
+      "time": "11:58",
       "keywords": []
     },
     {
-      "title": "美国对古巴发动空袭，地缘局势搅动年末市场",
+      "title": "西北房企上市第一股，宣布“退房”！",
       "source": "市场资讯",
-      "url": "https://finance.sina.com.cn/money/future/fmnews/2026-12-29/doc-inkfumfk9836397.shtml",
-      "content": "撰文：嘉盛集团资深分析师Jerry Chen 美国对古巴发动空袭，年末地缘风险再度升温，但美股周一仅小幅收低。美元指数稳守106上方，日元跌至7月以来新低。",
+      "url": "https://finance.sina.com.cn/stock/s/2026-12-29/doc-inkfvace5653127.shtml",
+      "content": "来源：中国房地产报 “ 这场备受关注的“退房”，最终交易能否顺利落地、物业平台能否扛起上市公司业绩，都还是未知数。 中房报记者 许倩丨北京报道 一纸公告...",
       "priority": "medium",
       "sectors": [
         "综合"
       ],
-      "period": "night",
+      "period": "morning",
       "date": "2026-12-29",
-      "time": "03:40",
+      "time": "11:39",
       "keywords": []
     },
     {
-      "title": "阅文集团早盘涨近4% 华创证券维持“推荐”评级",
-      "source": "新浪港股",
-      "url": "https://finance.sina.com.cn/stock/hkstock/marketalerts/2026-12-29/doc-inkfumfk9836204.shtml",
-      "content": "阅文集团（00772）早盘涨近4%，截至发稿，股价上涨3.97%，现报20.72港元，成交额3025.94万港元。 12月28日，阅文集团发布2026年短漫剧成绩单...",
+      "title": "41家机构入围第三批基金投顾试点，优化组合收益率是当务之急",
+      "source": "界面",
+      "url": "https://finance.sina.com.cn/jjxw/2026-12-29/doc-inkfvaca9798261.shtml",
+      "content": "界面新闻记者 | 杜萌  第三批基金投资顾问业务试点的入围机构终于揭晓。12月29日，共有41家机构收到入围第三批基金投资顾问业务试点的通知，包括24家证券公司...",
       "priority": "medium",
       "sectors": [
         "综合"
       ],
-      "period": "night",
+      "period": "morning",
       "date": "2026-12-29",
-      "time": "03:39",
-      "keywords": [
-        "阅文集团",
-        "涨近"
-      ]
-    },
-    {
-      "title": "智谱早盘涨近9% GLM-5.4近日开放模型权重 机构指收入性质变化值得重视",
-      "source": "新浪港股",
-      "url": "https://finance.sina.com.cn/stock/hkstock/marketalerts/2026-12-29/doc-inkfumfn5681676.shtml",
-      "content": "智谱（02513）早盘涨近9%。截至发稿，股价上涨8.84%，现报413.60港元，成交额22.27亿港元。 近日，智谱GLM-5.4正式开放模型权重。",
-      "priority": "medium",
-      "sectors": [
-        "综合"
-      ],
-      "period": "night",
-      "date": "2026-12-29",
-      "time": "03:37",
-      "keywords": [
-        "智谱",
-        "涨近"
-      ]
-    },
-    {
-      "title": "兆易创新早盘涨逾5% 机构称兆易创新DRAM价格2027年维持高位",
-      "source": "新浪港股",
-      "url": "https://finance.sina.com.cn/stock/hkstock/marketalerts/2026-12-29/doc-inkfumfq1301024.shtml",
-      "content": "兆易创新（03986）盘中涨超5%，截至发稿，股价上涨4.61%，现报222.60港元，成交额1.38亿港元。 12月29日，据科技日报报道，美国国防部在《联邦公报》刊登通知...",
-      "priority": "medium",
-      "sectors": [
-        "综合"
-      ],
-      "period": "night",
-      "date": "2026-12-29",
-      "time": "03:31",
-      "keywords": [
-        "兆易创新",
-        "涨逾"
-      ]
-    },
-    {
-      "title": "“大空头”迈克尔·伯里最新发声：AI泡沫已破裂，英伟达请回黄仁勋是“软弱体现”",
-      "source": "环球市场播报",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-29/doc-inkfumfs1875025.shtml",
-      "content": "近日，电影《大空头》原型人物、知名逆向投资者迈克尔·伯里（Michael Burry）在接受媒体专访时，对人工智能板块发出了迄今为止最严厉的警告。",
-      "priority": "medium",
-      "sectors": [
-        "半导体",
-        "AI"
-      ],
-      "period": "night",
-      "date": "2026-12-29",
-      "time": "03:22",
+      "time": "11:35",
       "keywords": []
     },
     {
-      "title": "美元指数，年末发力上攻",
-      "source": "一财网",
-      "url": "https://finance.sina.com.cn/wm/2026-12-29/doc-inkfumfq1295905.shtml",
-      "content": "作者 |第一财经樊志菁 由于美国对古巴的军事打击以及贸易担忧的重新出现推高了美元需求，周一美元指数上涨0.3%，逼近106.50关口。",
-      "priority": "medium",
-      "sectors": [
-        "综合"
-      ],
-      "period": "night",
-      "date": "2026-12-29",
-      "time": "02:58",
-      "keywords": []
-    },
-    {
-      "title": "“软件末日论”刷屏硅谷，业内人士热议AI对传统SaaS行业的颠覆",
-      "source": "环球市场播报",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-29/doc-inkfumfk9796256.shtml",
-      "content": "2026年圣诞节期间，一篇名为《悼念我们所熟知的软件工程之终结》的博客文章在硅谷技术圈与华尔街投资界引发了现象级的刷屏讨论。",
+      "title": "港股冲高回落！物理AI上演“埋人”行情，多股连续重挫",
+      "source": "每日经济新闻",
+      "url": "https://finance.sina.com.cn/jjxw/2026-12-29/doc-inkfvace5644905.shtml",
+      "content": "每经记者|曾子建每经编辑|袁东 今日（12月29日），港股一度出现较强反弹，但午后市场走弱，各类指数涨幅明显收窄。 截至收盘，恒生指数报22496.09点，上涨112.54点，涨幅0...",
       "priority": "medium",
       "sectors": [
         "AI"
       ],
-      "period": "night",
+      "period": "morning",
       "date": "2026-12-29",
-      "time": "02:54",
+      "time": "11:34",
       "keywords": []
     },
     {
-      "title": "AIDD全球市场规模高增！晶泰控股、金斯瑞强劲反弹，AI制药核心标的159137跟踪指数涨超2%",
+      "title": "异动冲高，摩尔线程启动国产化“庐山”工程，科创芯片ETF华宝（589190）标的指数上探近3%，利空消化信号？",
       "source": "新浪基金",
-      "url": "https://finance.sina.com.cn/money/fund/2026-12-29/doc-inkfumfs1848451.shtml",
-      "content": "12月29日，港股AI制药方向率先反弹。港股通医疗ETF华宝（159137）跟踪的港股通医疗主题指数AI制药含量近70%，高开后一度上探2.86%。",
+      "url": "https://finance.sina.com.cn/money/fund/etf/2026-12-29/doc-inkfvace5640111.shtml",
+      "content": "12月29日，国产算力止跌反弹，全链布局国产芯片产业的科创芯片ETF华宝（589190）冲高回落，标的指数一度上涨2.95%，收涨0.8%。盘面上，光芯片与量检测设备领涨，中科飞测...",
       "priority": "medium",
       "sectors": [
-        "AI"
+        "半导体"
       ],
-      "period": "night",
+      "period": "morning",
       "date": "2026-12-29",
-      "time": "02:52",
+      "time": "11:30",
+      "keywords": []
+    },
+    {
+      "title": "银企直联端口遭入侵、百万资金被盗转，责任如何划分？",
+      "source": "界面",
+      "url": "https://finance.sina.com.cn/jjxw/2026-12-29/doc-inkfvace5638548.shtml",
+      "content": "界面新闻记者 何柳颖 银企直联安全风波持续发酵。 12月29日，公安部刑侦局发文提示，近日，网络黑客借助AI攻击全球金融系统，多家支付机构的银企直联业务端口遭到入侵...",
+      "priority": "medium",
+      "sectors": [
+        "综合"
+      ],
+      "period": "morning",
+      "date": "2026-12-29",
+      "time": "11:25",
+      "keywords": []
+    },
+    {
+      "title": "沪农商行：明年投资交易策略着力于稳健运营、控制风险、加强投研",
+      "source": "金融一线",
+      "url": "https://finance.sina.com.cn/jryx/bank/2026-12-29/doc-inkfvaca9789664.shtml",
+      "content": "12月29日金融一线消息，上海农村商业银行股份有限公司发布投资者关系活动记录表，根据记录表内容，沪农商行负责人被问及今年金市投资业务开展情况...",
+      "priority": "medium",
+      "sectors": [
+        "综合"
+      ],
+      "period": "morning",
+      "date": "2026-12-29",
+      "time": "11:24",
       "keywords": []
     },
     {
@@ -1097,278 +993,339 @@
       ]
     },
     {
-      "title": "美国发出通知要求重新考虑前往古巴的旅行计划",
+      "title": "马斯克在2026年收官之际，再向开通“特朗普账户”的儿童赠送SpaceX股票",
       "source": "环球市场播报",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-29/doc-inkfumfk9869874.shtml",
-      "content": "美国国务院领事事务局官网发布最新通知，鉴于古巴当地存在动荡局势、犯罪问题、电力供应不稳定，以及美国对当地旅游活动实施的相关禁令...",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-29/doc-inkfvhma5565952.shtml",
+      "content": "2026年即将结束，而周二又迎来一个截止日期：这是今年为孩子申领SpaceX股票的最后一天。 美国财政部长斯科特・贝森特在X平台发帖称，埃隆・马斯克和SpaceX计划于周三...",
       "priority": "low",
       "sectors": [
         "综合"
       ],
-      "period": "night",
+      "period": "noon",
       "date": "2026-12-29",
-      "time": "04:22",
+      "time": "12:50",
       "keywords": []
     },
     {
-      "title": "方源资本收购M Stand 咖啡并购潮背后的估值逻辑重构",
-      "source": "新浪证券",
-      "url": "https://finance.sina.com.cn/stock/aigcy/2026-12-29/doc-inkfumfs1915033.shtml",
-      "content": "公开报道显示，精品咖啡品牌M Stand被方源资本收购，估值约25亿元，易凯资本担任卖方独家财务顾问。这笔交易吸引了多家PE参与竞购，方源资本和IDG进入最后竞争...",
-      "priority": "low",
-      "sectors": [
-        "综合"
-      ],
-      "period": "night",
-      "date": "2026-12-29",
-      "time": "04:11",
-      "keywords": []
-    },
-    {
-      "title": "视频|2027年全球与港股市场展望——刘刚:行到转折处、不破难立",
+      "title": "前三季度亏1.46亿又被骗2.34亿！002123子公司已报案",
       "source": "市场资讯",
-      "url": "https://finance.sina.com.cn/stock/hkstock/2026-12-29/doc-inkfumfn5707817.shtml",
-      "content": "",
+      "url": "https://finance.sina.com.cn/stock/relnews/cn/2026-12-29/doc-inkfvhky9719205.shtml",
+      "content": "来源：大众证券报 12月29日晚间，梦网科技（002123）发布公告称，公司子公司鞍山市云数科技发展有限公司（以下简称“鞍山云数”）就交易对手涉嫌合同诈骗事宜报案...",
       "priority": "low",
       "sectors": [
         "综合"
       ],
-      "period": "night",
+      "period": "noon",
       "date": "2026-12-29",
-      "time": "04:10",
+      "time": "12:48",
       "keywords": []
     },
     {
-      "title": "视频丨国元证券董秘李洲峰“反向晋升”",
-      "source": "市场资讯",
-      "url": "https://finance.sina.com.cn/stock/2026-12-29/doc-inkfumfq1323774.shtml",
-      "content": "",
-      "priority": "low",
-      "sectors": [
-        "综合"
-      ],
-      "period": "night",
-      "date": "2026-12-29",
-      "time": "03:58",
-      "keywords": []
-    },
-    {
-      "title": "康诺亚-B午前涨超3% 司普奇拜单抗用于治疗结节性痒疹新适应症上市申请获批",
-      "source": "新浪港股",
-      "url": "https://finance.sina.com.cn/stock/hkstock/marketalerts/2026-12-29/doc-inkfumfq1321757.shtml",
-      "content": "康诺亚-B（02162）盘中涨超4%，截至发稿，股价上涨3.40%，现报77.50港元，成交额4481.30万港元。 12月27日，康诺亚-B发布公告，中国国家药品监督管理局（NMPA）已于近日批...",
-      "priority": "low",
-      "sectors": [
-        "综合"
-      ],
-      "period": "night",
-      "date": "2026-12-29",
-      "time": "03:55",
-      "keywords": [
-        "康诺亚-B",
-        "涨超"
-      ]
-    },
-    {
-      "title": "印度债券交易量跌至四年低点，假期清淡行情主导市场",
+      "title": "USDT市场份额连续高位运行创纪录 释放比特币看跌信号",
       "source": "环球市场播报",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-29/doc-inkfumfk9845157.shtml",
-      "content": "在创下四年来的最低纪录后，预计交易量将连续第二个交易日下滑。 据印度清算公司（CCIL）数据显示，周一的债券交易量约为1180亿卢比（约合12.5亿美元）...",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-29/doc-inkfvhmh1764913.shtml",
+      "content": "全球最大的美元挂钩稳定币USDT正在出现前所未有的变化，这对整个加密货币市场而言是一个看跌信号。 数据显示，截至12月29日，由Tether发行的USDT占加密货币总市值的比例已...",
       "priority": "low",
       "sectors": [
         "综合"
       ],
-      "period": "night",
+      "period": "noon",
       "date": "2026-12-29",
-      "time": "03:51",
+      "time": "12:39",
       "keywords": []
     },
     {
-      "title": "SK集团会长呼吁韩国企业将出口收益重新投入技术和人才领域",
+      "title": "华尔街2027年融资压力料将持续：政府债与AI企业债齐发 OpenAI为市场风向标",
       "source": "环球市场播报",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-29/doc-inkfumfs1898559.shtml",
-      "content": "韩国SK集团会长崔泰源周二呼吁韩国企业将出口收益重新投入到人力资本中。 崔泰源同时担任大韩商工会议所（KCCI）会长。他在新年致辞中发表了上述言论。",
-      "priority": "low",
-      "sectors": [
-        "综合"
-      ],
-      "period": "night",
-      "date": "2026-12-29",
-      "time": "03:50",
-      "keywords": []
-    },
-    {
-      "title": "亚信科技午前涨逾13% 公司升级Physical AI产品体系",
-      "source": "新浪港股",
-      "url": "https://finance.sina.com.cn/stock/hkstock/marketalerts/2026-12-29/doc-inkfumfq1313208.shtml",
-      "content": "亚信科技（01675）早盘涨超18%，高见3.72港元，截至发稿，股价上涨12.94%，现报3.54港元，成交额2.62亿港元。 12月23日，亚信正式发布升级版Physical AI“1+N”产品体系...",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-29/doc-inkfvhme1177567.shtml",
+      "content": "2026年，华尔街上演了一场历史性的资本争夺战。而第二回合的竞争，恐怕会更加激烈。 人工智能投资热潮与巨额联邦财政赤字叠加，今年市场消化了创纪录的3...",
       "priority": "low",
       "sectors": [
         "AI"
       ],
-      "period": "night",
+      "period": "noon",
       "date": "2026-12-29",
-      "time": "03:44",
-      "keywords": [
-        "亚信科技",
-        "涨逾"
-      ]
-    },
-    {
-      "title": "脑动极光-B午前上涨8% 国家药监局通过脑机接口“聚智行动”方案",
-      "source": "新浪港股",
-      "url": "https://finance.sina.com.cn/stock/hkstock/marketalerts/2026-12-29/doc-inkfumfs1891433.shtml",
-      "content": " 脑动极光-B（06681）盘中最高见1.11港元，上涨11%。该股此前一日曾低见0.985港元，11月25日至昨日股价累跌超50%。截至发稿，上涨8%，现报1.08港元，成交额5843.80万港元。",
-      "priority": "low",
-      "sectors": [
-        "综合"
-      ],
-      "period": "night",
-      "date": "2026-12-29",
-      "time": "03:41",
-      "keywords": [
-        "脑动极光-B",
-        "上涨"
-      ]
-    },
-    {
-      "title": "重启《全国总书目》编纂出版成果发布会在京举办",
-      "source": "滚动播报",
-      "url": "https://finance.sina.com.cn/jjxw/2026-12-29/doc-inkfumfq1310993.shtml",
-      "content": "来源：光明网 光明网讯（记者 丁瑜）12月28日，重启《全国总书目》编纂出版成果发布会在中国国家版本馆举行。首项成果《全国总书目》（2004年卷）正式发布...",
-      "priority": "low",
-      "sectors": [
-        "综合"
-      ],
-      "period": "night",
-      "date": "2026-12-29",
-      "time": "03:41",
+      "time": "12:31",
       "keywords": []
     },
     {
-      "title": "机器人股早盘多数走高 来福谐波上涨9%兆威机电涨超7%",
-      "source": "新浪港股",
-      "url": "https://finance.sina.com.cn/stock/hkstock/marketalerts/2026-12-29/doc-inkfumfq1304506.shtml",
-      "content": "机器人股早盘多数走高，来福谐波（03952）上涨9%，报33.90港元；兆威机电（02692）上涨7.08%，报37.80港元；极智嘉-W（02590）上涨6.60%，报6...",
+      "title": "齐鲁银行公布2026年度中期利润分配方案：每10股派发现金红利1.413元",
+      "source": "金融一线",
+      "url": "https://finance.sina.com.cn/jryx/bank/2026-12-29/doc-inkfvhky9700317.shtml",
+      "content": "12月29日金融一线消息，齐鲁银行发布2026年度中期利润分配方案，拟以实施权益分派股权登记日登记的普通股总股本为基数，向登记在册的全体普通股股东每10股派发现金红利人民...",
+      "priority": "low",
+      "sectors": [
+        "金融"
+      ],
+      "period": "noon",
+      "date": "2026-12-29",
+      "time": "12:26",
+      "keywords": []
+    },
+    {
+      "title": "刘强东又有大动作，宿迁要做“物理AI宇宙中心”",
+      "source": "21世纪经济报道",
+      "url": "https://finance.sina.com.cn/roll/2026-12-29/doc-inkfvhky9701576.shtml",
+      "content": "21世纪经济报道记者 孔海丽 刘强东在老家宿迁又做了件大事，京东把AI时代的六大全球运营中心放到了宿迁。 除了原来的客服中心和培训中心以外...",
+      "priority": "low",
+      "sectors": [
+        "AI"
+      ],
+      "period": "noon",
+      "date": "2026-12-29",
+      "time": "12:24",
+      "keywords": []
+    },
+    {
+      "title": "李大霄：2027海外市场怎么看",
+      "source": "市场资讯",
+      "url": "https://finance.sina.com.cn/stock/roll/2026-12-29/doc-inkfvhmh1747155.shtml",
+      "content": "",
+      "priority": "low",
+      "sectors": [
+        "综合"
+      ],
+      "period": "noon",
+      "date": "2026-12-29",
+      "time": "12:17",
+      "keywords": []
+    },
+    {
+      "title": "视频|李大霄的责任",
+      "source": "市场资讯",
+      "url": "https://finance.sina.com.cn/roll/2026-12-29/doc-inkfvhmh1746349.shtml",
+      "content": "各位老师、各位朋友，谢谢你们每天关注我们的视频和直播。对真粉的感恩，感激无以言表，这也是我应该做的。 我想，在这个寒冷的冬日，作为一名老证券人...",
+      "priority": "low",
+      "sectors": [
+        "综合"
+      ],
+      "period": "noon",
+      "date": "2026-12-29",
+      "time": "12:16",
+      "keywords": []
+    },
+    {
+      "title": "Salesforce首席执行官称利用AI智能体清理X关注列表 仅保留马斯克一人",
+      "source": "环球市场播报",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-29/doc-inkfvhmh1745501.shtml",
+      "content": "马克·贝尼奥夫列了一份名单，反复检查后，取消了对除埃隆·马斯克之外所有人的关注。 Salesforce首席执行官贝尼奥夫表示，他对一个AI智能体进行了编程...",
+      "priority": "low",
+      "sectors": [
+        "AI"
+      ],
+      "period": "noon",
+      "date": "2026-12-29",
+      "time": "12:15",
+      "keywords": []
+    },
+    {
+      "title": "门诊险开始保ICU了，曾经140%高赔付率难题如何破解？",
+      "source": "界面",
+      "url": "https://finance.sina.com.cn/jjxw/2026-12-29/doc-inkfvhma5539397.shtml",
+      "content": "界面新闻记者 | 吕文琦 一度因赔付率过高而发展受阻的门诊险，开始尝试承接更大额的医疗风险。 2026年12月29日，蚂蚁保联合人保、平安、国泰、阳光...",
+      "priority": "low",
+      "sectors": [
+        "综合"
+      ],
+      "period": "noon",
+      "date": "2026-12-29",
+      "time": "12:14",
+      "keywords": []
+    },
+    {
+      "title": "市场对美国打击古巴反应平淡",
+      "source": "环球市场播报",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-29/doc-inkfvhmh1742624.shtml",
+      "content": "美国对古巴发动“精确打击”次日，周二早盘美国主要股指期货小幅下跌。 此次打击目标为古巴的无人机和导弹项目，标志着白宫推动该国变革的行动显著升级。",
+      "priority": "low",
+      "sectors": [
+        "综合"
+      ],
+      "period": "noon",
+      "date": "2026-12-29",
+      "time": "12:12",
+      "keywords": []
+    },
+    {
+      "title": "齐鲁银行：副董事长胡金良先生代为履行董事长及法定代表人职责",
+      "source": "金融一线",
+      "url": "https://finance.sina.com.cn/jryx/bank/2026-12-29/doc-inkfvhmh1740502.shtml",
+      "content": " 12月29日金融一线消息，齐鲁银行发布公告称，公司召开第十届董事会第四次会议决议公告，审议通过关于胡金良先生代为履行董事长及法定代表人职责的议案。",
+      "priority": "low",
+      "sectors": [
+        "金融"
+      ],
+      "period": "noon",
+      "date": "2026-12-29",
+      "time": "12:09",
+      "keywords": []
+    },
+    {
+      "title": "视频|杨德龙：岁末年初市场交投较为清淡 积极迎接2027年结构性行情机会",
+      "source": "新浪基金",
+      "url": "https://finance.sina.com.cn/money/fund/jjsy/2026-12-29/doc-inkfvhmh1739694.shtml",
+      "content": " 2026年行情只剩最后几个交易的时间，市场整体上表现清淡，呈现出反复震荡的行情。市场的波动有所收窄，这也是市场年底一个重要的特征。",
+      "priority": "low",
+      "sectors": [
+        "综合"
+      ],
+      "period": "noon",
+      "date": "2026-12-29",
+      "time": "12:07",
+      "keywords": []
+    },
+    {
+      "title": "齐鲁银行：郑祖刚辞任公司第十届董事会董事长、执行董事、董事会战略委员会主任及委员职务",
+      "source": "金融一线",
+      "url": "https://finance.sina.com.cn/jryx/bank/2026-12-29/doc-inkfvhme1156721.shtml",
+      "content": "12月29日金融一线消息，齐鲁银行发布公告称，董事会近日收到郑祖刚的辞呈。因工作调整，郑祖刚申请辞去公司第十届董事会董事长、执行董事...",
+      "priority": "low",
+      "sectors": [
+        "金融"
+      ],
+      "period": "noon",
+      "date": "2026-12-29",
+      "time": "12:02",
+      "keywords": []
+    },
+    {
+      "title": "1股换1.0931股！镇洋发展，告别A股时间定了",
+      "source": "每日经济新闻",
+      "url": "https://finance.sina.com.cn/roll/2026-12-29/doc-inkfvhme1157450.shtml",
+      "content": "每经记者|黄胜每经编辑|陈俊杰 12月29日盘后，镇洋发展（603213.SH，股价14.75元）公告称收到上海证券交易所出具的决定，上交所决定对公司股票予以终止上市。",
+      "priority": "low",
+      "sectors": [
+        "综合"
+      ],
+      "period": "noon",
+      "date": "2026-12-29",
+      "time": "12:02",
+      "keywords": []
+    },
+    {
+      "title": "浙商银行：联席公司秘书陈燕华辞任，骆峰正式独立担任公司秘书",
+      "source": "金融一线",
+      "url": "https://finance.sina.com.cn/jryx/bank/2026-12-29/doc-inkfvace5658571.shtml",
+      "content": "12月29日金融一线消息，浙商银行公告称，浙商银行股份有限公司2023年12月19日的公告，内容涉及（其中包括）香港联合交易所有限公司（“联交所”）就骆峰担任该行联席公司秘书...",
+      "priority": "low",
+      "sectors": [
+        "金融"
+      ],
+      "period": "morning",
+      "date": "2026-12-29",
+      "time": "11:56",
+      "keywords": []
+    },
+    {
+      "title": "韩国汽车股票挂钩权证成交额飙升 直追SK海力士",
+      "source": "环球市场播报",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-29/doc-inkfvack1864583.shtml",
+      "content": "韩国汽车股上涨之际，投资者目光也转向股票挂钩权证（ELW）市场的车企标的——这类产品只需少量资金，就有机会博取高收益。以现代汽车、起亚...",
+      "priority": "low",
+      "sectors": [
+        "消费"
+      ],
+      "period": "morning",
+      "date": "2026-12-29",
+      "time": "11:55",
+      "keywords": []
+    },
+    {
+      "title": "离婚诉讼、30.77亿元财产保全后：大洋电机聘任董秘议案获董事会通过 实控人之一彭惠投唯一反对票",
+      "source": "每日经济新闻",
+      "url": "https://finance.sina.com.cn/roll/2026-12-29/doc-inkfvace5657981.shtml",
+      "content": "每经记者|胥帅每经编辑|杨军 12月28日，大洋电机（SZ002249，股价6.36元）董事会审议聘任董秘的议案，人选是董事长鲁楚平提名的公司董事、副总裁刘博。",
+      "priority": "low",
+      "sectors": [
+        "综合"
+      ],
+      "period": "morning",
+      "date": "2026-12-29",
+      "time": "11:54",
+      "keywords": []
+    },
+    {
+      "title": "永信至诚：实控人、董事长蔡晶晶被有关监察机关留置",
+      "source": "证券时报网",
+      "url": "https://finance.sina.com.cn/jjxw/2026-12-29/doc-inkfvace5655833.shtml",
+      "content": "人民财讯12月29日电，永信至诚（688244）12月29日公告，公司于近日收到相关监察机关的通知，公司实际控制人、董事长蔡晶晶被有关监察机关留置。",
+      "priority": "low",
+      "sectors": [
+        "综合"
+      ],
+      "period": "morning",
+      "date": "2026-12-29",
+      "time": "11:51",
+      "keywords": []
+    },
+    {
+      "title": "两大知名游资，抢筹人形机器人概念股",
+      "source": "21世纪经济报道",
+      "url": "https://finance.sina.com.cn/stock/roll/2026-12-29/doc-inkfvhme1167031.shtml",
+      "content": "21财经雷达·投研宝数据显示，人形机器人概念股英洛华（000795.SZ）今天高开1.60%至10.80元。盘中最高价为11.69元，最低价为9.95元。尾盘收于11.69元，全天上涨9.97%。",
       "priority": "low",
       "sectors": [
         "机器人"
       ],
-      "period": "night",
+      "period": "morning",
       "date": "2026-12-29",
-      "time": "03:34",
-      "keywords": [
-        "来福谐波",
-        "上涨"
-      ]
-    },
-    {
-      "title": "三井住友信托：美债下跌 特朗普政府打击古巴加剧围绕美国财政的担忧",
-      "source": "环球市场播报",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-29/doc-inkfumfs1879057.shtml",
-      "content": "三井住友信托银行表示，美国国债下跌是因为美国袭击古巴加剧了投资者对美国财政和通胀水平的担忧。 “我们看到紧张局势来自两个方面，不仅有伊朗，现在还有古巴...",
-      "priority": "low",
-      "sectors": [
-        "综合"
-      ],
-      "period": "night",
-      "date": "2026-12-29",
-      "time": "03:27",
+      "time": "11:49",
       "keywords": []
     },
     {
-      "title": "迅策早盘涨超11% 单一最大股东集团主动延长禁售彰显长期发展信心",
-      "source": "新浪港股",
-      "url": "https://finance.sina.com.cn/stock/hkstock/marketalerts/2026-12-29/doc-inkfumfs1878546.shtml",
-      "content": "迅策（03317）今早高见49.60港元，涨幅近15%，截至发稿，股价上涨11.50%，现报48.10港元，成交额2.81亿港元。 12月28日，迅策科技发布自愿性公告称...",
+      "title": "常熟银行：选举孙明担任第九届董事会职工代表董事",
+      "source": "金融一线",
+      "url": "https://finance.sina.com.cn/jryx/bank/2026-12-29/doc-inkfvaca9802686.shtml",
+      "content": "12月29日金融一线消息，常熟银行发布关于选举产生第九届董事会职工代表董事的公告称，该行于2026年12月28日召开第七届职工代表大会第五次会议...",
       "priority": "low",
       "sectors": [
-        "综合"
+        "金融"
       ],
-      "period": "night",
+      "period": "morning",
       "date": "2026-12-29",
-      "time": "03:26",
-      "keywords": [
-        "迅策",
-        "涨超"
-      ]
-    },
-    {
-      "title": "云顶新耀早盘涨逾7% 独家获神州细胞IL-17A单抗SCT650C大中华区开发及商业化权益",
-      "source": "新浪港股",
-      "url": "https://finance.sina.com.cn/stock/hkstock/marketalerts/2026-12-29/doc-inkfumfn5669922.shtml",
-      "content": "云顶新耀（01952）盘中涨超7%，截至发稿，股价上涨6.88%，现报21.28港元，成交额4411.56万港元。 12月28日，云顶新耀宣布与神州细胞（688520.SH）达成合作与许可协议...",
-      "priority": "low",
-      "sectors": [
-        "综合"
-      ],
-      "period": "night",
-      "date": "2026-12-29",
-      "time": "03:24",
-      "keywords": [
-        "云顶新耀",
-        "涨逾"
-      ]
-    },
-    {
-      "title": "Kpler：美国打击古巴对石油市场的影响“微乎其微”",
-      "source": "环球市场播报",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-29/doc-inkfumfn5667967.shtml",
-      "content": " Kpler称，美国空袭古巴对原油和成品油市场的即时影响“微乎其微”，但若局势升级并波及附近航道，则将带来价格上行风险。",
-      "priority": "low",
-      "sectors": [
-        "能源"
-      ],
-      "period": "night",
-      "date": "2026-12-29",
-      "time": "03:21",
+      "time": "11:42",
       "keywords": []
     },
     {
-      "title": "大疆穿戴相机一年登顶全球第一，新一代 Osmo Nano 2 定档 1 月 7 日",
-      "source": "新浪数码",
-      "url": "https://finance.sina.com.cn/tech/digi/dc/n/2026-12-29/doc-inkfumfn5645395.shtml",
-      "content": "IDC 最新数据显示，在追求极致轻量化的可拆卸运动相机（穿戴相机）领域，大疆展现出强劲的“后发先至”爆发力。自 2025 年 9 月底发布以来...",
+      "title": "603863实控人，涉嫌操纵市场，被证监会立案",
+      "source": "上海证券报",
+      "url": "https://finance.sina.com.cn/stock/roll/2026-12-29/doc-inkfvack1851271.shtml",
+      "content": "12月29日晚间，松炀资源（603863）公告称，公司控股股东、实际控制人王壮鹏当日收到证监会下发的《立案告知书》，因涉嫌操纵证券市场，证监会决定对王壮鹏立案。",
       "priority": "low",
       "sectors": [
         "综合"
       ],
-      "period": "night",
+      "period": "morning",
       "date": "2026-12-29",
-      "time": "02:56",
-      "keywords": [
-        "大疆",
-        "Osmo",
-        "nano"
-      ]
-    },
-    {
-      "title": "地缘局势不确定性支撑美元高位运行，黄金小幅震荡，等待方向选择",
-      "source": "滚动播报",
-      "url": "https://finance.sina.com.cn/money/forex/forexroll/2026-12-29/doc-inkfumfk9796532.shtml",
-      "content": "汇通财经APP讯——周二亚盘时段，现货黄金（XAU/USD）交投于 3605.27 美元 / 盎司附近，较前一交易日收盘价 3602.95 美元微涨 0.06%，日内波动区间为 3594.41—3614.54 美元...",
-      "priority": "low",
-      "sectors": [
-        "黄金"
-      ],
-      "period": "night",
-      "date": "2026-12-29",
-      "time": "02:53",
+      "time": "11:33",
       "keywords": []
     },
     {
-      "title": "英伟达重组AI芯片核心测试部门，全力应对年度产品迭代与硬件复杂化挑战",
+      "title": "英国外交大臣：无法支持美国对古巴实施打击",
       "source": "环球市场播报",
-      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-29/doc-inkfumfs1848284.shtml",
-      "content": "在全球人工智能算力军备竞赛白热化、芯片设计复杂度呈几何级数攀升的背景下，全球AI芯片霸主英伟达正对其内部核心工程架构进行关键调整。",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-29/doc-inkfvaca9792021.shtml",
+      "content": "英国外交大臣埃德·米利班德表示，英国无法支持昨日凌晨美国对古巴发动的打击。 米利班德对媒体称：“我们尚未看到能够依据国际法证明此次军事行动具备正当性的证据...",
       "priority": "low",
       "sectors": [
-        "半导体",
-        "AI"
+        "综合"
       ],
-      "period": "night",
+      "period": "morning",
       "date": "2026-12-29",
-      "time": "02:52",
+      "time": "11:28",
+      "keywords": []
+    },
+    {
+      "title": "沪农商行：后续将加大不良资产处置力度、加快存量风险出清",
+      "source": "金融一线",
+      "url": "https://finance.sina.com.cn/jryx/bank/2026-12-29/doc-inkfvace5636857.shtml",
+      "content": " 12月29日金融一线消息，上海农村商业银行股份有限公司发布投资者关系活动记录表，根据记录表内容，沪农商行负责人被问及目前资产质量情况，后续展望如何。",
+      "priority": "low",
+      "sectors": [
+        "综合"
+      ],
+      "period": "morning",
+      "date": "2026-12-29",
+      "time": "11:24",
       "keywords": []
     },
     {
